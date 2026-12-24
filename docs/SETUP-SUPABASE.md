@@ -5,8 +5,9 @@ The app identifies snakes without any of this. There are two parts, and the seco
 - **Photo sharing and scan numbers:** steps 1, 2, 3 and 7. No Google account setup needed.
 - **Google sign-in, scan history and the admin page:** all steps. You need this to review shared photos as an admin.
 
-It uses Supabase's free plan and, for the second part, a free Google sign-in client. No code is involved. Menu names were checked against
-published guides in December 2026, not by clicking through a live account, and both companies move things around. If a
+It uses Supabase's free plan and, for the second part, a free Google sign-in client. No code is involved. Steps 1 to 3 were run on a
+live project in December 2026: sending a photo, keeping strangers out, and removing the photo and its file all worked.
+The Google steps come from published guides and were not clicked through. Both companies move things around. If a
 name differs, look for the closest match.
 
 Keep a note open while you work. You will collect these (the Google ones only for sign-in):
