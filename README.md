@@ -315,6 +315,7 @@ You do not need to know these to use or run the app.
 - [docs/TRAINING.md](docs/TRAINING.md): how the model learns, in plain words.
 - [ml/README.md](ml/README.md): how to train it yourself.
 - [docs/SOURCES.md](docs/SOURCES.md): where the snake and safety facts come from, and what nobody has checked yet.
+- [docs/CONTRACT.md](docs/CONTRACT.md): the safety rules and the format of the data files.
 - [docs/SETUP-SUPABASE.md](docs/SETUP-SUPABASE.md): how to connect photo storage, sign-in and the admin page. This is optional.
 - [docs/GITHUB-RULES.md](docs/GITHUB-RULES.md): how the owner protects the app on GitHub.
 

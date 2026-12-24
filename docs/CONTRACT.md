@@ -1,40 +1,78 @@
-# Build contract (shared by everyone working on this repo)
+# Safety rules and data format
 
-**Product.** WhatSnake. Free, open source, mobile-first installable web app (PWA). Photograph or upload a snake (or other
-creature) and get the likely species with percentages, plus what to do next. Main audience: people in South Africa and
-southern Africa who find a snake in the yard, e.g. members of the "Snakes of Southern Africa" Facebook group.
+This page has the rules that every change must follow, and explains how the data files are built.
 
-**Safety rules (not negotiable).**
-- Never tell anyone a snake is safe to touch. The advice is the same for every result: keep away, do not kill or catch it.
-- If any dangerous species has a meaningful share of the probability, show that ahead of the top match.
-- Low confidence is shown as "not sure", never dressed up. No invented accuracy numbers: only numbers measured by `ml/`.
-- Emergency help is always reachable, signed in or not, scans used up or not.
-- Every phone number and medical statement has a source URL and a date checked.
+## Safety rules
 
-**Architecture.** Vite + React + TypeScript static PWA. The classifier runs on the phone (onnxruntime-web, WASM), so
-recognition costs nothing and works offline. Photos never leave the phone unless the user chooses to contribute one.
-Supabase free tier for Google sign-in, scan history metadata, admin stats. App must run fully with no Supabase env vars
-(sign-in then shows as not set up). 3 scans without an account, then Google sign-in.
+These are not negotiable.
 
-**Key.** Species are keyed everywhere by iNaturalist taxon id, as a string, e.g. "30851" = Bitis arietans.
-Non-snake classes are keyed "group:<slug>", e.g. "group:lizard".
+- Never tell anyone that a snake is safe to touch. The advice is the same for every result: keep away, and do not kill or catch it.
+- If dangerous snakes hold a meaningful share of the percentages, show that ahead of the top match.
+- Low confidence is shown as "not sure" and never dressed up. Never invent accuracy numbers. Only use numbers that were measured by the scripts in `ml/`.
+- Emergency help is always reachable, signed in or not, with checks left or not.
+- Every phone number and medical statement has a source link and a date on which it was checked.
 
-**Files and owners**
-- `data/species.json` (species agent): array of
-  `{ "id", "scientificName", "commonName", "otherNames":[], "afrikaansName"|null, "family",
-     "danger":"deadly"|"dangerous"|"mild"|"harmless"|"unknown", "venomType":string|null, "medicalNote":string|null,
-     "adultLengthCm":[min,max]|null, "lookFor":[2-4 short plain identification points], "habitat":string,
-     "range":string, "behaviour":string, "confusedWith":[ids], "sources":[urls] }`
-  danger: deadly = has potential to kill people; dangerous = medically significant bite, needs hospital;
-  mild = mild venom, no serious effects expected; harmless = no venom of medical relevance.
-- `data/groups.json` (species agent): `{id:"group:..", name, description, danger, note}`
-- `data/safety.json` (species agent): `{ emergency:[{name,phone,country,note,source,checked}], bite:{do:[],dont:[]},
-  spitInEyes:[], seenSnake:[], sources:[] }`
-- `data/reference-photos.json` + `public/species/<id>.webp` (ml agent): id -> `{file, credit, license, sourceUrl}`; CC0 / CC-BY only, credit required
-- `public/model/model.onnx`, `public/model/labels.json` (ml agent): labels =
-  `{version, input:{size,mean,std,layout:"NCHW",resize:"..."} , temperature, classes:[{id,scientificName|name}], metrics:{...}}`.
-  Model output: raw logits [1,N] in the order of `classes`. Input float32 RGB.
-- `supabase/` (backend agent): migrations, policies, tests, setup guide. `src/lib/backend/` typed client wrapper.
-- `src/` other than the above (frontend, lead). `docs/NAME.md` (naming agent).
+## How the app is built
 
-Do not commit or push; the lead does. Stay inside your own paths. Never put anyone's email or keys in the repo.
+- The app is a website made with Vite, React and TypeScript, and it can be installed on a phone (a PWA).
+- The model runs on the phone with ONNX Runtime Web. A check costs nothing to run and works without signal after the first download.
+- Supabase is optional. It stores photos that people agreed to share, and handles sign-in, scan numbers and the admin page. The app must always work without any Supabase settings.
+- When Google sign-in is switched on, people get 3 checks without an account.
+
+## Names for snakes and groups
+
+Every snake has the same key everywhere: its iNaturalist taxon id, written as text. For example, `"30851"` is *Bitis arietans*, the puff adder. Groups that are not one snake use `group:` and a short name, such as `"group:lizard"`.
+
+## Danger levels
+
+| Level | Meaning |
+|---|---|
+| `deadly` | Has the potential to kill people |
+| `dangerous` | A medically significant bite that needs a hospital |
+| `mild` | Mild venom, no serious effects expected |
+| `harmless` | No venom of medical relevance |
+| `unknown` | Not enough is known |
+
+The level describes a bite. It never means that a snake may be touched.
+
+## Data files
+
+### `data/species.json`
+
+A list with one entry for each snake.
+
+| Field | What is in it |
+|---|---|
+| `id` | The iNaturalist taxon id, as text |
+| `scientificName`, `commonName`, `family` | Names |
+| `otherNames` | A list of other common names |
+| `afrikaansName` | Text, or `null` |
+| `danger` | One of the levels above |
+| `venomType`, `medicalNote` | Text, or `null` |
+| `adultLengthCm` | Smallest and largest usual adult length, such as `[130, 250]`, or `null` |
+| `lookFor` | Two to four short, plain points to recognise the snake by |
+| `habitat`, `range`, `behaviour` | Text |
+| `confusedWith` | A list of ids of look-alikes |
+| `sources` | A list of links |
+
+### `data/groups.json`
+
+A list with `id`, `name`, `description`, `danger` and `note` for each group that is not one snake.
+
+### `data/safety.json`
+
+- `emergency`: phone numbers, each with `kind`, `country`, `name`, `phone`, `note`, `source` and `checked` (the date).
+- `bite`: first aid, with a `do` list and a `dont` list.
+- `spitInEyes` and `seenSnake`: steps for those situations.
+- `sources`: where the advice comes from.
+
+### `data/reference-photos.json` and `public/species/`
+
+One entry for each picture, under the id of the snake, with `file`, `credit`, `license`, `sourceUrl` and `changes` (what was done to the picture). Only CC0 and CC BY pictures are allowed, and the credit is required.
+
+### `public/model/`
+
+- `model.onnx` is the model. It takes a colour photo as numbers and gives one raw score for each class, in the order of `classes` in `labels.json`.
+- `labels.json` holds the version, the photo size and colour settings, the `temperature` that turns scores into percentages, the `thresholds` for the red warning and the wording, the list of `classes`, and the test scores in `metrics`.
+
+The scripts in `ml/` make both files. Do not edit them by hand.
