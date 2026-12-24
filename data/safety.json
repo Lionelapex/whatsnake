@@ -121,10 +121,10 @@
     {
       "kind": "ambulance",
       "country": "MZ",
-      "name": "Emergency number",
-      "phone": "112",
-      "note": "Ask for an ambulance. Sources give different numbers for Mozambique, so be ready to drive to hospital.",
-      "source": "https://www.gov.uk/foreign-travel-advice/mozambique/getting-help",
+      "name": "Ambulance",
+      "phone": "848888",
+      "note": "If this fails, dial 823388. Sources give different numbers for Mozambique, so be ready to drive to hospital.",
+      "source": "https://www.gov.uk/foreign-travel-advice/mozambique/health",
       "checked": "2026-12-24"
     },
     {
@@ -168,7 +168,7 @@
       "country": "LS",
       "name": "Emergency number",
       "phone": "112",
-      "note": "Ask for an ambulance. Service is limited, so be ready to drive to hospital.",
+      "note": "Ask for an ambulance. If 112 does not work, dial 80093030121. Service is limited, so be ready to drive to hospital.",
       "source": "https://www.gov.uk/foreign-travel-advice/lesotho/health",
       "checked": "2026-12-24"
     }
@@ -208,7 +208,7 @@
     "Never pick up a snake that looks dead. Some pretend.",
     "Watch it from a safe distance so the remover can find it.",
     "Call a trained snake remover.",
-    "If it is in a room, get everyone out, close the door and block the gap underneath with a towel.",
+    "If it is in a room, get everyone out and close the door.",
     "If it is outside and has a way out, leave it alone and it will usually move on."
   ],
   "sources": [

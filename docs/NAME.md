@@ -1,13 +1,13 @@
-# Name: BonaNoga
+# Name: WhatSnake
 
-Decision: **BonaNoga** (Setswana / Sepedi: "see the snake"). Registry check on 2026-12-24, by RDAP:
-bonanoga.com (Verisign), bonanoga.app (Google Registry) and bonanoga.org (PIR) all answered 404, "no such domain".
-google.* answered 200 and a random string 404 on the same servers, so the check works. bonanoga.co.za was not checked:
-that registry was not reachable. Domains can go at any time; only buying one reserves it.
-Also: yardspot.com is taken; yardspot.app and .org had no registration. Have a Setswana or Sepedi speaker confirm the
-phrase before launch. No trade mark search was done.
+Decision: **WhatSnake**. The owner asked for an English name, so BonaNoga (below) was dropped.
+Registry check on 2026-12-24 by RDAP: whatsnake.com (Verisign), whatsnake.app (Google Registry) and whatsnake.org (PIR)
+answered 404, "no such domain". google.* answered 200 on the same servers, so the check works. whatsnake.co.za was not
+checked: that registry was not reachable. Domains can go at any time; only buying one reserves it.
+A web search found no app called WhatSnake. SnakeLens and SnakeSnap are existing apps. No trade mark search was done.
+Also unregistered on all three endings: whichsnake, namethatsnake, spotthesnake, snakehelper, snakesafely.
 
-The research below was written before those registries could be reached.
+The earlier research is kept below.
 
 ---
 

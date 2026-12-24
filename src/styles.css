@@ -23,6 +23,8 @@ h1, h2, p, ul, ol, figure { margin: 0; }
 h1 { font-size: 2.1rem; line-height: 1.06; font-weight: 800; letter-spacing: -0.015em; text-wrap: balance; }
 h2 { font-size: 1.15rem; line-height: 1.25; font-weight: 800; }
 p { text-wrap: pretty; }
+h1, h2, p, li, dd, strong, .btn { overflow-wrap: break-word; }
+.btn > span { min-width: 0; }
 a { color: var(--veld); }
 button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; touch-action: manipulation; }
@@ -130,12 +132,10 @@ button { cursor: pointer; touch-action: manipulation; }
 .species-name strong { font-size: 1.05rem; line-height: 1.2; }
 .species-name :not(strong) { font-size: 0.9rem; color: var(--muted); }
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; }
-.tile { display: flex; flex-direction: column; color: inherit; text-decoration: none; line-height: 1.2; }
-.tile-photo { position: relative; aspect-ratio: 4 / 5; margin-bottom: 8px; border-radius: 12px; overflow: hidden; background: var(--line); }
+.tile { min-width: 0; overflow-wrap: anywhere; display: flex; flex-direction: column; color: inherit; text-decoration: none; line-height: 1.2; }
+.tile-photo { position: relative; aspect-ratio: 4 / 3; margin-bottom: 8px; border-radius: 12px; overflow: hidden; background: var(--line); }
 .tile-photo img, .tile-photo .nophoto { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
 .tile i { font-size: 0.85rem; color: var(--muted); }
-.tag { position: absolute; top: 8px; right: 8px; padding: 5px 10px; border-radius: 14px; background: #fff; font-size: 0.8rem; font-weight: 700; }
-.tag.red { background: var(--red); color: #fff; }
 .credit { font-size: 0.8rem; color: var(--muted); }
 .details { scroll-margin-top: 8px; padding-top: 24px; border-top: 1px solid var(--line); }
 .picker { display: flex; gap: 8px; margin: 0 -24px; padding: 4px 24px; overflow-x: auto; }

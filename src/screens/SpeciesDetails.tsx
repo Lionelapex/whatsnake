@@ -2,7 +2,7 @@ import { DANGER_LABEL, getSpecies, isDangerous, photoOf } from '../lib/data'
 import type { Species } from '../lib/types'
 
 export function DangerTag({ s }: { s: Species }) {
-  return <span className={`tag ${isDangerous(s.danger) ? 'red' : ''}`}>{DANGER_LABEL[s.danger]}</span>
+  return <span className={isDangerous(s.danger) ? 'danger-word' : 'plain-word'}>{DANGER_LABEL[s.danger]}</span>
 }
 
 export function SpeciesTile({ s }: { s: Species }) {
@@ -11,10 +11,10 @@ export function SpeciesTile({ s }: { s: Species }) {
     <a className="tile" href={`#/snakes/${s.id}`}>
       <span className="tile-photo">
         {photo ? <img src={photo.src} alt="" loading="lazy" /> : <span className="nophoto">No photo yet</span>}
-        <DangerTag s={s} />
       </span>
       <strong>{s.commonName}</strong>
       <i>{s.scientificName}</i>
+      <DangerTag s={s} />
     </a>
   )
 }

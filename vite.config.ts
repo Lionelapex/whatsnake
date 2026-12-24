@@ -11,8 +11,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png', 'icons/icon.svg'],
       manifest: {
-        name: 'BonaNoga: what snake is that?',
-        short_name: 'BonaNoga',
+        name: 'WhatSnake: what snake is that?',
+        short_name: 'WhatSnake',
         description: 'Photograph a snake and see what it most likely is. Free, and works offline.',
         lang: 'en-ZA',
         theme_color: '#1F5140',
