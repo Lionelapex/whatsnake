@@ -79,5 +79,5 @@ published model was trained on 3 CPU cores.
   Apache-2.0, trained by its authors on iNaturalist 2021.
 - **Photos:** iNaturalist open data and Open Images V7. Every photo with its licence, photographer id and page is listed in
   `photos.csv.gz`; counts are in `photo_licences.csv`. Training used 28,836 CC BY-NC, 4,790 CC BY and 918 CC0 photos.
-  In this list, no-derivatives and share-alike photos are used for testing only. Round 2 also trains on 114 photos from
+  In this list, no-derivatives and share-alike photos are used for testing only. Round 2 also trains on 130 photos from
   other sources, some with other or unstated licences. They are not in this repository and are not shown in the app.
