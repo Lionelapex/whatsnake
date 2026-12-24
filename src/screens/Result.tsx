@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import type { AppState } from '../App'
-import { APP_NAME } from '../config'
+import { APP_NAME, STILL_LEARNING } from '../config'
 import * as backend from '../lib/backend'
 import { getLabels, type Labels } from '../lib/classifier'
 import { dangerOf, getGroup, getSpecies, isDangerous, isSnake, nameOf, photoOf } from '../lib/data'
@@ -145,7 +145,7 @@ export function Result({ app, id }: { app: AppState; id: string }) {
 
         <section className="stack">
           <h2>Get a second opinion</h2>
-          <p>This is a computer's guess from one photo. Ask a snake group or a remover to confirm it.</p>
+          <p>This is a computer's guess from one photo{STILL_LEARNING && `, and ${APP_NAME} is still learning`}. Ask a snake group or a remover to confirm it.</p>
           <button type="button" className="btn outline" onClick={share}><Icon name="share" />Share photo and result</button>
           {shared && <p role="status">{shared}</p>}
         </section>

@@ -1,6 +1,7 @@
-import { useRef } from 'react'
-import { APP_NAME, FREE_CHECKS } from '../config'
+import { useEffect, useRef, useState } from 'react'
+import { APP_NAME, FREE_CHECKS, STILL_LEARNING } from '../config'
 import type { AppState } from '../App'
+import { getLabels, NoModelError } from '../lib/classifier'
 import { go } from '../router'
 import { Icon, Page } from '../ui'
 import { LearnLink } from './Learn'
@@ -9,6 +10,8 @@ const BODY = 'M430 60C300 10 250 120 330 170S400 300 250 290 20 250-30 350'
 
 export function Home({ app }: { app: AppState }) {
   const file = useRef<HTMLInputElement>(null)
+  const [noModel, setNoModel] = useState(false)
+  useEffect(() => { getLabels().catch((e) => setNoModel(e instanceof NoModelError)) }, [])
   return (
     <Page at="identify" className="home">
       <div className="hero">
@@ -27,6 +30,7 @@ export function Home({ app }: { app: AppState }) {
         </div>
       </div>
       <div className="stack pad">
+        {noModel && <p className="notice">Photo checking is not ready yet. We are training it now. You can already look up snakes and get bite help.</p>}
         <button type="button" className="btn yellow big" onClick={() => go('camera')}><Icon name="camera" size={28} />Take a photo</button>
         <button type="button" className="btn outline" onClick={() => file.current?.click()}><Icon name="picture" />Upload a photo</button>
         <input ref={file} hidden type="file" accept="image/*" onChange={(e) => {
@@ -41,6 +45,7 @@ export function Home({ app }: { app: AppState }) {
               ? `${app.checksLeft} of ${FREE_CHECKS} checks left before you sign in. Works for other animals too.`
               : 'Sign in, free, to keep checking photos.'}
         </p>
+        {!noModel && STILL_LEARNING && <p className="notice">{APP_NAME} is still learning, so it can be wrong. We keep training it to get better.</p>}
         <LearnLink />
       </div>
     </Page>

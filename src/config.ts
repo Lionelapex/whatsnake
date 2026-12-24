@@ -1,5 +1,7 @@
 /** Change the app's name here, in index.html and in vite.config.ts. */
 export const APP_NAME = 'WhatSnake'
+/** Says in the app that recognition is still being trained. Set to false once it is good enough. */
+export const STILL_LEARNING = true
 export const FREE_CHECKS = 3
 /** Google sign-in, and with it the limit on checks, stays off until VITE_GOOGLE_SIGN_IN=on. */
 export const SIGN_IN_ON = import.meta.env.VITE_GOOGLE_SIGN_IN === 'on'
