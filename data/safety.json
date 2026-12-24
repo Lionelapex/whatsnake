@@ -1,224 +1,819 @@
 {
-  "emergency": [
-    {
-      "kind": "ambulance",
-      "country": "ZA",
-      "name": "Emergency from a cellphone",
-      "phone": "112",
-      "note": "Free from any cellphone. Ask for an ambulance.",
-      "source": "https://www.westerncape.gov.za/local-government/know-who-you-can-call-emergency",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "ZA",
-      "name": "Public ambulance",
-      "phone": "10177",
-      "note": "National ambulance number. Best from a landline.",
-      "source": "https://www.westerncape.gov.za/local-government/know-who-you-can-call-emergency",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "ZA",
-      "name": "Netcare 911 (private)",
-      "phone": "082911",
-      "note": "Private ambulance, 24 hours. There may be a charge.",
-      "source": "https://www.netcare.co.za/News-Hub/Articles/rapid-response-by-paramedics-critical-in-the-event-of-a-medical-emergency",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "ZA",
-      "name": "ER24 (private)",
-      "phone": "084124",
-      "note": "Private ambulance, 24 hours. There may be a charge.",
-      "source": "https://www.er24.co.za/en/corporate/emergency-services/contact-centre.html",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "poison",
-      "country": "ZA",
-      "name": "Poisons Information Helpline",
-      "phone": "0861555777",
-      "note": "24-hour advice on bites, stings and venom in the eyes, for the public and for doctors. Do not delay going to hospital to make this call.",
-      "source": "https://d7.westerncape.gov.za/dept/health/services/749/17852",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "poison",
-      "country": "ZA",
-      "name": "African Snakebite Institute, snakebite emergencies",
-      "phone": "+27824942039",
-      "note": "Snakebite advice from Johan Marais. We could not confirm that it is answered 24 hours a day.",
-      "source": "https://www.africansnakebiteinstitute.com/contact-the-african-snakebite-institute/",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "remover",
-      "country": "ZA",
-      "name": "African Snakebite Institute snake remover list",
-      "phone": null,
-      "note": "Find a snake remover near you by area. The free ASI Snakes app also lists removers.",
-      "source": "https://www.africansnakebiteinstitute.com/snake-removals/",
-      "checked": "2026-12-24",
-      "url": "https://www.africansnakebiteinstitute.com/snake-removals/"
-    },
-    {
-      "kind": "ambulance",
-      "country": "NA",
-      "name": "Emergency from a cellphone",
-      "phone": "112",
-      "note": "Ask for an ambulance.",
-      "source": "https://www.smartraveller.gov.au/destinations/africa/namibia",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "NA",
-      "name": "Windhoek ambulance and emergency services",
-      "phone": "+26461211111",
-      "note": "City of Windhoek, 24 hours.",
-      "source": "https://www.windhoekcc.org.na/ambulance-fire-and-rescue-response-services/",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "NA",
-      "name": "Emergency outside Windhoek",
-      "phone": "10111",
-      "note": "Ask for an ambulance. Sources differ on the number for areas outside Windhoek.",
-      "source": "https://www.gov.uk/foreign-travel-advice/namibia/health",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "BW",
-      "name": "Ambulance",
-      "phone": "997",
-      "note": "Ask for an ambulance.",
-      "source": "https://gov.uk/foreign-travel-advice/botswana/health",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "ZW",
-      "name": "Emergency from a cellphone",
-      "phone": "112",
-      "note": "Ask for an ambulance. On NetOne, dial 114. Service is limited, so be ready to drive to hospital.",
-      "source": "https://www.gov.uk/foreign-travel-advice/zimbabwe/getting-help",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "ZW",
-      "name": "Emergency number",
-      "phone": "999",
-      "note": "Another listed number for medical emergencies. It may only work well in Harare.",
-      "source": "https://www.smartraveller.gov.au/destinations/africa/Zimbabwe",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "MZ",
-      "name": "Ambulance",
-      "phone": "848888",
-      "note": "If this fails, dial 823388. Sources give different numbers for Mozambique, so be ready to drive to hospital.",
-      "source": "https://www.gov.uk/foreign-travel-advice/mozambique/health",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "MZ",
-      "name": "Medical emergencies",
-      "phone": "117",
-      "note": "Another listed number for an ambulance.",
-      "source": "https://www.smartraveller.gov.au/destinations/mozambique",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "SZ",
-      "name": "National health emergency line",
-      "phone": "977",
-      "note": "Toll-free. Ask for an ambulance.",
-      "source": "https://eswatiniantivenom.org/newsite/wp-content/uploads/2021/12/WHO-Snake-Bite-Treatment-Protocol-Manuscript-A4.pdf",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "poison",
-      "country": "SZ",
-      "name": "Eswatini Antivenom Foundation, snakebite help",
-      "phone": "+26876025088",
-      "note": "Snakebite help and advice. Do not delay going to hospital to make this call.",
-      "source": "https://eswatiniantivenom.org/contact-us/",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "remover",
-      "country": "SZ",
-      "name": "Eswatini Antivenom Foundation, snake removal",
-      "phone": "+26878333704",
-      "note": "Snake removal requests.",
-      "source": "https://times.co.sz/46479/news/eaf-warns-of-antivenom-shortage/",
-      "checked": "2026-12-24"
-    },
-    {
-      "kind": "ambulance",
-      "country": "LS",
-      "name": "Emergency number",
-      "phone": "112",
-      "note": "Ask for an ambulance. If 112 does not work, dial 80093030121. Service is limited, so be ready to drive to hospital.",
-      "source": "https://www.gov.uk/foreign-travel-advice/lesotho/health",
-      "checked": "2026-12-24"
-    }
-  ],
-  "bite": {
-    "do": [
-      "Move away from the snake so nobody else is bitten.",
-      "Get to the nearest hospital with an emergency unit as fast as you safely can. Call an ambulance if it will be quicker. Phone the hospital on the way.",
-      "Do this even if the person feels fine. Some bites take hours to show.",
-      "Keep the person calm, lying down and as still as possible. Carry them if you can.",
-      "Take off rings, watches, bracelets, shoes and tight clothing near the bite before it swells.",
-      "Keep the bitten arm or leg still, with a splint or sling if you have one. Raise it slightly above the heart.",
-      "If the person vomits or is drowsy, roll them onto their left side and watch their breathing.",
-      "If breathing stops or is very weak, start rescue breathing or CPR and keep going until help takes over. This can save a life after a mamba or cobra bite.",
-      "Note the time of the bite and what the snake looked like. Take a photo only if you can do it from at least 5 metres away."
-    ],
-    "dont": [
-      "Do not try to catch or kill the snake, or take it to hospital.",
-      "Do not wait to see if symptoms start.",
-      "Do not use a tourniquet or tie anything tightly around the limb.",
-      "Do not use a pressure bandage unless you are trained and a mamba or Cape cobra bite is likely. Never use one for an adder or spitting cobra bite, and never let it delay the trip to hospital.",
-      "Do not cut the bite or suck out venom.",
-      "Do not use ice, heat, electric shocks, creams or traditional remedies.",
-      "Do not inject antivenom yourself. It must be given by a doctor in hospital because it can cause a severe allergic reaction."
-    ]
+ "emergency": [
+  {
+   "kind": "ambulance",
+   "country": "ZA",
+   "name": "Emergency from a cellphone",
+   "phone": "112",
+   "note": "Free from any cellphone. Ask for an ambulance.",
+   "source": "https://www.westerncape.gov.za/local-government/know-who-you-can-call-emergency",
+   "checked": "2026-12-24"
   },
-  "spitInEyes": [
-    "Rinse the eyes at once with plenty of clean, gently running water for 15 to 20 minutes.",
-    "Hold the eyelids open and let the water run across the whole eye.",
-    "Do not rub the eyes.",
-    "Use water. Only if there is none, use another harmless liquid such as milk.",
-    "Go to a doctor or hospital straight after rinsing, even if it feels better. The eyes must be checked for damage."
+  {
+   "kind": "ambulance",
+   "country": "ZA",
+   "name": "Public ambulance",
+   "phone": "10177",
+   "note": "National ambulance number. Best from a landline.",
+   "source": "https://www.westerncape.gov.za/local-government/know-who-you-can-call-emergency",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ZA",
+   "name": "Netcare 911 (private)",
+   "phone": "082911",
+   "note": "Private ambulance, 24 hours. There may be a charge.",
+   "source": "https://www.netcare.co.za/News-Hub/Articles/rapid-response-by-paramedics-critical-in-the-event-of-a-medical-emergency",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ZA",
+   "name": "ER24 (private)",
+   "phone": "084124",
+   "note": "Private ambulance, 24 hours. There may be a charge.",
+   "source": "https://www.er24.co.za/en/corporate/emergency-services/contact-centre.html",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "poison",
+   "country": "ZA",
+   "name": "Poisons Information Helpline",
+   "phone": "0861555777",
+   "note": "24-hour advice on bites, stings and venom in the eyes, for the public and for doctors. Do not delay going to hospital to make this call.",
+   "source": "https://d7.westerncape.gov.za/dept/health/services/749/17852",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "poison",
+   "country": "ZA",
+   "name": "African Snakebite Institute, snakebite emergencies",
+   "phone": "+27824942039",
+   "note": "Snakebite advice from Johan Marais. We could not confirm that it is answered 24 hours a day.",
+   "source": "https://www.africansnakebiteinstitute.com/contact-the-african-snakebite-institute/",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "remover",
+   "country": "ZA",
+   "name": "African Snakebite Institute snake remover list",
+   "phone": null,
+   "note": "Find a snake remover near you by area. The free ASI Snakes app also lists removers.",
+   "source": "https://www.africansnakebiteinstitute.com/snake-removals/",
+   "checked": "2026-12-24",
+   "url": "https://www.africansnakebiteinstitute.com/snake-removals/"
+  },
+  {
+   "kind": "ambulance",
+   "country": "NA",
+   "name": "Emergency from a cellphone",
+   "phone": "112",
+   "note": "Ask for an ambulance.",
+   "source": "https://www.smartraveller.gov.au/destinations/africa/namibia",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "NA",
+   "name": "Windhoek ambulance and emergency services",
+   "phone": "+26461211111",
+   "note": "City of Windhoek, 24 hours.",
+   "source": "https://www.windhoekcc.org.na/ambulance-fire-and-rescue-response-services/",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "NA",
+   "name": "Emergency outside Windhoek",
+   "phone": "10111",
+   "note": "Ask for an ambulance. Sources differ on the number for areas outside Windhoek.",
+   "source": "https://www.gov.uk/foreign-travel-advice/namibia/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "BW",
+   "name": "Ambulance",
+   "phone": "997",
+   "note": "Ask for an ambulance.",
+   "source": "https://gov.uk/foreign-travel-advice/botswana/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ZW",
+   "name": "Emergency from a cellphone",
+   "phone": "112",
+   "note": "Ask for an ambulance. On NetOne, dial 114. Service is limited, so be ready to drive to hospital.",
+   "source": "https://www.gov.uk/foreign-travel-advice/zimbabwe/getting-help",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ZW",
+   "name": "Emergency number",
+   "phone": "999",
+   "note": "Another listed number for medical emergencies. It may only work well in Harare.",
+   "source": "https://www.smartraveller.gov.au/destinations/africa/Zimbabwe",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "MZ",
+   "name": "Ambulance",
+   "phone": "848888",
+   "note": "If this fails, dial 823388. Sources give different numbers for Mozambique, so be ready to drive to hospital.",
+   "source": "https://www.gov.uk/foreign-travel-advice/mozambique/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "MZ",
+   "name": "Medical emergencies",
+   "phone": "117",
+   "note": "Another listed number for an ambulance.",
+   "source": "https://www.smartraveller.gov.au/destinations/mozambique",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "SZ",
+   "name": "National health emergency line",
+   "phone": "977",
+   "note": "Toll-free. Ask for an ambulance.",
+   "source": "https://eswatiniantivenom.org/newsite/wp-content/uploads/2021/12/WHO-Snake-Bite-Treatment-Protocol-Manuscript-A4.pdf",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "poison",
+   "country": "SZ",
+   "name": "Eswatini Antivenom Foundation, snakebite help",
+   "phone": "+26876025088",
+   "note": "Snakebite help and advice. Do not delay going to hospital to make this call.",
+   "source": "https://eswatiniantivenom.org/contact-us/",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "remover",
+   "country": "SZ",
+   "name": "Eswatini Antivenom Foundation, snake removal",
+   "phone": "+26878333704",
+   "note": "Snake removal requests.",
+   "source": "https://times.co.sz/46479/news/eaf-warns-of-antivenom-shortage/",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "LS",
+   "name": "Emergency number",
+   "phone": "112",
+   "note": "Ask for an ambulance. If 112 does not work, dial 80093030121. Service is limited, so be ready to drive to hospital.",
+   "source": "https://www.gov.uk/foreign-travel-advice/lesotho/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "DZ",
+   "name": "Ambulance",
+   "phone": "1021",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/algeria/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "AO",
+   "name": "Ambulance",
+   "phone": "112",
+   "note": "Official sources disagree on the number here, so try the next one if it fails. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/angola/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "AO",
+   "name": "Medical help",
+   "phone": "116",
+   "note": "Listed by the Canadian government. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/angola",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "BI",
+   "name": "Emergency number",
+   "phone": "112",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/burundi/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "BI",
+   "name": "Red Cross",
+   "phone": "109",
+   "note": "You can also ask the Red Cross for help. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/burundi/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "CV",
+   "name": "Ambulance",
+   "phone": "130",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/cape-verde/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "CM",
+   "name": "Ambulance",
+   "phone": "112",
+   "note": "Official sources disagree on the number here, so try the next one if it fails. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/cameroon/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "CM",
+   "name": "Medical help",
+   "phone": "119",
+   "note": "Listed by the Canadian government. The UK lists it as the fire service. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/cameroon",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "CI",
+   "name": "Ambulance",
+   "phone": "185",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "EG",
+   "name": "Ambulance",
+   "phone": "123",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/egypt/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ET",
+   "name": "Ambulance",
+   "phone": "907",
+   "note": "Mainly for Addis Ababa. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/ethiopia/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "GA",
+   "name": "SOS Médecins",
+   "phone": "1300",
+   "note": "Operators may only speak French. Not always reliable. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/gabon/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "GA",
+   "name": "Ambulance",
+   "phone": "117",
+   "note": "Operators may only speak French. Not always reliable. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/gabon/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "GH",
+   "name": "Emergency number",
+   "phone": "112",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/ghana/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "GH",
+   "name": "Ambulance",
+   "phone": "193",
+   "note": "The ambulance service directly. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/ghana",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "KE",
+   "name": "Emergency number",
+   "phone": "999",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/kenya/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "KE",
+   "name": "Emergency number (112)",
+   "phone": "112",
+   "note": "Another emergency number. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/kenya",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "LY",
+   "name": "Emergency number",
+   "phone": "1415",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/libya/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "MG",
+   "name": "Ambulance",
+   "phone": "117",
+   "note": "From a cellphone. From a landline dial 17. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/madagascar/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "MW",
+   "name": "Ambulance",
+   "phone": "998",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/malawi/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ML",
+   "name": "Ambulance",
+   "phone": "15",
+   "note": "Help is limited. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/mali/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "MU",
+   "name": "Ambulance",
+   "phone": "114",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/mauritius/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "MA",
+   "name": "Ambulance",
+   "phone": "150",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/morocco/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "NE",
+   "name": "Ambulance",
+   "phone": "15",
+   "note": "May be unreliable. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/niger/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "NG",
+   "name": "Emergency number",
+   "phone": "112",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/nigeria/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "RW",
+   "name": "Ambulance",
+   "phone": "912",
+   "note": "Official sources disagree on the number here, so try the next one if it fails. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "RW",
+   "name": "Emergency number",
+   "phone": "112",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ST",
+   "name": "Ambulance",
+   "phone": "+2392222222",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "SN",
+   "name": "Ambulance",
+   "phone": "15",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/senegal/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "SC",
+   "name": "Emergency number",
+   "phone": "999",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/seychelles/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "SC",
+   "name": "Medical help",
+   "phone": "151",
+   "note": "Listed by the Canadian government. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/seychelles",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "SO",
+   "name": "Ambulance",
+   "phone": "999",
+   "note": "May be unreliable. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/somalia/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "TZ",
+   "name": "Emergency number",
+   "phone": "112",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/tanzania/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "TN",
+   "name": "Ambulance",
+   "phone": "190",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/tunisia/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "UG",
+   "name": "Emergency number",
+   "phone": "999",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/uganda/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ZM",
+   "name": "Ambulance",
+   "phone": "992",
+   "note": "Official sources disagree on the number here, so try the next one if it fails. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/zambia/getting-help",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ZM",
+   "name": "Emergency number in Lusaka",
+   "phone": "991",
+   "note": "Only for Lusaka. Listed by the Canadian government. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/zambia",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "BJ",
+   "name": "Fire and ambulance",
+   "phone": "118",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/benin/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "BF",
+   "name": "Ambulance in Ouagadougou",
+   "phone": "18",
+   "note": "Only for Ouagadougou. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/burkina-faso/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "BF",
+   "name": "Outside Ouagadougou",
+   "phone": "112",
+   "note": "Use this outside Ouagadougou. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/burkina-faso/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "CF",
+   "name": "Emergency number",
+   "phone": "117",
+   "note": "Unreliable, and unlikely to respond outside Bangui. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/central-african-republic/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "TD",
+   "name": "Ambulance and fire",
+   "phone": "112",
+   "note": "Official sources disagree on the number here, so try the next one if it fails. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/chad/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "TD",
+   "name": "Ambulance and fire",
+   "phone": "18",
+   "note": "Another number for the same service. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/chad/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "DJ",
+   "name": "Ambulance",
+   "phone": "+25321350962",
+   "note": "Official sources disagree on the number here, so try the next one if it fails. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/djibouti/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "DJ",
+   "name": "Ambulance, second line",
+   "phone": "+25321352712",
+   "note": "Another ambulance number. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/djibouti/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "DJ",
+   "name": "Emergency number",
+   "phone": "18",
+   "note": "Listed by the Canadian government. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/djibouti",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ER",
+   "name": "Ambulance",
+   "phone": "122244",
+   "note": "Official sources disagree on the number here, so try the next one if it fails. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/eritrea/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "ER",
+   "name": "Medical help",
+   "phone": "114",
+   "note": "Listed by the Canadian government. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/eritrea",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "SL",
+   "name": "Emergency number",
+   "phone": "117",
+   "note": "Official sources disagree on the number here, so try the next one if it fails. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/sierra-leone/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "SL",
+   "name": "Medical help",
+   "phone": "999",
+   "note": "Listed by the Canadian government. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/sierra-leone",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "SD",
+   "name": "Emergency number",
+   "phone": "999",
+   "note": "Often not answered because of the war. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/sudan/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "MR",
+   "name": "Ambulance",
+   "phone": "101",
+   "note": "May not be answered. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/mauritania/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "GQ",
+   "name": "Ambulance",
+   "phone": "3101",
+   "note": "May be unreliable. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "GN",
+   "name": "Clinique Pasteur, Conakry",
+   "phone": "+224621350101",
+   "note": "Guinea has no ambulance service. This is a clinic. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/guinea/getting-help",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "GN",
+   "name": "Clinique Ambroise Paré, Conakry",
+   "phone": "+224631401040",
+   "note": "Guinea has no ambulance service. This is a clinic. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/guinea/getting-help",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "GW",
+   "name": "Ambulance",
+   "phone": "1313",
+   "note": "Official sources disagree on the number here, so try the next one if it fails. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "GW",
+   "name": "Ambulance",
+   "phone": "119",
+   "note": "Listed by the Canadian government. Going straight to the nearest hospital may be faster.",
+   "source": "https://travel.gc.ca/destinations/guinea-bissau",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "TG",
+   "name": "Ambulance",
+   "phone": "8200",
+   "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/togo/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "KM",
+   "name": "El Maarouf hospital, Grande Comore",
+   "phone": "+2697732604",
+   "note": "Call the hospital on your island and ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/comoros/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "KM",
+   "name": "Fomboni hospital, Mohéli",
+   "phone": "+2697720373",
+   "note": "Call the hospital on your island and ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/comoros/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "ambulance",
+   "country": "KM",
+   "name": "Hombo hospital, Anjouan",
+   "phone": "+2697710034",
+   "note": "Call the hospital on your island and ask for an ambulance. Going straight to the nearest hospital may be faster.",
+   "source": "https://www.gov.uk/foreign-travel-advice/comoros/health",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "poison",
+   "country": "DZ",
+   "name": "Algiers Poison Centre (CHU Bab El Oued)",
+   "phone": "+21321979898",
+   "note": "We could not confirm that it is answered 24 hours a day. Do not delay going to hospital to make this call.",
+   "source": "http://www.chu-babeloued.dz/",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "poison",
+   "country": "KE",
+   "name": "Poison Information Centre, Kenyatta National Hospital",
+   "phone": "0800720021",
+   "note": "Toll-free, 24 hours. If it fails, try 0800730030. Do not delay going to hospital to make this call. We have not been able to open its own page to confirm the number.",
+   "source": "https://chemicalsportal.nema.go.ke/chemobs/",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "poison",
+   "country": "KE",
+   "name": "Bio-Ken Snake Farm, snakebite emergencies",
+   "phone": "+254718290324",
+   "note": "Snakebite advice in Watamu. We could not confirm that it is answered 24 hours a day. Do not delay going to hospital to make this call.",
+   "source": "http://www.bio-ken.com/index.php/reptiles-and-amphibians/item/east-african-skaapsteker",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "poison",
+   "country": "MA",
+   "name": "Morocco Poison Control Centre",
+   "phone": "0801000180",
+   "note": "24-hour advice on bites, stings and poisoning. Do not delay going to hospital to make this call. We have not been able to open its own page to confirm the number.",
+   "source": "https://apps.who.int/poisoncentres/PoisonCentres_201902.pdf",
+   "checked": "2026-12-24"
+  },
+  {
+   "kind": "remover",
+   "country": "ZM",
+   "name": "African Snakebite Institute snake remover list",
+   "phone": null,
+   "note": "Lists very few removers in Zambia. There may be a charge.",
+   "source": "https://www.africansnakebiteinstitute.com/snake-removals/",
+   "checked": "2026-12-24",
+   "url": "https://www.africansnakebiteinstitute.com/snake-removals/"
+  }
+ ],
+ "bite": {
+  "do": [
+   "Move away from the snake so nobody else is bitten.",
+   "Get to the nearest hospital with an emergency unit as fast as you safely can. Call an ambulance if it will be quicker. Phone the hospital on the way.",
+   "Do this even if the person feels fine. Some bites take hours to show.",
+   "Keep the person calm, lying down and as still as possible. Carry them if you can.",
+   "Take off rings, watches, bracelets, shoes and tight clothing near the bite before it swells.",
+   "Keep the bitten arm or leg still, with a splint or sling if you have one. Raise it slightly above the heart.",
+   "If the person vomits or is drowsy, roll them onto their left side and watch their breathing.",
+   "If breathing stops or is very weak, start rescue breathing or CPR and keep going until help takes over. This can save a life after a mamba or cobra bite.",
+   "Note the time of the bite and what the snake looked like. Take a photo only if you can do it from at least 5 metres away."
   ],
-  "seenSnake": [
-    "Stay at least 5 metres away. Keep children and pets back.",
-    "Never try to catch, kill, touch or corner it, even if you think it is harmless.",
-    "Never pick up a snake that looks dead. Some pretend.",
-    "Watch it from a safe distance so the remover can find it.",
-    "Call a trained snake remover.",
-    "If it is in a room, get everyone out and close the door.",
-    "If it is outside and has a way out, leave it alone and it will usually move on."
-  ],
-  "sources": [
-    "https://www.africansnakebiteinstitute.com/articles/first-aid-for-snakebite-2/",
-    "https://www.africansnakebiteinstitute.com/snakebite-in-southern-africa/",
-    "https://knowledgehub.health.gov.za/system/files/2024-10/Hardcastle%20and%20SASS_Snakebite%20guidelines%20for%20Layperson_SAMJ%20CME%202023.pdf",
-    "https://scielo.org.za/scielo.php?script=sci_arttext&pid=S0256-95742023000600004",
-    "https://www.africansnakebiteinstitute.com/wp-content/uploads/2025/02/Snakebite-Flipper-Chart-Emergency-Care.pdf",
-    "https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment",
-    "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
-    "https://www.africansnakebiteinstitute.com/articles/what-to-do-if-you-encounter-a-snake-in-your-house/"
+  "dont": [
+   "Do not try to catch or kill the snake, or take it to hospital.",
+   "Do not wait to see if symptoms start.",
+   "Do not use a tourniquet or tie anything tightly around the limb.",
+   "Do not use a pressure bandage unless you are trained and a mamba or Cape cobra bite is likely. Never use one for an adder or spitting cobra bite, and never let it delay the trip to hospital.",
+   "Do not cut the bite or suck out venom.",
+   "Do not use ice, heat, electric shocks, creams or traditional remedies.",
+   "Do not inject antivenom yourself. It must be given by a doctor in hospital because it can cause a severe allergic reaction."
   ]
+ },
+ "spitInEyes": [
+  "Rinse the eyes at once with plenty of clean, gently running water for 15 to 20 minutes.",
+  "Hold the eyelids open and let the water run across the whole eye.",
+  "Do not rub the eyes.",
+  "Use water. Only if there is none, use another harmless liquid such as milk.",
+  "Go to a doctor or hospital straight after rinsing, even if it feels better. The eyes must be checked for damage."
+ ],
+ "seenSnake": [
+  "Stay at least 5 metres away. Keep children and pets back.",
+  "Never try to catch, kill, touch or corner it, even if you think it is harmless.",
+  "Never pick up a snake that looks dead. Some pretend.",
+  "Watch it from a safe distance so the remover can find it.",
+  "Call a trained snake remover.",
+  "If it is in a room, get everyone out and close the door.",
+  "If it is outside and has a way out, leave it alone and it will usually move on."
+ ],
+ "sources": [
+  "https://www.africansnakebiteinstitute.com/articles/first-aid-for-snakebite-2/",
+  "https://www.africansnakebiteinstitute.com/snakebite-in-southern-africa/",
+  "https://knowledgehub.health.gov.za/system/files/2024-10/Hardcastle%20and%20SASS_Snakebite%20guidelines%20for%20Layperson_SAMJ%20CME%202023.pdf",
+  "https://scielo.org.za/scielo.php?script=sci_arttext&pid=S0256-95742023000600004",
+  "https://www.africansnakebiteinstitute.com/wp-content/uploads/2025/02/Snakebite-Flipper-Chart-Emergency-Care.pdf",
+  "https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment",
+  "https://www.who.int/news-room/questions-and-answers/item/snakebite-envenoming",
+  "https://www.africansnakebiteinstitute.com/articles/what-to-do-if-you-encounter-a-snake-in-your-house/"
+ ]
 }

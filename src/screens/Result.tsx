@@ -10,7 +10,7 @@ import type { Species } from '../lib/types'
 import { Credit, SpeciesDetails } from './SpeciesDetails'
 import { BittenLink, GuessRow, Icon, Page, Scales, TopBar } from '../ui'
 
-const PROPER = /^(\w+'s|Albany|Angolan|Cape|Congo|Gaboon|Mozambique|Mount|Namaqua|Natal|Nyanga|Southern African)\b/
+const PROPER = /^(\S+'s|Africa|Albany|Algerian|Angola|Atlas|Cape|Calabar|Central African|Congo|Dahomey|East African|Egyptian|Ethiopian|Gaboon|Great Lakes|Kenya|Madagascar|Mahafaly|Malagasy|Mali|Mograbin|Moila|Montpellier|Moorish|Mount|Mozambique|Namaqua|Natal|North-east African|Nubian|Nyanga|Rungwe|Sahara|Schokari|Southern African|Sudan|Usambara|West African)/
 /** "Black mamba" to "a black mamba", "Oates's vine snake" to "an Oates's vine snake". */
 const withArticle = (name: string) =>
   `${/^[aeiou]/i.test(name) ? 'an' : 'a'} ${PROPER.test(name) ? name : name[0].toLowerCase() + name.slice(1)}`

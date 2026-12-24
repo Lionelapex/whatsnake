@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import { getLabels } from '../lib/classifier'
 import { getSpecies, isDangerous, photoOf, searchSpecies } from '../lib/data'
 import { BittenLink, Page, TopBar } from '../ui'
 import { Credit, SpeciesDetails, SpeciesTile } from './SpeciesDetails'
@@ -27,6 +28,8 @@ export function Snakes() {
 
 export function SpeciesPage({ id }: { id: string }) {
   const s = getSpecies(id)
+  const [unseen, setUnseen] = useState(false)
+  useEffect(() => { getLabels().then((l) => setUnseen(!l.classes.some((c) => c.id === id))).catch(() => {}) }, [id])
   if (!s) return <Page at="snakes"><TopBar title="Snakes" /><div className="pad"><h1>This snake is not in the list</h1></div></Page>
   const photo = photoOf(id)
   return (
@@ -35,6 +38,7 @@ export function SpeciesPage({ id }: { id: string }) {
       {photo && <img className="result-photo" src={photo.src} alt={s.commonName} />}
       <div className="pad stack roomy">
         <div><h1>{s.commonName}</h1><p className="latin">{s.scientificName}</p><Credit id={id} /></div>
+        {unseen && <p className="notice">A photo check cannot recognise this snake yet. It may show the name of a similar snake.</p>}
         <SpeciesDetails s={s} />
         {isDangerous(s.danger) && <BittenLink />}
       </div>

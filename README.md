@@ -1,6 +1,6 @@
 # WhatSnake
 
-A free, open source phone app for southern Africa. Photograph a snake, or another creature, and see what it most likely
+A free, open source phone app for Africa. Photograph a snake, or another creature, and see what it most likely
 is, with percentages, look-alikes and what to do next. It installs from the browser and works with no signal after the
 first check.
 

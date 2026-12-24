@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import safetyJson from '../../data/safety.json'
+import { COUNTRIES, guessCountry } from '../lib/countries'
 import { Icon, Page } from '../ui'
 
 interface Contact { name: string; phone: string | null; url?: string | null; country: string; kind: 'poison' | 'ambulance' | 'remover'; note?: string | null; source: string; checked: string }
@@ -10,18 +11,15 @@ const safety = safetyJson as unknown as {
   seenSnake: string[]
   sources: string[]
 }
-const COUNTRIES: Record<string, string> = { ZA: 'South Africa', NA: 'Namibia', BW: 'Botswana', ZW: 'Zimbabwe', MZ: 'Mozambique', SZ: 'Eswatini', LS: 'Lesotho' }
-
 function startCountry() {
   const saved = localStorage.getItem('country')
   if (saved && COUNTRIES[saved]) return saved
-  const region = navigator.language.split('-')[1]?.toUpperCase()
-  return region && COUNTRIES[region] ? region : 'ZA'
+  return guessCountry(Intl.DateTimeFormat().resolvedOptions().timeZone ?? '', navigator.language) ?? ''
 }
 
 /** 0861555777 reads as 0861 555 777. Short codes stay as they are. */
 const spaced = (phone: string) =>
-  phone.replace(/^\+27(\d{2})(\d{3})(\d{4})$/, '+27 $1 $2 $3').replace(/^\+(\d{3})(\d{4})(\d{4})$/, '+$1 $2 $3').replace(/^(0\d{3})(\d{3})(\d{3})$/, '$1 $2 $3')
+  phone.replace(/^\+27(\d{2})(\d{3})(\d{4})$/, '+27 $1 $2 $3').replace(/^\+(\d{3})(\d{4})(\d{4})$/, '+$1 $2 $3').replace(/^\+(2\d{2})(\d{3})(\d{4})$/, '+$1 $2 $3').replace(/^(0\d{3})(\d{3})(\d{3})$/, '$1 $2 $3')
 
 function ContactLine({ c, first }: { c: Contact; first?: boolean }) {
   const href = c.phone ? `tel:${c.phone.replace(/[^\d+*#]/g, '')}` : c.url
@@ -56,12 +54,14 @@ export function Help({ section }: { section?: string }) {
         {urgent.slice(0, 1).map((c) => <ContactLine key={c.name + c.phone} c={c} first />)}
         <label className="field">Country
           <select value={country} onChange={(e) => { setCountry(e.target.value); localStorage.setItem('country', e.target.value) }}>
+            {!country && <option value="">Choose your country</option>}
             {Object.entries(COUNTRIES).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
           </select>
         </label>
       </div>
       <div className="pad stack roomy">
-        {!urgent.length && <p>We have no checked number for this country yet. Go straight to the nearest hospital.</p>}
+        {!country && <p>Choose your country above to see who to call. Do not wait for that: start going to the nearest hospital.</p>}
+        {country && !urgent.length && <p>We have no checked number for this country yet. Go straight to the nearest hospital.</p>}
         <section><h2>While you go</h2><List items={safety.bite.do} ordered /></section>
         <section><h2>Do not</h2><List items={safety.bite.dont} /></section>
         {urgent.length > 1 && <section className="stack"><h2>Other numbers</h2>{urgent.slice(1).map((c) => <ContactLine key={c.name + c.phone} c={c} />)}</section>}
@@ -69,7 +69,7 @@ export function Help({ section }: { section?: string }) {
         <section ref={remover}><h2>There is a snake, nobody is bitten</h2><List items={safety.seenSnake} ordered /></section>
         <section className="stack"><h2>Find a snake remover</h2>
           {removers.map((c) => <ContactLine key={c.name + c.phone} c={c} />)}
-          {!removers.length && <p>We have no checked remover number for this country yet. Ask in a local snake group.</p>}
+          {country && !removers.length && <p>We have no checked remover number for this country yet. Ask in a local snake group.</p>}
         </section>
         <details><summary>Where this advice comes from</summary>
           {checked && <p>These numbers were looked up from the pages below on {checked}. If one does not work, use the next one.</p>}
