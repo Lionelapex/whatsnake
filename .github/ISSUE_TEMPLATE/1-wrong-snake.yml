@@ -1,0 +1,53 @@
+name: The app named the wrong snake
+description: You checked a photo and the answer was wrong.
+title: "Wrong snake: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Was someone bitten? Do not wait for an answer here.** Get medical help now. [Open the bite help](https://lionelapex.github.io/whatsnake/#/help).
+
+        Nobody here can tell you in time whether a snake is dangerous. Keep away from it.
+
+        Everything you write here is public. Leave out your address, phone number and exact location.
+  - type: input
+    id: answer
+    attributes:
+      label: What did the app say?
+      placeholder: "For example: brown house snake, 54%"
+    validations: { required: true }
+  - type: input
+    id: real
+    attributes:
+      label: What snake is it really?
+      description: Write "not sure" if you do not know.
+    validations: { required: true }
+  - type: input
+    id: who
+    attributes:
+      label: How do you know?
+      placeholder: "For example: a snake remover named it, or I compared it with a field guide"
+    validations: { required: true }
+  - type: dropdown
+    id: warning
+    attributes:
+      label: Did the app show a red warning?
+      options: ["Yes", "No", "I do not remember"]
+    validations: { required: true }
+  - type: input
+    id: place
+    attributes:
+      label: Which country and region was it in?
+      description: A province or nearest big town is enough.
+  - type: textarea
+    id: photo
+    attributes:
+      label: Photo
+      description: Drag the photo into this box if you want to share it. Everyone can see it, and the file may contain the place where it was taken. A screenshot of the photo is safer. Only share a photo you took or may share.
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: About the photo
+      options:
+        - label: If I added a photo, I took it or I have permission to share it publicly.
+          required: true
