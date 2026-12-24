@@ -1,6 +1,6 @@
 # Build contract (shared by everyone working on this repo)
 
-**Product.** Free, open source, mobile-first installable web app (PWA). Photograph or upload a snake (or other
+**Product.** WhatSnake. Free, open source, mobile-first installable web app (PWA). Photograph or upload a snake (or other
 creature) and get the likely species with percentages, plus what to do next. Main audience: people in South Africa and
 southern Africa who find a snake in the yard, e.g. members of the "Snakes of Southern Africa" Facebook group.
 
