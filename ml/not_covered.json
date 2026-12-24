@@ -1,11 +1,6 @@
 {
  "rareMedicalNotCovered": [
   {
-   "id": "116502",
-   "scientificName": "Atractaspis duerdeni",
-   "observationsWorld": 10
-  },
-  {
    "id": "30821",
    "scientificName": "Causus bilineatus",
    "observationsWorld": 9
@@ -56,11 +51,6 @@
    "observationsWorld": 5
   },
   {
-   "id": "94806",
-   "scientificName": "Atheris mabuensis",
-   "observationsWorld": 4
-  },
-  {
    "id": "116512",
    "scientificName": "Atractaspis watsoni",
    "observationsWorld": 4
@@ -69,11 +59,6 @@
    "id": "30860",
    "scientificName": "Bitis worthingtoni",
    "observationsWorld": 4
-  },
-  {
-   "id": "31007",
-   "scientificName": "Proatheris superciliaris",
-   "observationsWorld": 5
   },
   {
    "id": "27720",
@@ -116,19 +101,9 @@
    "observationsWorld": 3
   },
   {
-   "id": "73701",
-   "scientificName": "Bitis inornata",
-   "observationsWorld": 5
-  },
-  {
    "id": "30993",
    "scientificName": "Pseudocerastes fieldi",
    "observationsWorld": 24
-  },
-  {
-   "id": "116499",
-   "scientificName": "Atractaspis congica",
-   "observationsWorld": 2
   },
   {
    "id": "145958",

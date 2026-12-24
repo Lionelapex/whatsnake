@@ -3,8 +3,8 @@
 WhatSnake looks at a photo and says which African snake it most likely is. This page shows how it learns, first in
 plain words and then in technical detail.
 
-**Where things stand on 24 December 2026:** the first round of training is finished and running in the app as a
-test version. It is not good enough to rely on yet. All scores are in [ml/REPORT.md](../ml/REPORT.md).
+**Where things stand on 24 December 2026:** two rounds of training are finished, and the second one is running in
+the app as a test version. It is not good enough to rely on yet. All scores are in [ml/REPORT.md](../ml/REPORT.md).
 
 ## The whole picture
 
@@ -49,8 +49,8 @@ The model also learns what is *not* a snake, such as lizards, worms, spiders, fr
 ```mermaid
 flowchart TD
     A[Photos downloaded] --> B[Remove broken files<br/>and near copies]
-    B --> C[49,913 photos kept]
-    C --> D[34,544 for learning]
+    B --> C[70,094 photos kept]
+    C --> D[54,725 for learning]
     C --> E[5,958 for practice tests]
     C --> F[9,219 for the final exam]
     C --> G[192 of rare snakes<br/>it was never taught]
@@ -111,18 +111,23 @@ flowchart TD
     E -- No --> G[Say it is not sure:<br/>treat it as dangerous]
 ```
 
-**Round 1 scores** on the 9,219 final exam photos:
+**The scores** on the 9,219 final exam photos. Both rounds took the same exam:
 
-| Test | Score |
-|---|---|
-| Right snake comes first | 62% |
-| Right snake is in the top three | 80% |
-| Dangerous snake gets a non-dangerous first answer | 16% |
-| Dangerous snake gets no red warning at all | 1.1% |
-| Other snakes that get a red warning anyway | 39% |
-| When the app says "very likely", it is right | 95% |
+| Test | Round 1 | Round 2, in the app now |
+|---|---|---|
+| Right snake comes first | 62% | 66% |
+| Right snake is in the top three | 80% | 82% |
+| Dangerous snake gets a non-dangerous first answer | 16% | 14% |
+| Dangerous snake gets no red warning at all | 1.1% | 0.7% |
+| Other snakes that get a red warning anyway | 39% | 38% |
+| Photos without a snake that get a red warning anyway | 15% | 18% |
+| When the app says "very likely", it is right | 95% | 96% |
 
-It is weakest in East, Central and West Africa, and on snakes with few photos.
+Round 2 did not start again from the beginning. It carried on from the round 1 model with about 20,000 more photos. After that
+we mixed the two: 60% of round 2 and 40% of round 1. That mix did slightly better on the practice photos than round 2 alone.
+
+It is weakest in East, Central and West Africa, and on snakes with few photos. Five snakes were added in
+round 2 from very few photos. The app warned about all 26 photos of them, but it did not name any of them correctly.
 
 ## Step 6: Into the app
 
@@ -139,8 +144,8 @@ flowchart TD
 ```
 
 A search of the iNaturalist records on 24 December 2026 found 47,256 confirmed snake sightings in and around Africa.
-About 200 species have enough photos to learn from, and 111 of them were not in the first list. The first model
-knows 194 of them.
+About 200 species have enough photos to learn from, and 111 of them were not in the first list. The model
+knows 199 snakes now.
 
 The amount of data is very uneven. These dangerous snakes are important and still need many more photos:
 
@@ -164,7 +169,7 @@ To help find them, see [COLLECT-PHOTOS.md](COLLECT-PHOTOS.md).
 | Optimiser | AdamW, warm-up then cosine decay, lower learning rate for earlier layers |
 | Loss | Cross-entropy with label smoothing 0.05 |
 | Class balance | Weighted sampling, weight = photos in class to the power of -0.4 |
-| Stability | Moving average of the weights, gradient clipping, checkpoint every 600 steps |
+| Stability | Moving average of the weights, gradient clipping, checkpoint every 600 steps, blend with the earlier model |
 | Percentages | Temperature scaling on the practice photos, so that 80% means about 80% |
 | Copies | Perceptual hash, near copies removed across the piles |
 | Phone format | ONNX with weights stored in 8 bits, run with ONNX Runtime Web |

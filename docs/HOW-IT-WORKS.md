@@ -27,10 +27,10 @@ This page follows one photo through the app, from the first tap to the answer. Y
 flowchart TD
     A[You take or upload a photo] --> B[You frame the snake<br/>in a square]
     B --> C[The phone makes<br/>the square small]
-    C --> D[The model gives a percentage<br/>to 212 kinds of animals]
-    D --> E{Do the dangerous snakes<br/>add up to 6% or more?}
+    C --> D[The model gives a percentage<br/>to 217 kinds of animals]
+    D --> E{Do the dangerous snakes<br/>add up to 5% or more?}
     E -- Yes --> F[Red warning first]
-    E -- No --> G{Is the best match<br/>at least 45%?}
+    E -- No --> G{Is the best match<br/>at least 49%?}
     G -- Yes --> H[Shows the best match<br/>and the other options]
     G -- No --> I[Says it is not sure:<br/>treat it as dangerous]
 ```
@@ -69,9 +69,9 @@ The model always looks at a small square of 256 by 256 dots. The app shrinks you
 
 ## Step 5: The model compares it
 
-The model learned from thousands of photos with a known name. It gives a percentage to each of 212 kinds:
+The model learned from thousands of photos with a known name. It gives a percentage to each of 217 kinds:
 
-- 194 kinds of snake,
+- 199 kinds of snake,
 - "a snake not on our list",
 - 17 other groups, such as lizards, frogs, spiders, birds and "something else".
 
@@ -81,7 +81,7 @@ All the percentages together make 100%. The model runs in a separate part of the
 
 ## Step 6: The app decides if it must warn you
 
-The app does not simply show the highest percentage. First it adds up the percentages of **all** the snakes that are marked deadly or dangerous. If they come to **6% or more**, the red warning comes first, even when a harmless snake has a higher percentage.
+The app does not simply show the highest percentage. First it adds up the percentages of **all** the snakes that are marked deadly or dangerous. If they come to **5% or more**, the red warning comes first, even when a harmless snake has a higher percentage.
 
 Here is an example with made-up numbers:
 
@@ -94,15 +94,15 @@ Here is an example with made-up numbers:
 
 The harmless snake is far ahead. But the cobra and the mamba add up to 8%, so the app shows the red warning, and it names the cobra.
 
-This gives many false alarms. In our test, 39% of the other snakes got a red warning too. We accept that, because missing a dangerous snake is worse. Even so, 1.1% of the dangerous snakes in the test got no red warning.
+This gives many false alarms. In our test, 38% of the other snakes got a red warning too, and so did 18% of the photos without a snake. We accept that, because missing a dangerous snake is worse. Even so, 0.7% of the dangerous snakes in the test got no red warning.
 
 When there is no red warning, the highest percentage decides the words:
 
 | Highest percentage | What the app says |
 |---|---|
 | 84% or more | Very likely |
-| 45% up to 84% | Probably |
-| Below 45% | Not sure about this one. Treat it as dangerous |
+| 49% up to 84% | Probably |
+| Below 49% | Not sure about this one. Treat it as dangerous |
 
 If the best match is "a snake not on our list", the app says that it cannot name the snake, however high the percentage is.
 
@@ -149,7 +149,7 @@ The model runs on your phone, so the check itself does not send your photo anywh
 ## What it cannot do
 
 - It cannot prove that a snake is safe. Nothing can do that from a photo.
-- It cannot name every snake. The app has pages about 282 snakes, and the model can name 194 of them.
+- It cannot name every snake. The app has pages about 282 snakes, and the model knows 199 of them. Five of those were added from very few photos, and it hardly ever names them correctly yet.
 - It can give a wrong name to a snake that it was never taught.
 - It is weaker in East, Central and West Africa than in southern and North Africa.
 

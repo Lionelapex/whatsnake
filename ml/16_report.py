@@ -25,7 +25,14 @@ no=[J[i]['scientificName'] for i in L['dangerIds'] if i not in e['rec']]
 if no: w('\nDangerous species with no test photo at all: '+', '.join(no)+'.')
 ad=e['rec'].get('1250150'); 
 if ad: w(f"\n*Toxicodryas adamantea* has danger level \"unknown\", so it is not counted as dangerous above: {ad['testPhotos']} test photos, {pc(ad['recall'])} right first.")
-w('\n## Dangerous species the model was not trained on\n\nToo few photos to train on ('+str(sum(u['photos'] for u in e['U']))+' photos in all). The model cannot name them. The question is only whether the warning shows: it did for '+f"{sum(u['flagged'] for u in e['U'])} of {sum(u['photos'] for u in e['U'])}.")
+NEW=[u for u in e['U'] if u['name'] in J]; OLD=[u for u in e['U'] if u['name'] not in J]; tot=lambda q,k:sum(u.get(k,0) for u in q)
+if NEW:
+    from common import CLASSES,IDX; import numpy as np
+    from common import table
+    q=np.load(f'{W}/pred_{N}.npz'); f=table(W).set_index('photo'); z=dict(zip(q['photo'],q['z'])); w('\n## Snakes added after the first round\n\nThey have very few photos, so none could be set aside for the main test. These photos were not used in training and are not counted in the\ntables above.\n\n| Species | Training photos | Photos to check with | Right first | In top 3 | Warning shown |\n|---|---|---|---|---|---|')
+    for u in NEW:
+        k=IDX[u['name']]; ph=f.index[f.cls=='unseen:'+u['name']]; o_=[np.argsort(-z[p])[:3] for p in ph]; w(f"| {common.get(u['name'],'')} (*{J[u['name']]['scientificName']}*) | {int(((f.cls==u['name'])&(f.split=='train')).sum())} | {u['photos']} | {sum(t[0]==k for t in o_)} | {sum(k in t for t in o_)} | {u['flagged']} |")
+w('\n## Dangerous species the model was not trained on\n\nToo few photos to train on ('+str(tot(OLD,'photos'))+' photos in all). The model cannot name them. The question is only whether the warning shows: it did for '+f"{tot(OLD,'flagged')} of {tot(OLD,'photos')}.")
 w('\n## Most common mistakes\n\nDangerous snake, top answer not dangerous: '+'; '.join(f"{a} as {c} ({n})" for (a,c),n in e['bad'][:14])+'.\n\nAll classes: '+'; '.join(f"{a} as {c} ({n})" for (a,c),n in e['conf'][:14])+'.')
 wk=sorted([(x['recall'],x['testPhotos'],x['name']) for i,x in e['rec'].items() if i.isdigit() and x['testPhotos']>=20])[:12]; w('\nWeakest species with at least 20 test photos: '+', '.join(f"{n} ({pc(r)})" for r,_,n in wk)+'.')
 BA=BR['testAfter2021']; w(f"\n## What the fine-tuning added\n\n| 2022 or later | Starting model + new last layer | This model |\n|---|---|---|\n| Snakes: right species first | {pc(BA['snakeTop1'])} | {pc(A['snakeTop1'])} |\n| Snakes: in top 3 | {pc(BA['snakeTop3'])} | {pc(A['snakeTop3'])} |\n| Dangerous snake, top answer not dangerous | {pc(BA['dangerousTopIsNotDangerous'])} | {pc(A['dangerousTopIsNotDangerous'])} |")

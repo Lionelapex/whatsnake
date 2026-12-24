@@ -52,7 +52,7 @@ WhatSnake is a free, open source web app for Africa. You take a photo of a snake
 
 ## What it does
 
-The app has pages about 282 African snakes, and 231 of them have a picture. The part that recognises photos, called the model, can name 194 of those snakes. It can also say that a photo looks like something else, such as a lizard, a frog or an object. A snake that the model was never taught can get the wrong name.
+The app has pages about 282 African snakes, and 231 of them have a picture. The part that recognises photos, called the model, knows 199 of those snakes. Five of them were added recently from very few photos, and it hardly ever names those five correctly yet. It can also say that a photo looks like something else, such as a lizard, a frog or an object. A snake that the model was never taught can get the wrong name.
 
 The model runs on the phone itself. It is a download of about 35 MB, which happens once. After the first photo check, checking photos also works without signal.
 
@@ -97,27 +97,28 @@ flowchart LR
 ```
 
 1. You take or upload a photo, and frame the snake in a square.
-2. The model on your phone compares it with 212 kinds: 194 snakes, "a snake not on our list" and 17 other groups.
-3. The app adds up the percentages of all the dangerous snakes. If they come to 6% or more, it shows the red warning first.
+2. The model on your phone compares it with 217 kinds: 199 snakes, "a snake not on our list" and 17 other groups.
+3. The app adds up the percentages of all the dangerous snakes. If they come to 5% or more, it shows the red warning first.
 4. You see the best matches, and you can compare them with your photo.
 
 **[docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) explains every step in plain words, with pictures and an example.**
 
 ## How good it is right now
 
-These are the scores of the first training round. They come from 9,219 test photos that the model had never seen. The full report, with all the weak spots, is in [ml/REPORT.md](ml/REPORT.md).
+These are the scores of the second training round, which is the model in the app now. They come from 9,219 test photos that were not used in training. The first round was tested on the same photos, so you can compare the two. The full report, with all the weak spots, is in [ml/REPORT.md](ml/REPORT.md).
 
-| What we measured | Score |
-|---|---|
-| The right snake comes first | 62% |
-| The right snake is in the top three | 80% |
-| A dangerous snake gets a first answer that is not dangerous | 16% |
-| A dangerous snake gets no red warning at all | 1.1% |
-| Another snake gets a red warning anyway | 39% |
+| What we measured | First round | Now |
+|---|---|---|
+| The right snake comes first | 62% | 66% |
+| The right snake is in the top three | 80% | 82% |
+| A dangerous snake gets a first answer that is not dangerous | 16% | 14% |
+| A dangerous snake gets no red warning at all | 1.1% | 0.7% |
+| Another snake gets a red warning anyway | 39% | 38% |
+| A photo without a snake gets a red warning anyway | 15% | 18% |
 
-In plain words: about 4 in 10 snakes get the wrong name first. About 1 in 90 photos of a dangerous snake got no red warning. **So a result without a warning never means that a snake is safe.** Blurry, dark or distant phone photos will probably do worse than the test photos.
+In plain words: about 1 in 3 snakes get the wrong name first. About 1 in 130 photos of a dangerous snake got no red warning. **So a result without a warning never means that a snake is safe.** Blurry, dark or distant phone photos will probably do worse than the test photos.
 
-A second training round with more photos is planned. [docs/TRAINING.md](docs/TRAINING.md) explains how the training works, with diagrams.
+More training rounds will follow as more photos come in. [docs/TRAINING.md](docs/TRAINING.md) explains how the training works, with diagrams.
 
 ## Set it up on your computer
 
@@ -331,7 +332,7 @@ You do not need to know these to use or run the app.
 
 **Why does it warn about harmless snakes?** On purpose. The app warns early, because missing a dangerous snake is worse than a false alarm.
 
-**Can it name every snake in Africa?** No. It can name 194, and some dangerous ones are missing.
+**Can it name every snake in Africa?** No. It knows 199, and some dangerous ones are missing.
 
 **Can I break the real app if I change the code?** No. You work in your own copy. The owner decides what goes into the app.
 
