@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { decide, percent, softmax } from '../src/lib/decide'
+import classes from '../ml/classes.json'
+import species from '../data/species.json'
+import groups from '../data/groups.json'
 import type { Danger } from '../src/lib/types'
 
 const danger: Record<string, Danger> = { mamba: 'deadly', cobra: 'deadly', mole: 'harmless', house: 'harmless', slug: 'harmless', odd: 'unknown', 'group:scorpion': 'dangerous' }
@@ -30,8 +33,17 @@ describe('decide', () => {
     expect(decide(g({ 'group:other': 0.8, mamba: 0.2 }), t, d).top?.id).toBe('group:other')
     expect(decide(g({ 'group:other': 0.35, mole: 0.3 }), t, d).top).not.toBeNull()
   })
+  it('never sounds sure about a snake it cannot name', () => {
+    expect(decide(g({ 'group:other-snake': 0.95, mole: 0.05 }), t, d).certainty).toBe('unsure')
+  })
   it('does not raise the snake warning for other animals', () => {
     expect(decide(g({ 'group:scorpion': 0.9, mole: 0.1 }), t, d).warnAbout).toBeNull()
+  })
+})
+
+describe('content', () => {
+  it('has an entry for every class the model can answer', () => {
+    for (const c of classes) expect(species.some((s) => s.id === c.id) || groups.some((x) => x.id === c.id), c.id).toBe(true)
   })
 })
 

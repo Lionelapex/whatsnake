@@ -72,7 +72,7 @@ export function Help({ section }: { section?: string }) {
           {!removers.length && <p>We have no checked remover number for this country yet. Ask in a local snake group.</p>}
         </section>
         <details><summary>Where this advice comes from</summary>
-          {checked && <p>Phone numbers were last checked on {checked}.</p>}
+          {checked && <p>These numbers were looked up from the pages below on {checked}. If one does not work, use the next one.</p>}
           <ul>{[...new Set([...safety.sources, ...here.map((c) => c.source)])].map((u) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{u.replace(/^https?:\/\/(www\.)?/, '')}</a></li>)}</ul>
         </details>
       </div>

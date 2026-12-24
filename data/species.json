@@ -1,0 +1,5292 @@
+[
+ {
+  "id": "30481",
+  "scientificName": "Naja anchietae",
+  "commonName": "Anchieta's cobra",
+  "otherNames": [
+   "Angolan cobra"
+  ],
+  "afrikaansName": null,
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Neurotoxic and cytotoxic (affects breathing and damages tissue)",
+  "medicalNote": "Can stop breathing and may cause blistering and tissue damage. Go to hospital immediately.",
+  "adultLengthCm": [
+   130,
+   250
+  ],
+  "lookFor": [
+   "Large brown, yellowish or banded snake",
+   "Spreads a wide hood",
+   "Dark band on the throat in many"
+  ],
+  "habitat": "Dry savanna and woodland, often near termite mounds.",
+  "range": "Northern Namibia, northern and western Botswana, western Zimbabwe and Angola.",
+  "behaviour": "Mostly active at night. May bask near its shelter. Does not spit.",
+  "confusedWith": [
+   "106446",
+   "30477",
+   "30487",
+   "28948"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/anchietas-cobra/",
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-anchietas-cobra/",
+   "https://www.africansnakebiteinstitute.com/articles/cobras-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/30481"
+  ]
+ },
+ {
+  "id": "30405",
+  "scientificName": "Dendroaspis polylepis",
+  "commonName": "Black mamba",
+  "otherNames": [],
+  "afrikaansName": "Swartmamba",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Neurotoxic (affects nerves and breathing)",
+  "medicalNote": "A bite can stop breathing within hours, sometimes much sooner. Call for help and get to hospital immediately. Antivenom works, and breathing support saves lives.",
+  "adultLengthCm": [
+   200,
+   380
+  ],
+  "lookFor": [
+   "Long, slender grey, olive or brown body, not usually black",
+   "Long coffin-shaped head with a slight smile",
+   "Inside of the mouth is inky black",
+   "May lift its head and spread a narrow hood"
+  ],
+  "habitat": "Bushveld, savanna, rocky hills, termite mounds and tree holes. Sometimes farm buildings.",
+  "range": "KwaZulu-Natal, Mpumalanga, Limpopo, North West and northern Gauteng, Eswatini, Zimbabwe, Mozambique, Botswana and northern Namibia.",
+  "behaviour": "Fast and alert. Active by day. Prefers to escape but may strike several times if cornered.",
+  "confusedWith": [
+   "56629",
+   "28948",
+   "30358",
+   "30411",
+   "106446",
+   "797733",
+   "28771",
+   "28447"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-black-mamba/",
+   "https://www.africansnakebiteinstitute.com/articles/not-every-dark-snake-is-a-black-mamba/",
+   "https://www.africansnakebiteinstitute.com/articles/snake-comparison-olive-grass-snake-vs-black-mamba/",
+   "https://www.inaturalist.org/taxa/30405"
+  ]
+ },
+ {
+  "id": "30478",
+  "scientificName": "Naja nigricincta woodi",
+  "commonName": "Black spitting cobra",
+  "otherNames": [
+   "Wood's cobra"
+  ],
+  "afrikaansName": "Swartspoegkobra",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Can cause severe swelling and tissue damage. How well antivenom works is unclear. Go to hospital at once. Venom in the eyes needs rinsing at once, then a doctor.",
+  "adultLengthCm": [
+   120,
+   200
+  ],
+  "lookFor": [
+   "Shiny jet black above and below",
+   "Spreads a hood and can spit",
+   "Young ones are grey with a black head"
+  ],
+  "habitat": "Rocky dry country and riverbeds.",
+  "range": "Southern Namibia, Namaqualand, the Northern Cape and south to the Cederberg.",
+  "behaviour": "Active by day and wary. Usually flees but spits readily when cornered.",
+  "confusedWith": [
+   "28948",
+   "30487",
+   "30477"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/articles/spitting-snakes-of-southern-africa/",
+   "https://www.africansnakebiteinstitute.com/articles/alternate-antivenoms/",
+   "https://www.inaturalist.org/taxa/30478"
+  ]
+ },
+ {
+  "id": "30476",
+  "scientificName": "Naja nigricollis",
+  "commonName": "Black-necked spitting cobra",
+  "otherNames": [],
+  "afrikaansName": "Swartkeelspoegkobra",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Causes severe swelling and tissue damage and can kill. Go to hospital at once. Venom in the eyes needs rinsing at once, then a doctor.",
+  "adultLengthCm": [
+   120,
+   220
+  ],
+  "lookFor": [
+   "Large grey, olive or black snake",
+   "Broad black throat, sometimes with a pink or red bar",
+   "Spreads a hood and can spit"
+  ],
+  "habitat": "Moist savanna and around buildings.",
+  "range": "Far northern Namibia (Zambezi Region), northern Botswana and further north. Rare in southern Africa.",
+  "behaviour": "Alert and quick to spit. Active by day or night.",
+  "confusedWith": [
+   "30488",
+   "30477",
+   "797733",
+   "30405"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/black-necked-spitting-cobra/",
+   "https://www.africansnakebiteinstitute.com/articles/spitting-snakes-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/30476"
+  ]
+ },
+ {
+  "id": "30358",
+  "scientificName": "Dispholidus typus",
+  "commonName": "Boomslang",
+  "otherNames": [
+   "Tree snake"
+  ],
+  "afrikaansName": "Boomslang",
+  "family": "Colubridae",
+  "danger": "deadly",
+  "venomType": "Haemotoxic (stops blood from clotting)",
+  "medicalNote": "Stops blood from clotting and can kill. Symptoms may take many hours or more than a day to start, so go to hospital at once even if the person feels fine. There is a specific antivenom, ordered by the hospital.",
+  "adultLengthCm": [
+   110,
+   200
+  ],
+  "lookFor": [
+   "Very large eyes on a short, egg-shaped head",
+   "Males usually green, some with black-edged scales. Females usually brown",
+   "Rough, keeled scales",
+   "Young ones are grey-brown with a bright green eye and a white or yellow throat"
+  ],
+  "habitat": "Trees and shrubs in savanna, fynbos, forest edge and gardens.",
+  "range": "Most of southern Africa except the driest treeless west and the highest ground.",
+  "behaviour": "Shy and lives in trees. Puffs up its neck before striking. Bites are rare and mostly happen to people who handle it.",
+  "confusedWith": [
+   "29073",
+   "29080",
+   "30411",
+   "28334",
+   "30405",
+   "29084",
+   "28948",
+   "82808",
+   "29093"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/boomslang/",
+   "https://www.africansnakebiteinstitute.com/articles/colour-variation-in-boomslang/",
+   "https://www.africansnakebiteinstitute.com/articles/snake-comparison-black-mamba-vs-boomslang/",
+   "https://www.africansnakebiteinstitute.com/articles/what_is_the_deadliest_snake_in_southern_africa/",
+   "https://www.inaturalist.org/taxa/30358"
+  ]
+ },
+ {
+  "id": "797733",
+  "scientificName": "Naja subfulva",
+  "commonName": "Brown forest cobra",
+  "otherNames": [
+   "Forest cobra"
+  ],
+  "afrikaansName": "Boskobra",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Neurotoxic and cytotoxic (affects breathing and damages tissue)",
+  "medicalNote": "Can stop breathing. Bites are rare but life-threatening. Go to hospital immediately.",
+  "adultLengthCm": [
+   150,
+   270
+  ],
+  "lookFor": [
+   "Large, glossy snake",
+   "Front half yellowish-brown, often flecked with black",
+   "Gets darker to shiny black towards the tail",
+   "Spreads a long, narrow hood"
+  ],
+  "habitat": "Coastal forest, thicket and wooded savanna near water.",
+  "range": "Northern KwaZulu-Natal, Mozambique and eastern Zimbabwe.",
+  "behaviour": "Alert and quick to flee. Climbs and swims well. Does not spit.",
+  "confusedWith": [
+   "30405",
+   "106446",
+   "30488",
+   "28948",
+   "116531"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-forest-cobra/",
+   "https://www.africansnakebiteinstitute.com/articles/cobras-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/797733"
+  ]
+ },
+ {
+  "id": "30487",
+  "scientificName": "Naja nivea",
+  "commonName": "Cape cobra",
+  "otherNames": [
+   "Yellow cobra"
+  ],
+  "afrikaansName": "Geelslang",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Neurotoxic (affects nerves and breathing)",
+  "medicalNote": "Among the most dangerous snakes in southern Africa. A bite can stop breathing within hours. Go to hospital immediately. Antivenom works, and breathing support saves lives.",
+  "adultLengthCm": [
+   120,
+   170
+  ],
+  "lookFor": [
+   "Yellow, golden, brown, speckled or almost black",
+   "Lifts its front body and spreads a broad hood",
+   "Smooth, fairly slender body with a broad head",
+   "Young ones have a dark band on the throat"
+  ],
+  "habitat": "Fynbos, Karoo scrub, dry savanna, farms and around houses.",
+  "range": "Western, Northern and Eastern Cape, Free State, North West, southern Botswana, southern Namibia and western Lesotho.",
+  "behaviour": "Active by day. Does not spit. Often enters buildings looking for rodents or shade.",
+  "confusedWith": [
+   "28948",
+   "30478",
+   "106446",
+   "30652",
+   "28981"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/cape-cobra/",
+   "https://www.africansnakebiteinstitute.com/articles/cobras-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/30487"
+  ]
+ },
+ {
+  "id": "30464",
+  "scientificName": "Aspidelaps lubricus",
+  "commonName": "Coral snake",
+  "otherNames": [
+   "Cape coral snake",
+   "Coral shield cobra",
+   "Kunene coral snake"
+  ],
+  "afrikaansName": "Koraalslang",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Mainly neurotoxic (affects nerves and breathing)",
+  "medicalNote": "Can affect breathing. A two-year-old child in Namibia died from a bite in 2020. No antivenom is made for it. Go to hospital immediately.",
+  "adultLengthCm": [
+   30,
+   80
+  ],
+  "lookFor": [
+   "Small orange, coral or pinkish snake with black bands",
+   "Northern animals can be plain grey or brown with a dark head",
+   "Large scale on the snout",
+   "Can spread a narrow hood"
+  ],
+  "habitat": "Dry rocky and sandy country, scrub and river valleys.",
+  "range": "Western, Northern and Eastern Cape dry areas, Namibia and southern Angola.",
+  "behaviour": "Active at night. Rears up, hisses and strikes when disturbed. Sometimes enters houses.",
+  "confusedWith": [
+   "30461",
+   "28455",
+   "30477",
+   "116525",
+   "29018"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/cape-coral-snake-2/",
+   "https://www.africansnakebiteinstitute.com/snake/kunene-shield-cobra/",
+   "https://pubmed.ncbi.nlm.nih.gov/38043715/",
+   "https://www.inaturalist.org/taxa/30464"
+  ]
+ },
+ {
+  "id": "28338",
+  "scientificName": "Thelotornis mossambicanus",
+  "commonName": "Eastern vine snake",
+  "otherNames": [
+   "Eastern twig snake"
+  ],
+  "afrikaansName": "Oostelike takslang",
+  "family": "Colubridae",
+  "danger": "deadly",
+  "venomType": "Haemotoxic (stops blood from clotting)",
+  "medicalNote": "Stops blood from clotting. Deaths have been reported from further north, though none in South Africa. Symptoms can be slow to start. There is no antivenom. Go to hospital at once even if the person feels fine.",
+  "adultLengthCm": [
+   80,
+   150
+  ],
+  "lookFor": [
+   "Very thin, twig-like grey-brown body with fine flecks",
+   "Long, pointed, arrow-shaped head",
+   "Large eye with a keyhole-shaped pupil",
+   "Sits very still in bushes and looks like a branch"
+  ],
+  "habitat": "Trees and shrubs in moist savanna and coastal forest.",
+  "range": "Mozambique and eastern Zimbabwe, and further north.",
+  "behaviour": "Relies on camouflage. Puffs up its neck and strikes if provoked. Bites are rare.",
+  "confusedWith": [
+   "30358",
+   "28334",
+   "1714705",
+   "29073"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/eastern-vine-snake-2/",
+   "https://www.africansnakebiteinstitute.com/articles/vine-snakes-of-africa-2/",
+   "https://www.inaturalist.org/taxa/28338"
+  ]
+ },
+ {
+  "id": "30853",
+  "scientificName": "Bitis gabonica",
+  "commonName": "Gaboon adder",
+  "otherNames": [
+   "Gaboon viper",
+   "East African Gaboon adder"
+  ],
+  "afrikaansName": "Gaboenadder",
+  "family": "Viperidae",
+  "danger": "deadly",
+  "venomType": "Mostly cytotoxic (damages tissue), with effects on blood and heart",
+  "medicalNote": "A large amount of potent venom can be injected. Bites are very rare but are a life-threatening emergency. Antivenom works against it. Go to hospital at once.",
+  "adultLengthCm": [
+   90,
+   170
+  ],
+  "lookFor": [
+   "Very thick body with a neat pattern of purple, brown and buff shapes",
+   "Huge pale leaf-shaped head with a thin dark line down the middle",
+   "Dark triangle behind each eye",
+   "Looks like dead leaves on the ground"
+  ],
+  "habitat": "Coastal and lowland forest, thicket and forest edge.",
+  "range": "Northern KwaZulu-Natal (Mtunzini northwards), Mozambique and eastern Zimbabwe.",
+  "behaviour": "Very placid and slow. Lies hidden in leaf litter and may hiss loudly if disturbed.",
+  "confusedWith": [
+   "30851"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/gaboon-adder/",
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-gaboon-adder/",
+   "https://www.inaturalist.org/taxa/30853"
+  ]
+ },
+ {
+  "id": "30411",
+  "scientificName": "Dendroaspis angusticeps",
+  "commonName": "Green mamba",
+  "otherNames": [
+   "Eastern green mamba"
+  ],
+  "afrikaansName": "Groenmamba",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Neurotoxic (affects nerves and breathing)",
+  "medicalNote": "Causes swelling and can affect breathing. Bites are rare but can kill. Antivenom works against it. Go to hospital immediately.",
+  "adultLengthCm": [
+   150,
+   250
+  ],
+  "lookFor": [
+   "Long, smooth, bright green body with no black spots",
+   "Long, narrow, coffin-shaped head with a small eye",
+   "Pale green belly",
+   "Usually up in trees or dense shrubs"
+  ],
+  "habitat": "Coastal forest, thicket and leafy coastal gardens.",
+  "range": "East coast from the far northern Eastern Cape through KwaZulu-Natal and Mozambique, and eastern Zimbabwe. In South Africa rarely far from the sea.",
+  "behaviour": "Shy and tree-living. Seldom comes to the ground.",
+  "confusedWith": [
+   "29073",
+   "29080",
+   "30358",
+   "29084",
+   "29093",
+   "797739"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/green-mamba/",
+   "https://www.africansnakebiteinstitute.com/articles/more-info-on-the-green-mamba/",
+   "https://www.africansnakebiteinstitute.com/articles/not-every-green-snake-is-a-green-mamba/",
+   "https://www.inaturalist.org/taxa/30411"
+  ]
+ },
+ {
+  "id": "30488",
+  "scientificName": "Naja mossambica",
+  "commonName": "Mozambique spitting cobra",
+  "otherNames": [
+   "Mfezi"
+  ],
+  "afrikaansName": "Mosambiekse spoegkobra",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Causes severe pain, swelling and tissue damage. Deaths are rare. Antivenom works against it and is given in hospital. Venom in the eyes needs rinsing at once, then a doctor.",
+  "adultLengthCm": [
+   90,
+   170
+  ],
+  "lookFor": [
+   "Grey, brown or olive, with dark-edged scales",
+   "Salmon-pink or orange throat with uneven black bars",
+   "Spreads a hood",
+   "Can spit venom about 2 to 3 m"
+  ],
+  "habitat": "Savanna, bushveld, gardens and houses, often near water.",
+  "range": "KwaZulu-Natal, Mpumalanga, Limpopo, Gauteng, North West, Eswatini, eastern Botswana, northern Namibia, Zimbabwe and Mozambique.",
+  "behaviour": "Active mostly at night. Enters homes and bites people in their sleep. Spits readily, with or without raising a hood.",
+  "confusedWith": [
+   "30652",
+   "106446",
+   "30476",
+   "30477",
+   "56629",
+   "28948",
+   "797733",
+   "539396"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/mozambique-spitting-cobra/",
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-mozambique-spitting-cobra-2/",
+   "https://www.africansnakebiteinstitute.com/articles/spitting-snakes-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/30488"
+  ]
+ },
+ {
+  "id": "1545887",
+  "scientificName": "Hemachatus nyangensis",
+  "commonName": "Nyanga rinkhals",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Not studied, assumed similar to the rinkhals",
+  "medicalNote": "Nothing is recorded about bites. Treat as a rinkhals bite and go to hospital at once.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Stocky, dark or banded snake with a hood",
+   "Pale band or bands across the throat",
+   "Rough-looking keeled scales"
+  ],
+  "habitat": "High mountain grassland.",
+  "range": "Nyanga area, eastern Zimbabwe. Not seen since 1988 and possibly extinct.",
+  "behaviour": "Hardly known. Assumed to behave like the rinkhals.",
+  "confusedWith": [
+   "30652",
+   "30488"
+  ],
+  "sources": [
+   "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0291432",
+   "https://www.inaturalist.org/taxa/1545887"
+  ]
+ },
+ {
+  "id": "1714705",
+  "scientificName": "Thelotornis oatesi",
+  "commonName": "Oates's vine snake",
+  "otherNames": [
+   "Oates's twig snake",
+   "Often listed as Thelotornis capensis oatesi"
+  ],
+  "afrikaansName": null,
+  "family": "Colubridae",
+  "danger": "deadly",
+  "venomType": "Haemotoxic (stops blood from clotting)",
+  "medicalNote": "Stops blood from clotting. Deaths have been reported from further north, though none in South Africa. Symptoms can be slow to start. There is no antivenom. Go to hospital at once even if the person feels fine.",
+  "adultLengthCm": [
+   80,
+   160
+  ],
+  "lookFor": [
+   "Very thin, twig-like grey-brown body with fine flecks",
+   "Long, pointed, arrow-shaped head",
+   "Large eye with a keyhole-shaped pupil",
+   "Sits very still in bushes and looks like a branch"
+  ],
+  "habitat": "Trees and shrubs in savanna and woodland.",
+  "range": "Northern Namibia, northern Botswana, Zimbabwe and further north.",
+  "behaviour": "Relies on camouflage. Puffs up its neck and strikes if provoked. Bites are rare.",
+  "confusedWith": [
+   "30358",
+   "28334",
+   "28338",
+   "29073"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/southern-vine-snake/",
+   "https://publication.plazi.org/GgServer/html/F55887A5FF24FF9CB6019546FCD82EB7",
+   "https://www.inaturalist.org/taxa/1714705"
+  ]
+ },
+ {
+  "id": "30851",
+  "scientificName": "Bitis arietans",
+  "commonName": "Puff adder",
+  "otherNames": [
+   "Common puff adder"
+  ],
+  "afrikaansName": "Pofadder",
+  "family": "Viperidae",
+  "danger": "deadly",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Causes severe pain, swelling and tissue damage, and can be fatal without treatment. Antivenom works against it and is given in hospital. Go to hospital at once.",
+  "adultLengthCm": [
+   70,
+   140
+  ],
+  "lookFor": [
+   "Thick, heavy body with a short tail",
+   "Backward-pointing V or U shapes along the back",
+   "Large flat triangular head, clearly wider than the neck",
+   "Usually lies still, may hiss or puff loudly"
+  ],
+  "habitat": "Almost everywhere except true desert, dense forest and the highest mountains. Often on paths and near rodents.",
+  "range": "Throughout southern Africa.",
+  "behaviour": "Relies on camouflage and stays put instead of moving away, so people step on it. Strikes very fast. Mostly active at dusk and night.",
+  "confusedWith": [
+   "30863",
+   "30820",
+   "95802",
+   "95803",
+   "30853",
+   "111451",
+   "26717"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/puff-adder/",
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-puff-adder/",
+   "https://www.inaturalist.org/taxa/30851"
+  ]
+ },
+ {
+  "id": "30652",
+  "scientificName": "Hemachatus haemachatus",
+  "commonName": "Rinkhals",
+  "otherNames": [
+   "Ring-necked spitting cobra"
+  ],
+  "afrikaansName": "Rinkhals",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Neurotoxic and cytotoxic (affects breathing and damages tissue)",
+  "medicalNote": "Causes swelling and can affect breathing. Deaths are very rare. Antivenom is available. Go to hospital at once. Venom in the eyes needs rinsing at once, then a doctor.",
+  "adultLengthCm": [
+   90,
+   150
+  ],
+  "lookFor": [
+   "Stocky dark brown to black snake, or banded in parts of its range",
+   "One or more white bands across the throat",
+   "Dull, rough-looking keeled scales",
+   "Spreads a hood, can spit, and may play dead"
+  ],
+  "habitat": "Grassland, wetland edges, smallholdings and fynbos.",
+  "range": "Highveld of Gauteng, Mpumalanga and the Free State, KwaZulu-Natal, Eastern Cape, parts of the Western Cape, Lesotho and Eswatini.",
+  "behaviour": "Spits when threatened. Often plays dead with its mouth open. Never pick up a snake that looks dead.",
+  "confusedWith": [
+   "30488",
+   "30487",
+   "28948",
+   "82808",
+   "30851"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/rinkhals/",
+   "https://www.africansnakebiteinstitute.com/articles/more-info-on-the-rinkhals/",
+   "https://www.inaturalist.org/taxa/30652"
+  ]
+ },
+ {
+  "id": "30461",
+  "scientificName": "Aspidelaps scutatus",
+  "commonName": "Shield-nose snake",
+  "otherNames": [
+   "Speckled shield-nose snake",
+   "Shield cobra"
+  ],
+  "afrikaansName": "Skildneusslang",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Neurotoxic and cytotoxic",
+  "medicalNote": "Causes pain and swelling and can affect breathing, though that is rare. Deaths are reported for this species but are very rare. No antivenom is made for it. Go to hospital immediately.",
+  "adultLengthCm": [
+   40,
+   75
+  ],
+  "lookFor": [
+   "Short, stout body, brown or orange with dark blotches",
+   "Very large flat scale on the snout",
+   "Head and neck black with a white throat"
+  ],
+  "habitat": "Sandy savanna and bushveld.",
+  "range": "Limpopo, Mpumalanga lowveld, North West, Botswana, Namibia, Zimbabwe and southern Mozambique.",
+  "behaviour": "Active at night. Rears up, hisses loudly and may play dead.",
+  "confusedWith": [
+   "30464",
+   "30820",
+   "29007",
+   "95802",
+   "26717"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/speckled-shield-cobra/",
+   "https://en.wikipedia.org/wiki/Aspidelaps",
+   "https://www.inaturalist.org/taxa/30461"
+  ]
+ },
+ {
+  "id": "106446",
+  "scientificName": "Naja annulifera",
+  "commonName": "Snouted cobra",
+  "otherNames": [
+   "Banded cobra",
+   "Egyptian cobra (old name)"
+  ],
+  "afrikaansName": "Wipneuskobra",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Neurotoxic and cytotoxic (affects breathing and damages tissue)",
+  "medicalNote": "Can stop breathing and may cause swelling. Go to hospital immediately. Antivenom works against it.",
+  "adultLengthCm": [
+   130,
+   250
+  ],
+  "lookFor": [
+   "Large, thick brown, yellowish or grey-brown snake",
+   "Some have broad black and yellow bands",
+   "Spreads a wide hood",
+   "Dark band across the throat in many"
+  ],
+  "habitat": "Savanna and bushveld, often in old termite mounds.",
+  "range": "Limpopo, North West, Gauteng, Mpumalanga, northern KwaZulu-Natal, Eswatini, eastern Botswana, Zimbabwe and Mozambique.",
+  "behaviour": "Mostly active at night but basks by day. Does not spit.",
+  "confusedWith": [
+   "30481",
+   "30487",
+   "30488",
+   "797733",
+   "28948",
+   "30405"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/snouted-cobra/",
+   "https://www.africansnakebiteinstitute.com/articles/cobras-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/106446"
+  ]
+ },
+ {
+  "id": "28334",
+  "scientificName": "Thelotornis capensis",
+  "commonName": "Southern vine snake",
+  "otherNames": [
+   "Twig snake",
+   "Bird snake"
+  ],
+  "afrikaansName": "Takslang",
+  "family": "Colubridae",
+  "danger": "deadly",
+  "venomType": "Haemotoxic (stops blood from clotting)",
+  "medicalNote": "Stops blood from clotting. Deaths have been reported from further north, though none in South Africa. Symptoms can be slow to start. There is no antivenom. Go to hospital at once even if the person feels fine.",
+  "adultLengthCm": [
+   80,
+   150
+  ],
+  "lookFor": [
+   "Very thin, twig-like grey-brown body with fine flecks",
+   "Long, pointed, arrow-shaped head",
+   "Large eye with a keyhole-shaped pupil",
+   "Sits very still in bushes and looks like a branch"
+  ],
+  "habitat": "Trees and shrubs in savanna and coastal forest.",
+  "range": "KwaZulu-Natal, Mpumalanga, Limpopo, North West, northern Gauteng, Eswatini, southeastern Botswana, southern Zimbabwe and southern Mozambique.",
+  "behaviour": "Relies on camouflage. Puffs up its neck and strikes if provoked. Bites are rare.",
+  "confusedWith": [
+   "30358",
+   "29073",
+   "28338",
+   "1714705"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/southern-vine-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/vine-snakes-of-africa-2/",
+   "https://www.inaturalist.org/taxa/28334"
+  ]
+ },
+ {
+  "id": "35164",
+  "scientificName": "Hydrophis platurus",
+  "commonName": "Yellow-bellied sea snake",
+  "otherNames": [
+   "Pelagic sea snake"
+  ],
+  "afrikaansName": "Swart-en-geel seeslang",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Mainly neurotoxic, can also damage muscle",
+  "medicalNote": "Highly venomous and potentially fatal. Bites are rare. South African land snake antivenom is not made for it. Go to hospital immediately.",
+  "adultLengthCm": [
+   60,
+   90
+  ],
+  "lookFor": [
+   "Black back and bright yellow belly with a sharp line between them",
+   "Flat, paddle-shaped tail with black spots",
+   "Found in the sea or washed up on a beach"
+  ],
+  "habitat": "Open sea. Sick or injured animals wash ashore.",
+  "range": "Southern and eastern African coast, mostly the warmer Indian Ocean side.",
+  "behaviour": "Almost helpless on land but can still bite. Never pick it up or put it back in the water yourself.",
+  "confusedWith": [],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/yellow-bellied-sea-snake/",
+   "https://www.inaturalist.org/taxa/35164"
+  ]
+ },
+ {
+  "id": "30477",
+  "scientificName": "Naja nigricincta",
+  "commonName": "Zebra cobra",
+  "otherNames": [
+   "Western barred spitting cobra",
+   "Includes the black spitting cobra"
+  ],
+  "afrikaansName": "Sebrakobra",
+  "family": "Elapidae",
+  "danger": "deadly",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Causes severe swelling and tissue damage, and at least one death is documented. How well antivenom works is unclear. Go to hospital at once. Venom in the eyes needs rinsing at once, then a doctor.",
+  "adultLengthCm": [
+   90,
+   200
+  ],
+  "lookFor": [
+   "Pinkish, grey or brown with many black bands across the body",
+   "Broad black band on the throat",
+   "Animals in the south are plain black",
+   "Spreads a hood and can spit"
+  ],
+  "habitat": "Dry savanna, semi-desert, rocky hills and around houses.",
+  "range": "Namibia and southern Angola. The black form lives in southern Namibia, the Northern Cape and the northwestern Western Cape.",
+  "behaviour": "Active mostly at night. Enters homes and bites sleeping people. Spits readily.",
+  "confusedWith": [
+   "30478",
+   "30488",
+   "30481",
+   "30464",
+   "30487"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/articles/spitting-snakes-of-southern-africa/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13397093/",
+   "https://scielo.org.za/pdf/samj/v112n12/04.pdf",
+   "https://www.inaturalist.org/taxa/30477"
+  ]
+ },
+ {
+  "id": "95800",
+  "scientificName": "Bitis albanica",
+  "commonName": "Albany adder",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Thought to be mildly cytotoxic (damages tissue)",
+  "medicalNote": "The venom has not been studied. It is thought to cause pain and swelling like other small adders. Go to hospital for assessment.",
+  "adultLengthCm": [
+   20,
+   34
+  ],
+  "lookFor": [
+   "Very small, stout grey body with dark blotches",
+   "Tiny horns above the eyes",
+   "Flat, triangular head"
+  ],
+  "habitat": "Low coastal bushveld and thicket on stony ground.",
+  "range": "Eastern Cape, near Gqeberha. Very rare.",
+  "behaviour": "Rarely seen. One of the most threatened snakes in South Africa.",
+  "confusedWith": [
+   "30863",
+   "73701",
+   "30851"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/albany-adder-2/",
+   "https://www.inaturalist.org/taxa/95800"
+  ]
+ },
+ {
+  "id": "30662",
+  "scientificName": "Elapsoidea semiannulata",
+  "commonName": "Angolan garter snake",
+  "otherNames": [
+   "Half-banded garter snake"
+  ],
+  "afrikaansName": null,
+  "family": "Elapidae",
+  "danger": "dangerous",
+  "venomType": "Little studied",
+  "medicalNote": "Little is known about bites. Related garter snakes cause pain, swelling and nausea. Go to hospital.",
+  "adultLengthCm": [
+   30,
+   60
+  ],
+  "lookFor": [
+   "Smooth, shiny dark snake",
+   "Young ones have white bands that fade to thin paired lines",
+   "Small rounded head, no clear neck"
+  ],
+  "habitat": "Dry and moist savanna on sandy soil.",
+  "range": "Northern Namibia, northern Botswana and Angola.",
+  "behaviour": "Slow, lives underground and comes out at night.",
+  "confusedWith": [
+   "99744",
+   "30658",
+   "116496"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/boulengers-garter-snake-2/",
+   "https://www.inaturalist.org/taxa/30662"
+  ]
+ },
+ {
+  "id": "30863",
+  "scientificName": "Bitis atropos",
+  "commonName": "Berg adder",
+  "otherNames": [
+   "Cape mountain adder"
+  ],
+  "afrikaansName": "Bergadder",
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Mainly neurotoxic, with some tissue effects",
+  "medicalNote": "Starts with pain and swelling, then can cause drooping eyelids, blurred vision, loss of taste and smell, and trouble breathing within hours. Many patients have needed a ventilator. No antivenom works against it. No deaths are recorded, but go to hospital at once.",
+  "adultLengthCm": [
+   30,
+   60
+  ],
+  "lookFor": [
+   "Short, stocky grey, brown or reddish body",
+   "Row of dark triangles or half-moons on each side of the back",
+   "Thin pale line running along each side",
+   "Broad head with no horns above the eyes"
+  ],
+  "habitat": "Mountain slopes and grassland. Down to sea level in the Western Cape.",
+  "range": "Western and Eastern Cape mountains, the Drakensberg, Mpumalanga and Limpopo escarpment, Lesotho, Eswatini and eastern Zimbabwe.",
+  "behaviour": "Quick-tempered. Hisses and strikes readily. Basks on paths and rocks.",
+  "confusedWith": [
+   "30851",
+   "30820",
+   "30858",
+   "28954",
+   "95801",
+   "26717"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/berg-adder/",
+   "https://www.africansnakebiteinstitute.com/articles/dwarf-adders-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/30863"
+  ]
+ },
+ {
+  "id": "116496",
+  "scientificName": "Atractaspis bibronii",
+  "commonName": "Bibron's stiletto snake",
+  "otherNames": [
+   "Southern stiletto snake",
+   "Burrowing asp",
+   "Side-stabbing snake"
+  ],
+  "afrikaansName": "Bibron-sypikslang",
+  "family": "Atractaspididae",
+  "danger": "dangerous",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Causes severe pain, swelling, blistering and tissue damage, and people have lost fingers. No antivenom works against it. Go to hospital. It cannot be held safely, not even behind the head.",
+  "adultLengthCm": [
+   30,
+   70
+  ],
+  "lookFor": [
+   "Small, shiny blackish-brown or dark grey snake",
+   "Tiny eyes and no clear neck",
+   "Short tail ending in a sharp spine",
+   "Arches its neck and points its nose at the ground"
+  ],
+  "habitat": "Underground, in termite mounds, under logs and rocks. Often in houses after rain.",
+  "range": "KwaZulu-Natal, Mpumalanga, Limpopo, Gauteng, North West, Eswatini, Zimbabwe, Mozambique, Botswana and northern Namibia.",
+  "behaviour": "Comes out on warm, wet nights. Stabs sideways with a fang even with its mouth closed. Many bites happen when people pick it up.",
+  "confusedWith": [
+   "63995",
+   "29508",
+   "116531",
+   "26376",
+   "30658",
+   "116502",
+   "32439",
+   "1649495"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/bibrons-stiletto-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/beware-of-the-stiletto-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/small-black-snakes-of-southern-africa-2/",
+   "https://www.inaturalist.org/taxa/116496"
+  ]
+ },
+ {
+  "id": "99744",
+  "scientificName": "Elapsoidea boulengeri",
+  "commonName": "Boulenger's garter snake",
+  "otherNames": [
+   "Zambezi garter snake"
+  ],
+  "afrikaansName": "Zambezi-kousbandslang",
+  "family": "Elapidae",
+  "danger": "dangerous",
+  "venomType": "Little studied",
+  "medicalNote": "Has caused pain, swelling, nausea and vomiting. Little is known about the venom. Go to hospital.",
+  "adultLengthCm": [
+   40,
+   77
+  ],
+  "lookFor": [
+   "Smooth, shiny dark grey to black snake",
+   "Young ones have white or cream bands that fade with age",
+   "Small rounded head, no clear neck"
+  ],
+  "habitat": "Savanna. Lives underground, in termite mounds and under logs.",
+  "range": "Limpopo, Mpumalanga lowveld, northern Botswana and Namibia, Zimbabwe and Mozambique.",
+  "behaviour": "Slow and placid. Comes out at night after rain.",
+  "confusedWith": [
+   "30658",
+   "116496",
+   "29508",
+   "63995"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/boulengers-garter-snake-2/",
+   "https://www.inaturalist.org/taxa/99744"
+  ]
+ },
+ {
+  "id": "30820",
+  "scientificName": "Causus rhombeatus",
+  "commonName": "Common night adder",
+  "otherNames": [
+   "Rhombic night adder"
+  ],
+  "afrikaansName": "Nagadder",
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Causes pain and swelling that can be marked, especially in children. No deaths are known in southern Africa. Antivenom does not help. Go to hospital.",
+  "adultLengthCm": [
+   30,
+   100
+  ],
+  "lookFor": [
+   "Clear dark V on top of the head pointing forward",
+   "Row of dark diamond shapes with pale edges on a greyish or pinkish-brown back",
+   "Fairly thick body with round pupils",
+   "Head only slightly wider than the neck"
+  ],
+  "habitat": "Damp grassland and savanna, gardens near water, rubble and compost.",
+  "range": "Wetter eastern half of South Africa along the coast to the southern Cape, Eswatini, eastern Zimbabwe and Mozambique.",
+  "behaviour": "Hunts toads. Also active by day. Puffs up, hisses and strikes when cornered.",
+  "confusedWith": [
+   "26717",
+   "26730",
+   "30822",
+   "30851",
+   "30326",
+   "28954"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/common-night-adder/",
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-night-adders/",
+   "https://www.inaturalist.org/taxa/30820"
+  ]
+ },
+ {
+  "id": "116499",
+  "scientificName": "Atractaspis congica",
+  "commonName": "Congo stiletto snake",
+  "otherNames": [
+   "Eastern Congo stiletto snake"
+  ],
+  "afrikaansName": null,
+  "family": "Atractaspididae",
+  "danger": "dangerous",
+  "venomType": "Expected to be cytotoxic (damages tissue)",
+  "medicalNote": "Bites are hardly recorded. Treat like other stiletto snakes, which cause severe pain, swelling and tissue damage. Go to hospital. It cannot be held safely, not even behind the head.",
+  "adultLengthCm": [
+   30,
+   60
+  ],
+  "lookFor": [
+   "Small, shiny black or dark brown snake",
+   "Tiny eyes and no clear neck",
+   "Short tail"
+  ],
+  "habitat": "Underground in moist savanna.",
+  "range": "Northeastern Namibia (Zambezi Region), northern Botswana and further north.",
+  "behaviour": "Comes out on warm, wet nights. Stabs sideways with a fang.",
+  "confusedWith": [
+   "116496",
+   "63995"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-stiletto-snake/",
+   "https://www.inaturalist.org/taxa/116499"
+  ]
+ },
+ {
+  "id": "30861",
+  "scientificName": "Bitis xeropaga",
+  "commonName": "Desert mountain adder",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Neurotoxic and cytotoxic",
+  "medicalNote": "Causes pain and swelling, and may affect breathing, especially in children. No antivenom is available for it. Go to hospital at once.",
+  "adultLengthCm": [
+   30,
+   61
+  ],
+  "lookFor": [
+   "Small to medium grey or brown adder",
+   "Neat rows of dark bars with pale spots on the back",
+   "No horns above the eyes"
+  ],
+  "habitat": "Bare rocky mountainsides and dry riverbeds.",
+  "range": "Lower Orange River valley in the Northern Cape and southern Namibia.",
+  "behaviour": "Ambushes prey among rocks and is easy to miss.",
+  "confusedWith": [
+   "95803",
+   "95802",
+   "30863"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/articles/dwarf-adders-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/30861"
+  ]
+ },
+ {
+  "id": "116502",
+  "scientificName": "Atractaspis duerdeni",
+  "commonName": "Duerden's stiletto snake",
+  "otherNames": [
+   "Beaked stiletto snake"
+  ],
+  "afrikaansName": "Duerden-sypikslang",
+  "family": "Atractaspididae",
+  "danger": "dangerous",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Less studied than Bibron's stiletto snake, but expected to cause severe pain, swelling and tissue damage. No antivenom works against it. Go to hospital. It cannot be held safely, not even behind the head.",
+  "adultLengthCm": [
+   30,
+   60
+  ],
+  "lookFor": [
+   "Small, shiny dark snake, belly often pale",
+   "Pointed, slightly hooked snout",
+   "Tiny eyes and no clear neck"
+  ],
+  "habitat": "Underground in sandy dry savanna.",
+  "range": "Northern Cape, North West, Limpopo, Botswana and central Namibia.",
+  "behaviour": "Comes out on warm, wet nights. Stabs sideways with a fang.",
+  "confusedWith": [
+   "116496",
+   "63995",
+   "29508",
+   "26376"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/articles/beware-of-the-stiletto-snake/",
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-stiletto-snake/",
+   "https://www.inaturalist.org/taxa/116502"
+  ]
+ },
+ {
+  "id": "31007",
+  "scientificName": "Proatheris superciliaris",
+  "commonName": "Floodplain viper",
+  "otherNames": [
+   "Swamp viper",
+   "Lowland viper"
+  ],
+  "afrikaansName": null,
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Affects blood and tissue",
+  "medicalNote": "Bites are rarely reported, but one well-documented patient had tissue damage, destruction of red blood cells and kidney failure. It could be life-threatening. There is no specific antivenom. Go to hospital at once.",
+  "adultLengthCm": [
+   40,
+   60
+  ],
+  "lookFor": [
+   "Greyish-brown body with three rows of dark spots",
+   "Yellowish broken line along each side",
+   "Large scale above each eye, narrow triangular head"
+  ],
+  "habitat": "Seasonally flooded grassland and marsh edges.",
+  "range": "Central Mozambique coastal plain and southern Malawi.",
+  "behaviour": "Shelters in rodent holes and hunts frogs and rodents at dusk. Hisses by rubbing its scales together.",
+  "confusedWith": [
+   "30820",
+   "30851"
+  ],
+  "sources": [
+   "https://searchworks.jioinstitute.edu.in/articles/cmedm__18950654",
+   "https://www.inaturalist.org/taxa/31007"
+  ]
+ },
+ {
+  "id": "95802",
+  "scientificName": "Bitis caudalis",
+  "commonName": "Horned adder",
+  "otherNames": [
+   "Horned viper"
+  ],
+  "afrikaansName": "Horingadder",
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Causes pain, swelling and sometimes local tissue damage. Not known to be life-threatening. Antivenom does not help. Go to hospital for assessment.",
+  "adultLengthCm": [
+   25,
+   60
+  ],
+  "lookFor": [
+   "Small, stout body in sandy, grey or reddish colours",
+   "One pointed horn above each eye",
+   "Rows of dark blotches along the back"
+  ],
+  "habitat": "Dry sandy and stony country, scrub and semi-desert.",
+  "range": "Namibia, Botswana, southern Zimbabwe, Limpopo, the Northern Cape and the Karoo.",
+  "behaviour": "Buries itself in sand with only the eyes and horns showing. May sidewind. Hisses loudly and strikes if threatened.",
+  "confusedWith": [
+   "95803",
+   "30857",
+   "30859",
+   "30851"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/horned-adder/",
+   "https://www.inaturalist.org/taxa/95802"
+  ]
+ },
+ {
+  "id": "95803",
+  "scientificName": "Bitis cornuta",
+  "commonName": "Many-horned adder",
+  "otherNames": [
+   "Western many-horned adder",
+   "Hornsman adder"
+  ],
+  "afrikaansName": "Veelhoringadder",
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Causes pain, swelling and sometimes local tissue damage. Not considered life-threatening. No antivenom is used. Go to hospital for assessment.",
+  "adultLengthCm": [
+   30,
+   75
+  ],
+  "lookFor": [
+   "Small, stout greyish body with dark blotches",
+   "A tuft of several small horns above each eye",
+   "Dark markings on top of the head"
+  ],
+  "habitat": "Rocky mountains, gravel plains and coastal scrub.",
+  "range": "West coast of the Western Cape and Northern Cape into southwestern Namibia.",
+  "behaviour": "Shelters under rocks and bushes. Hisses and strikes with force when disturbed.",
+  "confusedWith": [
+   "95802",
+   "30858",
+   "95801",
+   "30861",
+   "30859"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/many-horned-adder/",
+   "https://www.inaturalist.org/taxa/95803"
+  ]
+ },
+ {
+  "id": "94806",
+  "scientificName": "Atheris mabuensis",
+  "commonName": "Mount Mabu forest viper",
+  "otherNames": [
+   "Mabu bush viper"
+  ],
+  "afrikaansName": null,
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Not studied. Related bush vipers affect blood clotting",
+  "medicalNote": "No bites are recorded in detail. Related bush vipers cause pain, swelling and serious blood clotting problems. Go to hospital at once.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Very small viper with rough, keeled scales",
+   "Broad triangular head, clearly wider than the neck",
+   "Brown to yellowish body with darker marks"
+  ],
+  "habitat": "Mountain rainforest, in leaf litter and low plants.",
+  "range": "Mount Mabu and Mount Namuli, northern Mozambique only.",
+  "behaviour": "Very rarely seen. Hides in leaf litter on the forest floor.",
+  "confusedWith": [
+   "30851",
+   "30820"
+  ],
+  "sources": [
+   "https://species.wikimedia.org/wiki/Atheris_mabuensis",
+   "https://dx.doi.org/10.11646/zootaxa.2113.1.2",
+   "https://www.inaturalist.org/taxa/94806"
+  ]
+ },
+ {
+  "id": "30859",
+  "scientificName": "Bitis schneideri",
+  "commonName": "Namaqua dwarf adder",
+  "otherNames": [
+   "Schneider's adder"
+  ],
+  "afrikaansName": "Namakwa-duinadder",
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Mildly cytotoxic (damages tissue)",
+  "medicalNote": "Causes pain and swelling. Not known to be life-threatening. Go to hospital for assessment.",
+  "adultLengthCm": [
+   15,
+   28
+  ],
+  "lookFor": [
+   "Tiny, stout body in sandy grey or brown",
+   "Small raised scale or single tiny horn above each eye",
+   "Rows of dark spots with paler centres"
+  ],
+  "habitat": "Coastal sand dunes with sparse plants.",
+  "range": "West coast from Namaqualand to around Luderitz in Namibia.",
+  "behaviour": "Buries itself in loose sand. Can sidewind.",
+  "confusedWith": [
+   "95802",
+   "95803",
+   "30857"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/namaqua-dwarf-adder/",
+   "https://www.inaturalist.org/taxa/30859"
+  ]
+ },
+ {
+  "id": "116531",
+  "scientificName": "Macrelaps microlepidotus",
+  "commonName": "Natal black snake",
+  "otherNames": [],
+  "afrikaansName": "Natalse swartslang",
+  "family": "Atractaspididae",
+  "danger": "dangerous",
+  "venomType": "Little studied, may affect nerves",
+  "medicalNote": "Bites are very rare. Collapse and loss of consciousness for about 30 minutes were reported in an old case. No antivenom is available. Go to hospital.",
+  "adultLengthCm": [
+   60,
+   120
+  ],
+  "lookFor": [
+   "Shiny jet black above and below",
+   "Stocky body with a small, broad head and tiny eyes",
+   "No hood"
+  ],
+  "habitat": "Damp coastal and inland forest, and leafy gardens near streams.",
+  "range": "KwaZulu-Natal and the northern and central Eastern Cape.",
+  "behaviour": "Slow and secretive. Active at night or on overcast days in leaf litter.",
+  "confusedWith": [
+   "116496",
+   "63995",
+   "1649495",
+   "29539",
+   "797733"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/natal-black-snake/",
+   "http://www.cmej.org.za/index.php/cmej/article/view/2546/2581",
+   "https://www.inaturalist.org/taxa/116531"
+  ]
+ },
+ {
+  "id": "30857",
+  "scientificName": "Bitis peringueyi",
+  "commonName": "Peringuey's adder",
+  "otherNames": [
+   "Sidewinding adder",
+   "Peringuey's desert adder"
+  ],
+  "afrikaansName": "Namib-duinadder",
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Mildly neurotoxic and cytotoxic",
+  "medicalNote": "Causes pain and swelling. Not known to be life-threatening. Go to hospital for assessment.",
+  "adultLengthCm": [
+   20,
+   33
+  ],
+  "lookFor": [
+   "Tiny, stout sandy or orange body",
+   "Eyes sit on top of the head",
+   "No horns",
+   "Leaves sideways ladder-like tracks on dunes"
+  ],
+  "habitat": "Loose wind-blown dunes.",
+  "range": "Namib Desert from southern Namibia into Angola.",
+  "behaviour": "Buries itself with only the eyes showing. Moves by sidewinding.",
+  "confusedWith": [
+   "95802",
+   "30859"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/peringueys-adder/",
+   "https://www.inaturalist.org/taxa/30857"
+  ]
+ },
+ {
+  "id": "73701",
+  "scientificName": "Bitis inornata",
+  "commonName": "Plain mountain adder",
+  "otherNames": [
+   "Hornless adder"
+  ],
+  "afrikaansName": null,
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Thought to be cytotoxic (damages tissue)",
+  "medicalNote": "The venom has not been studied. It is thought to cause pain and swelling like other small adders. Go to hospital for assessment.",
+  "adultLengthCm": [
+   25,
+   45
+  ],
+  "lookFor": [
+   "Small, stout brown or reddish body",
+   "Faint or no pattern",
+   "No horns above the eyes"
+  ],
+  "habitat": "Grassy mountain slopes with rocks and tussocks.",
+  "range": "Sneeuberg mountains around Graaff-Reinet, Eastern Cape.",
+  "behaviour": "Shelters in grass tussocks and under rocks. Active in the cooler parts of the day.",
+  "confusedWith": [
+   "30863",
+   "95800",
+   "30858"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/plain-mountain-adder/",
+   "https://www.inaturalist.org/taxa/73701"
+  ]
+ },
+ {
+  "id": "30858",
+  "scientificName": "Bitis rubida",
+  "commonName": "Red adder",
+  "otherNames": [],
+  "afrikaansName": "Rooiadder",
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Thought to be cytotoxic (damages tissue)",
+  "medicalNote": "The venom has not been studied well. It is thought to cause pain and swelling like other small adders. Go to hospital for assessment.",
+  "adultLengthCm": [
+   25,
+   44
+  ],
+  "lookFor": [
+   "Small, stout body, often reddish or brown",
+   "Faint or clear darker blotches",
+   "Small horns or raised scales above the eyes, not always present"
+  ],
+  "habitat": "Rocky mountain slopes in fynbos and Karoo scrub.",
+  "range": "Western Cape inland, from the Cederberg to the Little Karoo.",
+  "behaviour": "Shelters among rocks. Hisses and strikes when disturbed.",
+  "confusedWith": [
+   "30863",
+   "95803",
+   "95801",
+   "95802"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/red-adder/",
+   "https://www.inaturalist.org/taxa/30858"
+  ]
+ },
+ {
+  "id": "30822",
+  "scientificName": "Causus defilippii",
+  "commonName": "Snouted night adder",
+  "otherNames": [],
+  "afrikaansName": "Wipneusnagadder",
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Cytotoxic (damages tissue)",
+  "medicalNote": "Causes pain and swelling, usually milder than the common night adder. Antivenom does not help. Go to hospital.",
+  "adultLengthCm": [
+   25,
+   43
+  ],
+  "lookFor": [
+   "Small, stout body with a clearly upturned snout",
+   "Dark V on the back of the head",
+   "Dark blotches along a greyish or pinkish-brown back"
+  ],
+  "habitat": "Lowland savanna and coastal thicket.",
+  "range": "Northern KwaZulu-Natal, the Lowveld, Limpopo, Eswatini, Zimbabwe and Mozambique.",
+  "behaviour": "Active at dusk and night, hunting frogs. Hisses and strikes if threatened.",
+  "confusedWith": [
+   "30820",
+   "26717",
+   "29005"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/snouted-night-adder/",
+   "https://www.inaturalist.org/taxa/30822"
+  ]
+ },
+ {
+  "id": "111451",
+  "scientificName": "Python natalensis",
+  "commonName": "Southern African python",
+  "otherNames": [
+   "Southern African rock python",
+   "African rock python (old name)"
+  ],
+  "afrikaansName": "Suider-Afrikaanse luislang",
+  "family": "Pythonidae",
+  "danger": "dangerous",
+  "venomType": null,
+  "medicalNote": "Not venomous, but a bite from a large one causes deep cuts that need stitches. A very large python could overpower a person. Go to hospital for any deep bite.",
+  "adultLengthCm": [
+   250,
+   550
+  ],
+  "lookFor": [
+   "Very large, thick, muscular body",
+   "Brown and olive blotches with dark edges",
+   "Dark arrowhead shape on top of the head",
+   "Pale belly with dark speckles"
+  ],
+  "habitat": "Savanna, rocky hills, riverbanks and wetlands.",
+  "range": "KwaZulu-Natal, Mpumalanga, Limpopo, North West, northern Gauteng, Eswatini, Zimbabwe, Mozambique, Botswana and northern Namibia.",
+  "behaviour": "Ambush hunter that kills by squeezing. Often basks near water.",
+  "confusedWith": [
+   "30851",
+   "30853",
+   "28948",
+   "32160"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/southern-african-python/",
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-southern-african-python/",
+   "https://www.africansnakebiteinstitute.com/articles/pythons-of-africa-2/",
+   "https://www.inaturalist.org/taxa/111451"
+  ]
+ },
+ {
+  "id": "95801",
+  "scientificName": "Bitis armata",
+  "commonName": "Southern adder",
+  "otherNames": [
+   "Southern many-horned adder"
+  ],
+  "afrikaansName": null,
+  "family": "Viperidae",
+  "danger": "dangerous",
+  "venomType": "Thought to be mildly cytotoxic (damages tissue)",
+  "medicalNote": "The venom has not been studied well. Small adders usually cause pain and swelling. Go to hospital for assessment.",
+  "adultLengthCm": [
+   20,
+   42
+  ],
+  "lookFor": [
+   "Small, stout grey body with darker blotches",
+   "Small tuft of short horns above each eye",
+   "Flat, triangular head"
+  ],
+  "habitat": "Coastal fynbos on limestone and rocky ground.",
+  "range": "Western Cape coast between about Langebaan and De Hoop.",
+  "behaviour": "Secretive. Shelters under limestone slabs and low bushes.",
+  "confusedWith": [
+   "95803",
+   "30858",
+   "30863"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/southern-adder/",
+   "https://www.inaturalist.org/taxa/95801"
+  ]
+ },
+ {
+  "id": "116525",
+  "scientificName": "Homoroselaps lacteus",
+  "commonName": "Spotted harlequin snake",
+  "otherNames": [],
+  "afrikaansName": "Gevlekte kousbandjie",
+  "family": "Atractaspididae",
+  "danger": "dangerous",
+  "venomType": "Little studied, some tissue effects",
+  "medicalNote": "Usually pain, swelling, bruising and swollen glands, sometimes blistering. Antivenom does not help. See a doctor or go to hospital.",
+  "adultLengthCm": [
+   30,
+   65
+  ],
+  "lookFor": [
+   "Thin, shiny snake, black with yellow or cream spots or bars",
+   "Bright orange or red line down the back in many",
+   "Tiny head, no clear neck"
+  ],
+  "habitat": "Fynbos, grassland and coastal bush. Lives underground and in old termite mounds.",
+  "range": "Western and Eastern Cape, KwaZulu-Natal, Free State, Gauteng, Mpumalanga and Limpopo.",
+  "behaviour": "Secretive and seldom bites, but can bite when picked up.",
+  "confusedWith": [
+   "29764",
+   "30464",
+   "116524"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/spotted-harlequin-snake/",
+   "https://www.sciencedirect.com/science/article/abs/pii/S0041010121001306",
+   "https://www.africansnakebiteinstitute.com/articles/snake-comparison-aurora-house-snake-vs-spotted-harlequin-snake/",
+   "https://www.inaturalist.org/taxa/116525"
+  ]
+ },
+ {
+  "id": "30658",
+  "scientificName": "Elapsoidea sundevallii",
+  "commonName": "Sundevall's garter snake",
+  "otherNames": [
+   "Highveld garter snake",
+   "Long-tailed garter snake"
+  ],
+  "afrikaansName": "Sundevall-kousbandslang",
+  "family": "Elapidae",
+  "danger": "dangerous",
+  "venomType": "Little studied, some nerve effects",
+  "medicalNote": "Can cause pain, swelling, nausea, vomiting and blurred vision. Few bites are recorded and no deaths are known. No antivenom is used. Go to hospital.",
+  "adultLengthCm": [
+   40,
+   100
+  ],
+  "lookFor": [
+   "Smooth, shiny grey to black snake with a pinkish or pale belly",
+   "Young ones have clear pale bands that fade with age",
+   "Small rounded head, no clear neck"
+  ],
+  "habitat": "Grassland, savanna and coastal forest. Lives underground and in termite mounds.",
+  "range": "Eastern and northern South Africa, Eswatini, southern Mozambique, Botswana and Namibia.",
+  "behaviour": "Slow and placid. Comes out at night, often after rain.",
+  "confusedWith": [
+   "116496",
+   "29508",
+   "99744",
+   "63995",
+   "116531",
+   "26376"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/sundevalls-garter-snake/",
+   "https://www.africansnakebiteinstitute.com/snake/highveld-garter-snake/",
+   "https://www.africansnakebiteinstitute.com/snake/long-tailed-garter-snake/",
+   "https://www.inaturalist.org/taxa/30658"
+  ]
+ },
+ {
+  "id": "29365",
+  "scientificName": "Montaspis gilvomaculata",
+  "commonName": "Cream-spotted mountain snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Lamprophiidae (placement uncertain)",
+  "danger": "unknown",
+  "venomType": null,
+  "medicalNote": "Almost nothing is known about its bite. See a doctor after any bite.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Small, shiny dark brown to black snake",
+   "Cream spots on the lips and throat"
+  ],
+  "habitat": "High mountain streams and damp grassland.",
+  "range": "KwaZulu-Natal Drakensberg.",
+  "behaviour": "Very rarely seen. Thought to hunt frogs.",
+  "confusedWith": [
+   "1649495",
+   "29536"
+  ],
+  "sources": [
+   "https://species.wikimedia.org/wiki/Montaspis",
+   "https://www.inaturalist.org/taxa/29365"
+  ]
+ },
+ {
+  "id": "116566",
+  "scientificName": "Xenocalamus mechowii",
+  "commonName": "Elongate quill-snouted snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Atractaspididae",
+  "danger": "unknown",
+  "venomType": "Not studied",
+  "medicalNote": "The effect of its venom on people is not known. The related bicoloured quill-snouted snake is thought to have little effect. See a doctor after any bite.",
+  "adultLengthCm": [
+   45,
+   80
+  ],
+  "lookFor": [
+   "Extremely thin yellowish snake with dark blotches or a dark back",
+   "Long, sharply pointed snout",
+   "Tiny eyes"
+  ],
+  "habitat": "Kalahari sand.",
+  "range": "Northern Namibia, northern Botswana, western Zimbabwe and Zambia.",
+  "behaviour": "Gentle and burrowing in sand. Eats worm lizards. Seldom bites.",
+  "confusedWith": [
+   "116565",
+   "26468"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xenocalamus",
+   "https://www.inaturalist.org/taxa/116566"
+  ]
+ },
+ {
+  "id": "116521",
+  "scientificName": "Chilorhinophis gerardi",
+  "commonName": "Gerard's black and yellow burrowing snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Atractaspididae",
+  "danger": "unknown",
+  "venomType": "Not studied",
+  "medicalNote": "The effect of its venom on people is not known. See a doctor after any bite.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Very thin snake with yellow and black stripes",
+   "Head and tail tip both black",
+   "Tiny eyes"
+  ],
+  "habitat": "Moist savanna, underground.",
+  "range": "Northern Zimbabwe and Zambia.",
+  "behaviour": "Burrowing. Hides its head and lifts its tail to look like a head.",
+  "confusedWith": [
+   "116524",
+   "116566"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/Chilorhinophis/gerardi",
+   "https://www.inaturalist.org/taxa/116521"
+  ]
+ },
+ {
+  "id": "26468",
+  "scientificName": "Amblyodipsas ventrimaculata",
+  "commonName": "Kalahari purple-glossed snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Atractaspididae",
+  "danger": "unknown",
+  "venomType": "Not studied",
+  "medicalNote": "The effect of its venom on people is not known. See a doctor after any bite.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Small, thin yellowish snake with a dark band down the back",
+   "Tiny eyes, pointed snout"
+  ],
+  "habitat": "Kalahari sand, underground.",
+  "range": "Northern Botswana, northeastern Namibia and western Zimbabwe.",
+  "behaviour": "Slow and burrowing. Comes out on warm, wet nights to hunt burrowing reptiles.",
+  "confusedWith": [
+   "116566",
+   "116565"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/species?genus=Amblyodipsas&species=ventrimaculata",
+   "https://www.inaturalist.org/taxa/26468"
+  ]
+ },
+ {
+  "id": "116568",
+  "scientificName": "Xenocalamus sabiensis",
+  "commonName": "Speckled quill-snouted snake",
+  "otherNames": [
+   "Save quill-snouted snake"
+  ],
+  "afrikaansName": null,
+  "family": "Atractaspididae",
+  "danger": "unknown",
+  "venomType": "Not studied",
+  "medicalNote": "The effect of its venom on people is not known. The related bicoloured quill-snouted snake is thought to have little effect. See a doctor after any bite.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Very thin snake speckled dark and pale",
+   "Long, sharply pointed snout",
+   "Tiny eyes"
+  ],
+  "habitat": "Sandy soil in savanna.",
+  "range": "Southeastern Zimbabwe, southern Mozambique and far northern KwaZulu-Natal.",
+  "behaviour": "Gentle and burrowing in sand. Eats worm lizards. Seldom bites.",
+  "confusedWith": [
+   "116565",
+   "116569"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/speckled-quill-snouted-snake/",
+   "https://www.inaturalist.org/taxa/116568"
+  ]
+ },
+ {
+  "id": "116569",
+  "scientificName": "Xenocalamus transvaalensis",
+  "commonName": "Transvaal quill-snouted snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Atractaspididae",
+  "danger": "unknown",
+  "venomType": "Not studied",
+  "medicalNote": "The effect of its venom on people is not known. The related bicoloured quill-snouted snake is thought to have little effect. See a doctor after any bite.",
+  "adultLengthCm": [
+   25,
+   47
+  ],
+  "lookFor": [
+   "Very thin small snake, dark back with pale-edged scales",
+   "Pale lower sides",
+   "Long, sharply pointed snout"
+  ],
+  "habitat": "Sandy soil in savanna.",
+  "range": "Limpopo, North West, northern KwaZulu-Natal, southern Mozambique and Botswana.",
+  "behaviour": "Gentle and burrowing in sand. Eats worm lizards. Seldom bites.",
+  "confusedWith": [
+   "116565",
+   "26484"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xenocalamus_transvaalensis",
+   "https://www.inaturalist.org/taxa/116569"
+  ]
+ },
+ {
+  "id": "26869",
+  "scientificName": "Crotaphopeltis barotseensis",
+  "commonName": "Barotse water snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Colubridae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Bites are hardly recorded. The related herald snake has little effect on people. See a doctor if symptoms develop.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Shiny brown body with dark-edged scales",
+   "No dark head patch",
+   "Large eyes with upright pupils"
+  ],
+  "habitat": "Papyrus and reed beds.",
+  "range": "Okavango Delta and Zambezi floodplains in Botswana, Namibia and Zambia.",
+  "behaviour": "Active at night, hunting frogs.",
+  "confusedWith": [
+   "82808"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/species?genus=crotaphopeltis&species=barotseensis",
+   "https://www.inaturalist.org/taxa/26869"
+  ]
+ },
+ {
+  "id": "28455",
+  "scientificName": "Telescopus beetzi",
+  "commonName": "Beetz's tiger snake",
+  "otherNames": [
+   "Namib tiger snake"
+  ],
+  "afrikaansName": "Namib-tierslang",
+  "family": "Colubridae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   40,
+   68
+  ],
+  "lookFor": [
+   "Sandy or buff body with many dark brown blotches",
+   "Dark patch on top of the head",
+   "Large eyes with upright pupils"
+  ],
+  "habitat": "Dry rocky country and semi-desert.",
+  "range": "Northern Cape, the drier Western Cape and southern Namibia.",
+  "behaviour": "Active at night, hunting geckos in rock cracks.",
+  "confusedWith": [
+   "28447",
+   "30464",
+   "95802",
+   "1439531"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/beetzs-tiger-snake/",
+   "https://www.inaturalist.org/taxa/28455"
+  ]
+ },
+ {
+  "id": "116565",
+  "scientificName": "Xenocalamus bicolor",
+  "commonName": "Bicoloured quill-snouted snake",
+  "otherNames": [],
+  "afrikaansName": "Tweekleurige skerpneusslang",
+  "family": "Atractaspididae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Thought to have little effect on people. Few bites are recorded.",
+  "adultLengthCm": [
+   35,
+   75
+  ],
+  "lookFor": [
+   "Very thin snake with a long, sharply pointed snout",
+   "Colour varies: yellowish with dark spots, striped or all black",
+   "Tiny eyes"
+  ],
+  "habitat": "Deep sandy soil in savanna.",
+  "range": "Northern Cape, North West, Limpopo, Mpumalanga, Botswana, Namibia, Zimbabwe and Mozambique.",
+  "behaviour": "Gentle and burrowing in sand. Eats worm lizards. Seldom bites.",
+  "confusedWith": [
+   "116496",
+   "26484",
+   "116566"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/bicoloured-quill-snouted-snake/",
+   "https://www.inaturalist.org/taxa/116565"
+  ]
+ },
+ {
+  "id": "26373",
+  "scientificName": "Aparallactus guentheri",
+  "commonName": "Black centipede-eater",
+  "otherNames": [
+   "Gunther's centipede-eater"
+  ],
+  "afrikaansName": null,
+  "family": "Atractaspididae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Few bites are recorded. It can be mistaken for the dangerous stiletto snake, so see a doctor after any bite.",
+  "adultLengthCm": [
+   25,
+   50
+  ],
+  "lookFor": [
+   "Small, thin blue-grey to black snake",
+   "Two pale collars on the neck, clearest in young ones",
+   "Tiny eyes"
+  ],
+  "habitat": "Moist savanna and forest edge.",
+  "range": "Eastern Zimbabwe and Mozambique.",
+  "behaviour": "Gentle and burrowing. Eats centipedes. Often found under stones and logs.",
+  "confusedWith": [
+   "116496",
+   "26360",
+   "29508"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aparallactus",
+   "https://www.inaturalist.org/taxa/26373"
+  ]
+ },
+ {
+  "id": "26376",
+  "scientificName": "Aparallactus capensis",
+  "commonName": "Black-headed centipede-eater",
+  "otherNames": [
+   "Cape centipede-eater"
+  ],
+  "afrikaansName": "Swartkophonderdpootvreter",
+  "family": "Atractaspididae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Poses no threat to people.",
+  "adultLengthCm": [
+   20,
+   41
+  ],
+  "lookFor": [
+   "Small, thin reddish-brown to buff snake",
+   "Black head and black collar",
+   "Tiny eyes"
+  ],
+  "habitat": "Grassland, savanna and coastal bush, often in old termite mounds.",
+  "range": "Eastern Cape, KwaZulu-Natal, Free State, Gauteng, Mpumalanga, Limpopo, North West, Eswatini, Botswana, Zimbabwe and Mozambique.",
+  "behaviour": "Gentle and burrowing. Eats centipedes. Often found under stones and logs.",
+  "confusedWith": [
+   "116496",
+   "32439",
+   "26360",
+   "30658"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/black-headed-centipede-eater/",
+   "https://www.inaturalist.org/taxa/26376"
+  ]
+ },
+ {
+  "id": "28981",
+  "scientificName": "Psammophis leightoni",
+  "commonName": "Cape sand snake",
+  "otherNames": [
+   "Cape whip snake",
+   "Now often includes the fork-marked and Namib sand snakes"
+  ],
+  "afrikaansName": "Kaapse sandslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   50,
+   140
+  ],
+  "lookFor": [
+   "Slender body with bold dark and pale stripes, or speckled",
+   "Clear pale bars or fork marks on the dark head",
+   "White or yellowish belly"
+  ],
+  "habitat": "Coastal fynbos, sandy scrub, Karoo and dry savanna.",
+  "range": "Western Cape west coast, Northern Cape, Namibia and western Botswana.",
+  "behaviour": "Very fast. Active by day. May shed the end of its tail when grabbed.",
+  "confusedWith": [
+   "28976",
+   "28985",
+   "30487"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/cape-sand-snake/",
+   "https://www.africansnakebiteinstitute.com/snake/fork-marked-sand-snake-2/",
+   "https://www.africansnakebiteinstitute.com/snake/namib-sand-snake-3-2/",
+   "https://www.inaturalist.org/taxa/28981"
+  ]
+ },
+ {
+  "id": "63995",
+  "scientificName": "Amblyodipsas polylepis",
+  "commonName": "Common purple-glossed snake",
+  "otherNames": [],
+  "afrikaansName": "Gewone persglansslang",
+  "family": "Atractaspididae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Not well studied. May cause some swelling. Easily mistaken for the dangerous stiletto snake, so see a doctor after any bite.",
+  "adultLengthCm": [
+   30,
+   115
+  ],
+  "lookFor": [
+   "Shiny dark brown to black body with a purple gloss",
+   "Tiny eyes, no clear neck",
+   "Short, blunt tail with no spine"
+  ],
+  "habitat": "Savanna and coastal bush, underground.",
+  "range": "Northern KwaZulu-Natal, Mpumalanga, Limpopo, Eswatini, Zimbabwe, Mozambique, northern Botswana and northern Namibia.",
+  "behaviour": "Slow and burrowing. Comes out on warm, wet nights to hunt burrowing reptiles.",
+  "confusedWith": [
+   "116496",
+   "116531",
+   "30658",
+   "29508"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/common-purple-glossed-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/small-black-snakes-of-southern-africa-2/",
+   "https://www.inaturalist.org/taxa/63995"
+  ]
+ },
+ {
+  "id": "26529",
+  "scientificName": "Dipsadoboa flavida",
+  "commonName": "Cross-barred tree snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Colubridae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Bites are hardly recorded. See a doctor if symptoms develop.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Slender yellowish-brown body with pale crossbars",
+   "Large eyes with upright pupils",
+   "Head clearly wider than the neck"
+  ],
+  "habitat": "Trees in coastal forest and thicket.",
+  "range": "Southern and central Mozambique, and southern Malawi.",
+  "behaviour": "Active at night, hunting geckos and tree frogs.",
+  "confusedWith": [
+   "26539",
+   "28334"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/Dipsadoboa/flavida",
+   "https://www.inaturalist.org/taxa/26529"
+  ]
+ },
+ {
+  "id": "28985",
+  "scientificName": "Psammophis crucifer",
+  "commonName": "Cross-marked grass snake",
+  "otherNames": [
+   "Montane grass snake",
+   "Cross-marked whip snake"
+  ],
+  "afrikaansName": "Kruismerkgrasslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   30,
+   82
+  ],
+  "lookFor": [
+   "Small, slender silver-grey to olive body",
+   "Dark stripe with black edges down the back",
+   "Pale crossbars on the dark head",
+   "Orange or yellowish edge to the belly"
+  ],
+  "habitat": "Fynbos and mountain grassland.",
+  "range": "Western Cape, Eastern Cape, Free State, KwaZulu-Natal, Highveld, Lesotho and eastern Zimbabwe.",
+  "behaviour": "Very fast. Active by day. May shed the end of its tail when grabbed.",
+  "confusedWith": [
+   "28954",
+   "28960",
+   "28976",
+   "28955"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/cross-marked-grass-snake/",
+   "https://www.inaturalist.org/taxa/28985"
+  ]
+ },
+ {
+  "id": "30402",
+  "scientificName": "Dipsina multimaculata",
+  "commonName": "Dwarf beaked snake",
+  "otherNames": [],
+  "afrikaansName": "Dwerghaakneusslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Thought to have little effect on people. Few bites are recorded.",
+  "adultLengthCm": [
+   30,
+   50
+  ],
+  "lookFor": [
+   "Small sandy, pinkish or buff body with rows of dark blotches",
+   "Hooked snout",
+   "V mark on the back of the head"
+  ],
+  "habitat": "Rocky and sandy semi-desert.",
+  "range": "Western Cape interior, Northern Cape, western Free State and Namibia.",
+  "behaviour": "Hides under stones and bushes. Coils and hisses like an adder but seldom bites.",
+  "confusedWith": [
+   "95802",
+   "30859",
+   "28455"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/dwarf-beaked-snake-3/",
+   "https://www.inaturalist.org/taxa/30402"
+  ]
+ },
+ {
+  "id": "28993",
+  "scientificName": "Psammophis angolensis",
+  "commonName": "Dwarf sand snake",
+  "otherNames": [
+   "Pygmy sand snake"
+  ],
+  "afrikaansName": "Dwergsandslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   25,
+   50
+  ],
+  "lookFor": [
+   "Tiny, thin snake with a broad dark brown stripe down the back",
+   "Dark head with thin pale bars",
+   "One or two dark collars on the neck"
+  ],
+  "habitat": "Moist savanna and long grass.",
+  "range": "Northern KwaZulu-Natal, Mpumalanga, Limpopo, Eswatini, Zimbabwe, Mozambique, northern Botswana and northern Namibia.",
+  "behaviour": "Secretive and quick. Active by day, hunting small lizards.",
+  "confusedWith": [
+   "28985",
+   "28955"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/dwarf-sand-snake-2/",
+   "https://www.inaturalist.org/taxa/28993"
+  ]
+ },
+ {
+  "id": "29932",
+  "scientificName": "Hemirhagerrhis nototaenia",
+  "commonName": "Eastern bark snake",
+  "otherNames": [
+   "Bark snake",
+   "Mopane snake"
+  ],
+  "afrikaansName": "Basslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has virtually no effect on people.",
+  "adultLengthCm": [
+   25,
+   45
+  ],
+  "lookFor": [
+   "Thin, small grey body",
+   "Dark zigzag or ladder pattern down the back",
+   "Tail tip often orange or yellowish"
+  ],
+  "habitat": "Mopane and other savanna trees.",
+  "range": "Limpopo, Mpumalanga lowveld, Eswatini, Zimbabwe, Mozambique and northern Botswana.",
+  "behaviour": "Gentle and slow. Lives under loose bark and in tree cracks, hunting lizards.",
+  "confusedWith": [
+   "28334",
+   "102595"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/eastern-bark-snake-3-2/",
+   "https://www.africansnakebiteinstitute.com/wp-content/uploads/2018/11/Eastern-Bark-Snake.pdf",
+   "https://www.inaturalist.org/taxa/29932"
+  ]
+ },
+ {
+  "id": "26484",
+  "scientificName": "Amblyodipsas microphthalma",
+  "commonName": "Eastern purple-glossed snake",
+  "otherNames": [
+   "White-lipped purple-glossed snake"
+  ],
+  "afrikaansName": "Oostelike persglansslang",
+  "family": "Atractaspididae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Not well studied but not considered dangerous. The dark form is easily mistaken for a stiletto snake, so see a doctor after any bite.",
+  "adultLengthCm": [
+   20,
+   35
+  ],
+  "lookFor": [
+   "Very small, thin snake with a dark back",
+   "White or yellow lower sides and lips in many, some all dark",
+   "Tiny eyes, pointed snout"
+  ],
+  "habitat": "Sandy coastal bush and savanna.",
+  "range": "Northern KwaZulu-Natal, Limpopo and southern Mozambique.",
+  "behaviour": "Slow and burrowing. Comes out on warm, wet nights to hunt burrowing reptiles.",
+  "confusedWith": [
+   "116496",
+   "116565",
+   "26376"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/eastern-purple-glossed-snake-3/",
+   "https://www.inaturalist.org/taxa/26484"
+  ]
+ },
+ {
+  "id": "28964",
+  "scientificName": "Psammophis orientalis",
+  "commonName": "Eastern stripe-bellied sand snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   70,
+   130
+  ],
+  "lookFor": [
+   "Slender brown body with faint stripes",
+   "Yellow belly edged with dark lines",
+   "Pointed head with large eyes"
+  ],
+  "habitat": "Coastal plain savanna and thicket.",
+  "range": "Mozambique and eastern Zimbabwe, and further north.",
+  "behaviour": "Very fast. Active by day. May shed the end of its tail when grabbed.",
+  "confusedWith": [
+   "28963",
+   "56629",
+   "30405"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Psammophis_orientalis",
+   "https://www.inaturalist.org/taxa/28964"
+  ]
+ },
+ {
+  "id": "28447",
+  "scientificName": "Telescopus semiannulatus",
+  "commonName": "Eastern tiger snake",
+  "otherNames": [
+   "Common tiger snake"
+  ],
+  "afrikaansName": "Gewone tierslang",
+  "family": "Colubridae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   50,
+   105
+  ],
+  "lookFor": [
+   "Orange to pinkish-buff body with dark brown or black bars",
+   "Thin body with a clearly wider head",
+   "Large eyes with upright pupils"
+  ],
+  "habitat": "Dry and moist savanna, rocky hills, trees and house roofs.",
+  "range": "KwaZulu-Natal, Mpumalanga, Limpopo, North West, Eswatini, Botswana, Namibia, Zimbabwe and Mozambique.",
+  "behaviour": "Slow, active at night. Climbs well and hunts geckos, birds and bats. Lifts its head and strikes when threatened.",
+  "confusedWith": [
+   "28455",
+   "30464",
+   "30488",
+   "539396",
+   "540241"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/eastern-tiger-snake/",
+   "https://www.africansnakebiteinstitute.com/snake/african-snakes-eastern-tiger-snake/",
+   "https://www.inaturalist.org/taxa/28447"
+  ]
+ },
+ {
+  "id": "540241",
+  "scientificName": "Telescopus finkeldeyi",
+  "commonName": "Finkeldey's tiger snake",
+  "otherNames": [
+   "Damara tiger snake"
+  ],
+  "afrikaansName": null,
+  "family": "Colubridae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Bites are hardly recorded. Related tiger snakes have little effect on people. See a doctor if symptoms develop.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Pale pinkish or buff body with dark blotches",
+   "Large eyes with upright pupils",
+   "Head clearly wider than the neck"
+  ],
+  "habitat": "Rocky desert edge.",
+  "range": "Northwestern Namibia and southwestern Angola.",
+  "behaviour": "Active at night, hunting geckos.",
+  "confusedWith": [
+   "28455",
+   "28447"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/species?genus=Telescopus&species=finkeldeyi",
+   "https://www.inaturalist.org/taxa/540241"
+  ]
+ },
+ {
+  "id": "28952",
+  "scientificName": "Psammophylax variabilis",
+  "commonName": "Grey-bellied skaapsteker",
+  "otherNames": [
+   "Grey-bellied grass snake"
+  ],
+  "afrikaansName": null,
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Plain or faintly striped olive-brown to grey body",
+   "Grey belly",
+   "Round pupils"
+  ],
+  "habitat": "Wet grassland and floodplains.",
+  "range": "Northern Botswana, Namibia's Zambezi Region, Zambia and Malawi.",
+  "behaviour": "Active by day, hunting rodents and frogs.",
+  "confusedWith": [
+   "28955",
+   "56629"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/species?genus=Psammophylax&species=variabilis",
+   "https://www.inaturalist.org/taxa/28952"
+  ]
+ },
+ {
+  "id": "28980",
+  "scientificName": "Psammophis jallae",
+  "commonName": "Jalla's sand snake",
+  "otherNames": [],
+  "afrikaansName": "Jalla-sandslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   60,
+   105
+  ],
+  "lookFor": [
+   "Slender brown body with a dark stripe and paler sides",
+   "Pale marks on the head",
+   "White or yellowish belly"
+  ],
+  "habitat": "Dry savanna on Kalahari sand.",
+  "range": "Northern Namibia, Botswana, western Zimbabwe and Limpopo. Rarely seen.",
+  "behaviour": "Very fast. Active by day. May shed the end of its tail when grabbed.",
+  "confusedWith": [
+   "28963",
+   "28981"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Psammophis_jallae",
+   "https://www.inaturalist.org/taxa/28980"
+  ]
+ },
+ {
+  "id": "28976",
+  "scientificName": "Psammophis notostictus",
+  "commonName": "Karoo sand snake",
+  "otherNames": [
+   "Karoo whip snake"
+  ],
+  "afrikaansName": "Karoosandslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   40,
+   102
+  ],
+  "lookFor": [
+   "Slender grey-brown to olive body",
+   "Faint pale stripes in some",
+   "Pointed head with large eyes and pale marks around them"
+  ],
+  "habitat": "Karoo scrub, semi-desert and sandy plains.",
+  "range": "Western, Northern and Eastern Cape, Free State and Namibia.",
+  "behaviour": "Very fast. Active by day. May shed the end of its tail when grabbed.",
+  "confusedWith": [
+   "28981",
+   "28985",
+   "30487"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/karoo-sand-snake/",
+   "https://www.inaturalist.org/taxa/28976"
+  ]
+ },
+ {
+  "id": "28994",
+  "scientificName": "Psammophis leopardinus",
+  "commonName": "Leopard grass snake",
+  "otherNames": [
+   "Leopard whip snake"
+  ],
+  "afrikaansName": null,
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Slender grey-brown body",
+   "Chain-like or barred pattern on the neck and front of the body",
+   "Large eyes"
+  ],
+  "habitat": "Dry savanna and rocky scrub.",
+  "range": "Central and northern Namibia into Angola.",
+  "behaviour": "Very fast. Active by day. May shed the end of its tail when grabbed.",
+  "confusedWith": [
+   "28960",
+   "28962",
+   "28976"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Psammophis_leopardinus",
+   "https://www.inaturalist.org/taxa/28994"
+  ]
+ },
+ {
+  "id": "29679",
+  "scientificName": "Amplorhinus multimaculatus",
+  "commonName": "Many-spotted reed snake",
+  "otherNames": [
+   "Many-spotted snake",
+   "Cape reed snake"
+  ],
+  "afrikaansName": "Rietslang",
+  "family": "Pseudoxyrhophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "May cause pain, swelling and bleeding at the bite. See a doctor if swelling spreads or symptoms get worse.",
+  "adultLengthCm": [
+   30,
+   63
+  ],
+  "lookFor": [
+   "Olive-brown or bright green body",
+   "Rows of dark spots and often a pale stripe on each side",
+   "Large eyes with round pupils"
+  ],
+  "habitat": "Reeds and damp grass beside streams and wetlands.",
+  "range": "Western Cape, Eastern Cape, KwaZulu-Natal, Mpumalanga and Limpopo escarpment, Lesotho and eastern Zimbabwe.",
+  "behaviour": "Active by day, hunting frogs and lizards. Bites readily if handled.",
+  "confusedWith": [
+   "28954",
+   "29084",
+   "28985"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/many-spotted-reed-snake-2/",
+   "https://en.wikipedia.org/wiki/Amplorhinus",
+   "https://www.inaturalist.org/taxa/29679"
+  ]
+ },
+ {
+  "id": "26539",
+  "scientificName": "Dipsadoboa aulica",
+  "commonName": "Marbled tree snake",
+  "otherNames": [],
+  "afrikaansName": "Marmerboomslang",
+  "family": "Colubridae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Thought to have little effect on people. See a doctor if symptoms develop.",
+  "adultLengthCm": [
+   45,
+   85
+  ],
+  "lookFor": [
+   "Slender light brown body with pale crossbars, plainer with age",
+   "Broad head with white marbling",
+   "Large eyes with upright pupils"
+  ],
+  "habitat": "Trees and reeds along rivers and in coastal forest.",
+  "range": "Northern KwaZulu-Natal, Mpumalanga and Limpopo lowveld, Eswatini, Mozambique and southeastern Zimbabwe.",
+  "behaviour": "Active at night, hunting geckos and tree frogs.",
+  "confusedWith": [
+   "28447",
+   "30358",
+   "28334"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/marbled-tree-snake/",
+   "https://www.inaturalist.org/taxa/26539"
+  ]
+ },
+ {
+  "id": "26347",
+  "scientificName": "Aparallactus nigriceps",
+  "commonName": "Mozambique centipede-eater",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Atractaspididae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Few bites are recorded. The related black-headed centipede-eater poses no threat to people.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Tiny, thin brown snake with a black head",
+   "Dark collar"
+  ],
+  "habitat": "Coastal savanna.",
+  "range": "Southern Mozambique.",
+  "behaviour": "Gentle and burrowing. Eats centipedes. Often found under stones and logs.",
+  "confusedWith": [
+   "26376"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aparallactus",
+   "https://www.inaturalist.org/taxa/26347"
+  ]
+ },
+ {
+  "id": "26496",
+  "scientificName": "Amblyodipsas concolor",
+  "commonName": "Natal purple-glossed snake",
+  "otherNames": [],
+  "afrikaansName": "Natalse persglansslang",
+  "family": "Atractaspididae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Not considered dangerous. Easily mistaken for the dangerous stiletto snake, so see a doctor after any bite.",
+  "adultLengthCm": [
+   35,
+   70
+  ],
+  "lookFor": [
+   "Shiny dark brown to black body with a purple gloss",
+   "Tiny eyes, no clear neck",
+   "No spine on the tail"
+  ],
+  "habitat": "Coastal and mountain forest, and moist savanna.",
+  "range": "Eastern Cape, KwaZulu-Natal, Mpumalanga, Limpopo and Eswatini.",
+  "behaviour": "Slow and burrowing. Comes out on warm, wet nights to hunt burrowing reptiles.",
+  "confusedWith": [
+   "116496",
+   "116531",
+   "63995"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/natal-purple-glossed-snake-2/",
+   "https://www.inaturalist.org/taxa/26496"
+  ]
+ },
+ {
+  "id": "56629",
+  "scientificName": "Psammophis mossambicus",
+  "commonName": "Olive grass snake",
+  "otherNames": [
+   "Olive whip snake"
+  ],
+  "afrikaansName": "Olyfgrasslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop. It looks very like a black mamba, so if you are not sure which snake bit you, go to hospital at once.",
+  "adultLengthCm": [
+   90,
+   180
+  ],
+  "lookFor": [
+   "Long, strong olive-brown body",
+   "Some scales with dark edges forming thin lines",
+   "Dark spots on the pale lips",
+   "Yellowish belly, inside of the mouth pale"
+  ],
+  "habitat": "Moist savanna, wetland edges and coastal bush.",
+  "range": "KwaZulu-Natal, Mpumalanga, Limpopo, Eswatini, northern Botswana, Zimbabwe, Mozambique and northern Namibia.",
+  "behaviour": "Very fast. Active by day. May lift its front body off the ground and is often mistaken for a black mamba.",
+  "confusedWith": [
+   "30405",
+   "30488",
+   "28960",
+   "28771",
+   "28963"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/olive-grass-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/snake-comparison-olive-grass-snake-vs-black-mamba/",
+   "https://www.inaturalist.org/taxa/56629"
+  ]
+ },
+ {
+  "id": "82808",
+  "scientificName": "Crotaphopeltis hotamboeia",
+  "commonName": "Red-lipped herald",
+  "otherNames": [
+   "Herald snake",
+   "Red-lipped snake",
+   "White-lipped snake"
+  ],
+  "afrikaansName": "Rooilipslang",
+  "family": "Colubridae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   30,
+   100
+  ],
+  "lookFor": [
+   "Olive-grey to dark grey body, often with small white speckles",
+   "Glossy black or blue-black head, darker than the body",
+   "Red, orange, yellow or white upper lip"
+  ],
+  "habitat": "Damp places, gardens, compost heaps and under rubble.",
+  "range": "Eastern and southern South Africa, Lesotho, Eswatini, Zimbabwe, Mozambique, northern Botswana and northern Namibia.",
+  "behaviour": "Active at night, hunting toads. Flattens its head, hisses and strikes when threatened.",
+  "confusedWith": [
+   "30652",
+   "29536",
+   "30326",
+   "30358",
+   "26869"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/herald-or-red-lipped-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/colour-variation-in-herald-snakes/",
+   "https://www.inaturalist.org/taxa/82808"
+  ]
+ },
+ {
+  "id": "26360",
+  "scientificName": "Aparallactus lunulatus",
+  "commonName": "Reticulated centipede-eater",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Atractaspididae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "Few bites are recorded. The related black-headed centipede-eater poses no threat to people.",
+  "adultLengthCm": [
+   25,
+   50
+  ],
+  "lookFor": [
+   "Small brown snake with dark-edged scales, like a net",
+   "Dark collar, clearest in young ones",
+   "Tiny eyes"
+  ],
+  "habitat": "Savanna on sandy or stony ground.",
+  "range": "Limpopo, Mpumalanga lowveld, Eswatini, Zimbabwe and Mozambique.",
+  "behaviour": "Gentle and burrowing. Eats centipedes. Often found under stones and logs.",
+  "confusedWith": [
+   "26376",
+   "116496"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aparallactus",
+   "https://www.inaturalist.org/taxa/26360"
+  ]
+ },
+ {
+  "id": "28771",
+  "scientificName": "Rhamphiophis rostratus",
+  "commonName": "Rufous beaked snake",
+  "otherNames": [
+   "Eastern beaked snake"
+  ],
+  "afrikaansName": "Haakneusslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom is not known to affect people. Clean any bite well.",
+  "adultLengthCm": [
+   70,
+   160
+  ],
+  "lookFor": [
+   "Stout yellowish-brown to reddish-brown body",
+   "Hooked, beak-like snout",
+   "Dark brown stripe through the eye",
+   "White or cream belly"
+  ],
+  "habitat": "Sandy savanna and bushveld.",
+  "range": "Limpopo, Mpumalanga lowveld, Eswatini, Botswana, Zimbabwe and Mozambique.",
+  "behaviour": "Active by day. Digs and hunts in rodent burrows. May hiss and jerk its head from side to side.",
+  "confusedWith": [
+   "30405",
+   "56629",
+   "28948",
+   "106446"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/rufous-beaked-snake/",
+   "https://www.inaturalist.org/taxa/28771"
+  ]
+ },
+ {
+  "id": "28960",
+  "scientificName": "Psammophis brevirostris",
+  "commonName": "Short-snouted grass snake",
+  "otherNames": [
+   "Short-snouted whip snake"
+  ],
+  "afrikaansName": "Kortsnoetgrasslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   40,
+   120
+  ],
+  "lookFor": [
+   "Slender olive to grey-brown body",
+   "Thin broken pale line down the back in many",
+   "Pale belly with fine dark streaks in some"
+  ],
+  "habitat": "Grassland and savanna.",
+  "range": "Gauteng, Free State, North West, Mpumalanga, Limpopo, KwaZulu-Natal, Eswatini and Zimbabwe.",
+  "behaviour": "Very fast. Active by day. May shed the end of its tail when grabbed.",
+  "confusedWith": [
+   "56629",
+   "30405",
+   "28985",
+   "28994"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/short-snouted-grass-snake/",
+   "https://www.inaturalist.org/taxa/28960"
+  ]
+ },
+ {
+  "id": "28954",
+  "scientificName": "Psammophylax rhombeatus",
+  "commonName": "Spotted skaapsteker",
+  "otherNames": [
+   "Rhombic skaapsteker"
+  ],
+  "afrikaansName": "Gevlekte skaapsteker",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   45,
+   140
+  ],
+  "lookFor": [
+   "Yellowish-brown to grey body with rows of dark-edged blotches",
+   "Blotches may join into a zigzag or stripes",
+   "Slender body and pointed head with round pupils"
+  ],
+  "habitat": "Grassland, fynbos and scrub.",
+  "range": "Western Cape, Eastern Cape, Free State, KwaZulu-Natal, Highveld provinces, Lesotho, Eswatini and southern Namibia.",
+  "behaviour": "Fast. Active by day, hunting rodents, frogs and lizards. The female coils around her eggs.",
+  "confusedWith": [
+   "30863",
+   "30820",
+   "26717",
+   "28955",
+   "28985",
+   "30851"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/spotted-skaapsteker/",
+   "https://www.inaturalist.org/taxa/28954"
+  ]
+ },
+ {
+  "id": "116524",
+  "scientificName": "Homoroselaps dorsalis",
+  "commonName": "Striped harlequin snake",
+  "otherNames": [],
+  "afrikaansName": "Gestreepte kousbandjie",
+  "family": "Atractaspididae",
+  "danger": "mild",
+  "venomType": "Little studied",
+  "medicalNote": "The amount of venom is tiny and is thought to have very little effect on people, but few bites are recorded. See a doctor if symptoms develop.",
+  "adultLengthCm": [
+   20,
+   32
+  ],
+  "lookFor": [
+   "Very thin, tiny black snake",
+   "Yellow stripe from the nose to the tail tip",
+   "Pale yellowish belly"
+  ],
+  "habitat": "Highveld grassland, in old termite mounds.",
+  "range": "Gauteng, Free State, Mpumalanga, Limpopo, KwaZulu-Natal and Eswatini.",
+  "behaviour": "Very secretive and rarely seen.",
+  "confusedWith": [
+   "116525",
+   "32439"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/striped-harlequin-snake/",
+   "https://www.inaturalist.org/taxa/116524"
+  ]
+ },
+ {
+  "id": "28955",
+  "scientificName": "Psammophylax tritaeniatus",
+  "commonName": "Striped skaapsteker",
+  "otherNames": [
+   "Three-lined grass snake"
+  ],
+  "afrikaansName": "Gestreepte skaapsteker",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   45,
+   93
+  ],
+  "lookFor": [
+   "Pale grey to brown body with three neat dark stripes",
+   "White or cream belly",
+   "Pointed head with round pupils"
+  ],
+  "habitat": "Grassland and savanna.",
+  "range": "Gauteng, North West, Limpopo, Mpumalanga, Free State, Botswana, northern Namibia, Zimbabwe and Mozambique.",
+  "behaviour": "Fast. Active by day.",
+  "confusedWith": [
+   "28963",
+   "28954",
+   "28985"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/striped-skaapsteker/",
+   "https://www.inaturalist.org/taxa/28955"
+  ]
+ },
+ {
+  "id": "30344",
+  "scientificName": "Psammophis lineatus",
+  "commonName": "Striped swamp snake",
+  "otherNames": [
+   "Lined olympic snake"
+  ],
+  "afrikaansName": null,
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   60,
+   115
+  ],
+  "lookFor": [
+   "Slender olive-green to brown body",
+   "Three thin yellowish stripes along the back",
+   "Black bars on the edges of the belly"
+  ],
+  "habitat": "Swamps, floodplains and wet grassland.",
+  "range": "Okavango and Zambezi wetlands in Botswana, Namibia, Zimbabwe and Mozambique.",
+  "behaviour": "Active by day near water, hunting frogs and rodents.",
+  "confusedWith": [
+   "56629",
+   "29084"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/species?genus=Psammophis&species=lineatus",
+   "https://www.inaturalist.org/taxa/30344"
+  ]
+ },
+ {
+  "id": "102595",
+  "scientificName": "Hemirhagerrhis viperina",
+  "commonName": "Western bark snake",
+  "otherNames": [
+   "Viperine rock snake"
+  ],
+  "afrikaansName": "Westelike basslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The related eastern bark snake has virtually no effect on people. Few bites are recorded.",
+  "adultLengthCm": [
+   25,
+   42
+  ],
+  "lookFor": [
+   "Thin, small grey-brown body",
+   "Dark blotches or a wavy band down the back",
+   "Flat, narrow head"
+  ],
+  "habitat": "Rocky hillsides and dry savanna.",
+  "range": "Northwestern Namibia and southwestern Angola.",
+  "behaviour": "Gentle. Lives in rock cracks and hunts lizards.",
+  "confusedWith": [
+   "29932",
+   "28455"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hemirhagerrhis_viperina",
+   "https://www.inaturalist.org/taxa/102595"
+  ]
+ },
+ {
+  "id": "28860",
+  "scientificName": "Pythonodipsas carinata",
+  "commonName": "Western keeled snake",
+  "otherNames": [
+   "False viper"
+  ],
+  "afrikaansName": "Westelike gekielde slang",
+  "family": "Pseudaspididae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom is not known to affect people. It bites readily, so clean the wound well.",
+  "adultLengthCm": [
+   40,
+   75
+  ],
+  "lookFor": [
+   "Slender, sandy or pinkish-brown body with paired dark blotches",
+   "Flat, triangular, adder-like head",
+   "Large eyes with upright pupils"
+  ],
+  "habitat": "Rocky desert, gravel plains and dry riverbeds.",
+  "range": "Western Namibia into southern Angola.",
+  "behaviour": "Active at night, hunting lizards and rodents. Bites readily if handled.",
+  "confusedWith": [
+   "95802",
+   "28455",
+   "30857"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/western-keeled-snake/",
+   "https://www.inaturalist.org/taxa/28860"
+  ]
+ },
+ {
+  "id": "28962",
+  "scientificName": "Psammophis trigrammus",
+  "commonName": "Western sand snake",
+  "otherNames": [
+   "Western whip snake"
+  ],
+  "afrikaansName": "Westelike sandslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   70,
+   130
+  ],
+  "lookFor": [
+   "Very thin olive-grey body and very long tail",
+   "Faint thin dark line down the back",
+   "White belly with a yellowish tinge"
+  ],
+  "habitat": "Dry scrub, dry riverbeds and semi-desert.",
+  "range": "Namibia, the far northwest of South Africa and southwestern Angola.",
+  "behaviour": "Very fast. Active by day. May shed the end of its tail when grabbed.",
+  "confusedWith": [
+   "28994",
+   "28976",
+   "28981"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Psammophis_trigrammus",
+   "https://www.inaturalist.org/taxa/28962"
+  ]
+ },
+ {
+  "id": "28963",
+  "scientificName": "Psammophis subtaeniatus",
+  "commonName": "Western yellow-bellied sand snake",
+  "otherNames": [
+   "Stripe-bellied sand snake"
+  ],
+  "afrikaansName": "Geelpenssandslang",
+  "family": "Psammophiidae",
+  "danger": "mild",
+  "venomType": "Mild, rear-fanged",
+  "medicalNote": "The venom has little effect on people. Wash the bite, and see a doctor if swelling or other symptoms develop.",
+  "adultLengthCm": [
+   70,
+   137
+  ],
+  "lookFor": [
+   "Slender body with bold dark and cream stripes from head to tail",
+   "Bright yellow belly edged with black lines",
+   "Pointed head with large eyes"
+  ],
+  "habitat": "Dry savanna and mopane veld.",
+  "range": "Limpopo, North West, northern Gauteng, Mpumalanga, northern KwaZulu-Natal, Eswatini, Botswana, northern Namibia, Zimbabwe and Mozambique.",
+  "behaviour": "Very fast. Active by day. May shed the end of its tail when grabbed.",
+  "confusedWith": [
+   "28964",
+   "28985",
+   "28955",
+   "30405"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/western-yellow-bellied-sand-snake/",
+   "https://en.wikipedia.org/wiki/Psammophis_subtaeniatus",
+   "https://www.inaturalist.org/taxa/28963"
+  ]
+ },
+ {
+  "id": "32160",
+  "scientificName": "Python anchietae",
+  "commonName": "Anchieta's dwarf python",
+  "otherNames": [
+   "Angolan python"
+  ],
+  "afrikaansName": "Anchieta-dwergluislang",
+  "family": "Pythonidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may cause small cuts. Clean it well.",
+  "adultLengthCm": [
+   110,
+   180
+  ],
+  "lookFor": [
+   "Reddish-brown body with irregular white, black-edged patches",
+   "Bead-like scales on the head",
+   "Thick body, small head"
+  ],
+  "habitat": "Rocky hills and dry scrub.",
+  "range": "Northern Namibia and southwestern Angola.",
+  "behaviour": "Shelters in rock cracks. Slow, and may roll into a ball.",
+  "confusedWith": [
+   "111451"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/anchietas-dwarf-python/",
+   "https://www.inaturalist.org/taxa/32160"
+  ]
+ },
+ {
+  "id": "797705",
+  "scientificName": "Limaformosa vernayi",
+  "commonName": "Angola file snake",
+  "otherNames": [
+   "Vernay's file snake"
+  ],
+  "afrikaansName": null,
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous and seldom bites. Clean any bite well.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Triangle-shaped grey-brown body",
+   "Rough scales with bare skin between them",
+   "Broad, flat head"
+  ],
+  "habitat": "Dry rocky savanna.",
+  "range": "Northwestern Namibia and southern Angola.",
+  "behaviour": "Slow and active at night. Eats other reptiles.",
+  "confusedWith": [
+   "797700"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/species?genus=Limaformosa&species=vernayi",
+   "https://www.inaturalist.org/taxa/797705"
+  ]
+ },
+ {
+  "id": "29093",
+  "scientificName": "Philothamnus angolensis",
+  "commonName": "Angola green snake",
+  "otherNames": [
+   "Western green snake"
+  ],
+  "afrikaansName": null,
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   70,
+   120
+  ],
+  "lookFor": [
+   "Plain bright green body",
+   "Skin between the scales often dark",
+   "Large eye with a golden rim"
+  ],
+  "habitat": "Reeds and trees beside rivers and swamps.",
+  "range": "Northern Namibia, Okavango Delta, Zimbabwe, Mozambique and further north.",
+  "behaviour": "Active by day, hunting frogs and nestling birds. Puffs up its neck when threatened.",
+  "confusedWith": [
+   "30411",
+   "30358",
+   "29073",
+   "29084"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/articles/identifying-the-green-snakes-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/29093"
+  ]
+ },
+ {
+  "id": "29019",
+  "scientificName": "Prosymna angolensis",
+  "commonName": "Angolan shovel-snout",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Prosymnidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and does not bite people.",
+  "adultLengthCm": [
+   18,
+   36
+  ],
+  "lookFor": [
+   "Small light brown snake with paired dark spots",
+   "Dark blotches on the head or neck",
+   "Flat, shovel-like snout"
+  ],
+  "habitat": "Sandy savanna.",
+  "range": "Northern Namibia, northwestern Botswana and Angola.",
+  "behaviour": "Gentle and burrowing. Active at night. Eats reptile eggs. May coil and uncoil like a watch spring.",
+  "confusedWith": [
+   "29017",
+   "1439402"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/Prosymna/lisima",
+   "https://www.inaturalist.org/taxa/29019"
+  ]
+ },
+ {
+  "id": "29764",
+  "scientificName": "Lamprophis aurora",
+  "commonName": "Aurora house snake",
+  "otherNames": [
+   "Aurora snake"
+  ],
+  "afrikaansName": "Auroraslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   45,
+   90
+  ],
+  "lookFor": [
+   "Shiny olive-green to dark green body",
+   "Bright yellow or orange line down the middle of the back",
+   "Young ones have yellow and dark speckles"
+  ],
+  "habitat": "Grassland, fynbos and damp gardens.",
+  "range": "Western Cape, Eastern Cape, Free State, Gauteng, Mpumalanga, KwaZulu-Natal, Lesotho and Eswatini.",
+  "behaviour": "Gentle and secretive. Active at night, hunting mice.",
+  "confusedWith": [
+   "116525",
+   "539396",
+   "30326"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/aurora-house-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/snake-comparison-aurora-house-snake-vs-spotted-harlequin-snake/",
+   "https://www.inaturalist.org/taxa/29764"
+  ]
+ },
+ {
+  "id": "32696",
+  "scientificName": "Afrotyphlops bibronii",
+  "commonName": "Bibron's blind snake",
+  "otherNames": [],
+  "afrikaansName": "Bibron-blindeslang",
+  "family": "Typhlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   30,
+   48
+  ],
+  "lookFor": [
+   "Shiny dark brown to blackish, worm-like body",
+   "Paler belly",
+   "Eyes are tiny dark spots or not visible"
+  ],
+  "habitat": "Grassland and coastal bush, under stones.",
+  "range": "Eastern Cape, KwaZulu-Natal, Free State, Gauteng, Mpumalanga, Limpopo, Eswatini and eastern Zimbabwe.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "116496",
+   "32735",
+   "539226"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/bibrons-blind-snake/",
+   "https://www.inaturalist.org/taxa/32696"
+  ]
+ },
+ {
+  "id": "797682",
+  "scientificName": "Gracililima nyassae",
+  "commonName": "Black file snake",
+  "otherNames": [
+   "Dwarf file snake"
+  ],
+  "afrikaansName": "Swart vylslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous and seldom bites. Clean any bite well.",
+  "adultLengthCm": [
+   40,
+   65
+  ],
+  "lookFor": [
+   "Slender, triangle-shaped, dark brown to black body",
+   "Rough scales with pinkish skin between them",
+   "Flat head"
+  ],
+  "habitat": "Savanna and coastal forest.",
+  "range": "Northern KwaZulu-Natal, Mpumalanga, Limpopo, Eswatini, Zimbabwe and Mozambique.",
+  "behaviour": "Secretive and gentle. Active at night, hunting lizards.",
+  "confusedWith": [
+   "797700",
+   "116496",
+   "29508"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/black-file-snake/",
+   "https://www.inaturalist.org/taxa/797682"
+  ]
+ },
+ {
+  "id": "32477",
+  "scientificName": "Leptotyphlops nigricans",
+  "commonName": "Black thread snake",
+  "otherNames": [],
+  "afrikaansName": "Swart erdslangetjie",
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   12,
+   20
+  ],
+  "lookFor": [
+   "Very thin, worm-like shiny black or dark brown body",
+   "Same width from head to tail",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Fynbos and coastal bush, under stones.",
+  "range": "Western and Eastern Cape.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "539844",
+   "32439"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/black-thread-snake-2/",
+   "https://www.inaturalist.org/taxa/32477"
+  ]
+ },
+ {
+  "id": "32716",
+  "scientificName": "Rhinotyphlops boylei",
+  "commonName": "Boyle's beaked blind snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Typhlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Pale worm-like body with a darker brown back",
+   "Hooked snout"
+  ],
+  "habitat": "Dry sandy savanna.",
+  "range": "Central Namibia and southwestern Botswana.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32727"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/32716"
+  ]
+ },
+ {
+  "id": "539396",
+  "scientificName": "Boaedon capensis",
+  "commonName": "Brown house snake",
+  "otherNames": [
+   "Cape house snake",
+   "Common house snake"
+  ],
+  "afrikaansName": "Bruinhuisslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   50,
+   150
+  ],
+  "lookFor": [
+   "Light to dark brown or reddish, usually plain",
+   "Two thin pale lines on each side of the head, one through the eye",
+   "Pearly white belly with no markings",
+   "Upright, cat-like pupils"
+  ],
+  "habitat": "Almost everywhere, often around houses, sheds and gardens.",
+  "range": "Throughout southern Africa except the driest parts of the Namib.",
+  "behaviour": "Active at night. Kills rodents by squeezing. May bite if grabbed.",
+  "confusedWith": [
+   "30488",
+   "28948",
+   "1649495",
+   "28447",
+   "116496",
+   "1287676"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/advanced-snake-identification/lessons/brown-house-snake-boaedon-capensis/",
+   "https://www.inaturalist.org/taxa/539396"
+  ]
+ },
+ {
+  "id": "32442",
+  "scientificName": "Leptotyphlops conjunctus",
+  "commonName": "Cape thread snake",
+  "otherNames": [],
+  "afrikaansName": "Kaapse erdslangetjie",
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   12,
+   20
+  ],
+  "lookFor": [
+   "Very thin, worm-like shiny black or dark brown body",
+   "Same width from head to tail",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Grassland and coastal bush.",
+  "range": "Eastern Cape, KwaZulu-Natal, Mpumalanga and Eswatini.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32439",
+   "32477"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/32442"
+  ]
+ },
+ {
+  "id": "29536",
+  "scientificName": "Lycodonomorphus rufulus",
+  "commonName": "Common brown water snake",
+  "otherNames": [
+   "Brown water snake"
+  ],
+  "afrikaansName": "Bruinwaterslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   35,
+   97
+  ],
+  "lookFor": [
+   "Shiny olive-brown to dark brown, no pattern",
+   "Plain pinkish, cream or yellowish belly",
+   "Small head with small eyes"
+  ],
+  "habitat": "Streams, dams, wetlands and damp gardens.",
+  "range": "Western Cape through the Eastern Cape and Free State to Limpopo, Lesotho, Eswatini and eastern Zimbabwe.",
+  "behaviour": "Swims well and hunts frogs and tadpoles at night. Gentle.",
+  "confusedWith": [
+   "1649495",
+   "539396",
+   "29539",
+   "30326",
+   "82808"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/brown-water-snake/",
+   "https://www.inaturalist.org/taxa/29536"
+  ]
+ },
+ {
+  "id": "797700",
+  "scientificName": "Limaformosa capensis",
+  "commonName": "Common file snake",
+  "otherNames": [
+   "Cape file snake"
+  ],
+  "afrikaansName": "Gewone vylslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous and seldom bites. Clean any bite well.",
+  "adultLengthCm": [
+   100,
+   175
+  ],
+  "lookFor": [
+   "Triangle-shaped body with a sharp ridge down the back",
+   "White or cream line along the spine",
+   "Rough scales with pinkish skin showing between them",
+   "Broad, flat head"
+  ],
+  "habitat": "Savanna and coastal bush.",
+  "range": "KwaZulu-Natal, Mpumalanga, Limpopo, North West, Eswatini, Botswana, northern Namibia, Zimbabwe and Mozambique.",
+  "behaviour": "Slow and gentle. Active at night, eating other snakes, including venomous ones.",
+  "confusedWith": [
+   "30405",
+   "797682",
+   "116531",
+   "29508"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cape_file_snake",
+   "https://kruger2canyon.co.za/the-common-file-snake-limaformosa-capensis/",
+   "https://www.inaturalist.org/taxa/797700"
+  ]
+ },
+ {
+  "id": "30326",
+  "scientificName": "Duberria lutrix",
+  "commonName": "Common slug-eater",
+  "otherNames": [
+   "Slug eater"
+  ],
+  "afrikaansName": "Gewone slakvreter",
+  "family": "Pseudoxyrhophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and very seldom bites.",
+  "adultLengthCm": [
+   25,
+   43
+  ],
+  "lookFor": [
+   "Small reddish or olive-brown snake, often with grey sides",
+   "Broken dark line down the back in some",
+   "Tiny head, no clear neck"
+  ],
+  "habitat": "Damp grassland, fynbos and gardens.",
+  "range": "Western Cape through the Eastern Cape, KwaZulu-Natal, Free State and Highveld to Limpopo, Lesotho and Eswatini.",
+  "behaviour": "Slow and gentle. Rolls into a tight coil and gives off a smell when alarmed. Eats only slugs and snails.",
+  "confusedWith": [
+   "82808",
+   "29536",
+   "28954",
+   "30820",
+   "539631"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/common-slug-eater/",
+   "https://www.inaturalist.org/taxa/30326"
+  ]
+ },
+ {
+  "id": "29508",
+  "scientificName": "Lycophidion capense",
+  "commonName": "Common wolf snake",
+  "otherNames": [
+   "Cape wolf snake"
+  ],
+  "afrikaansName": "Gewone wolfslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous and seldom bites. It can look like the dangerous stiletto snake, so see a doctor if a bite hurts or swells.",
+  "adultLengthCm": [
+   25,
+   60
+  ],
+  "lookFor": [
+   "Small dark grey to black snake with white-tipped scales",
+   "Flat head with tiny eyes and upright pupils",
+   "White belly in many"
+  ],
+  "habitat": "Grassland, savanna and gardens, in termite mounds and under logs.",
+  "range": "Eastern half of South Africa, Eswatini, Zimbabwe, Mozambique, Botswana and northern Namibia.",
+  "behaviour": "Slow and gentle. Active at night, hunting lizards. Flattens itself when alarmed.",
+  "confusedWith": [
+   "116496",
+   "63995",
+   "30658",
+   "29515",
+   "116531"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/common-wolf-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/small-black-snakes-of-southern-africa-2/",
+   "https://www.inaturalist.org/taxa/29508"
+  ]
+ },
+ {
+  "id": "32491",
+  "scientificName": "Namibiana labialis",
+  "commonName": "Damara thread snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Very thin, worm-like shiny black or dark brown body",
+   "Same width from head to tail",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Dry savanna and rocky soil.",
+  "range": "Northern Namibia and southern Angola.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32474"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/32491"
+  ]
+ },
+ {
+  "id": "32735",
+  "scientificName": "Rhinotyphlops lalandei",
+  "commonName": "Delalande's beaked blind snake",
+  "otherNames": [],
+  "afrikaansName": "Delalande-haakneusblindeslang",
+  "family": "Typhlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   20,
+   35
+  ],
+  "lookFor": [
+   "Pinkish-grey to pinkish-brown worm-like body",
+   "Scales have pale edges, like small squares",
+   "Hooked snout"
+  ],
+  "habitat": "Many soils, often under stones.",
+  "range": "Most of South Africa except the driest west, Lesotho, Eswatini, Zimbabwe, Mozambique and Botswana.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32696",
+   "32727"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/delalandes-beaked-blind-snake/",
+   "https://www.inaturalist.org/taxa/32735"
+  ]
+ },
+ {
+  "id": "32518",
+  "scientificName": "Leptotyphlops distanti",
+  "commonName": "Distant's thread snake",
+  "otherNames": [],
+  "afrikaansName": "Distant-erdslangetjie",
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   14,
+   25
+  ],
+  "lookFor": [
+   "Very thin, worm-like shiny black or dark brown body",
+   "Same width from head to tail",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Savanna soil.",
+  "range": "Limpopo, Gauteng, Mpumalanga and eastern Botswana.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32439"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/32518"
+  ]
+ },
+ {
+  "id": "29539",
+  "scientificName": "Lycodonomorphus laevissimus",
+  "commonName": "Dusky-bellied water snake",
+  "otherNames": [],
+  "afrikaansName": "Swartpenswaterslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   50,
+   120
+  ],
+  "lookFor": [
+   "Dark olive to black body",
+   "Yellowish belly with a dark band down the middle",
+   "Pale spots on the lips"
+  ],
+  "habitat": "Rivers and streams.",
+  "range": "Eastern Cape, KwaZulu-Natal, Mpumalanga and Eswatini.",
+  "behaviour": "Swims by day and hunts fish and frogs. May give off a bad smell and bite if grabbed.",
+  "confusedWith": [
+   "29536",
+   "116531",
+   "1649495"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/dusky-bellied-water-snake/",
+   "https://www.inaturalist.org/taxa/29539"
+  ]
+ },
+ {
+  "id": "539941",
+  "scientificName": "Lycophidion nanum",
+  "commonName": "Dwarf wolf snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous and seldom bites. It can look like the dangerous stiletto snake, so see a doctor if a bite hurts or swells.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Very small dark snake with a flat head",
+   "Pale speckling on the snout and sides of the head",
+   "Tiny eyes"
+  ],
+  "habitat": "Coastal plain savanna and thicket.",
+  "range": "Central Mozambique.",
+  "behaviour": "Slow and gentle. Active at night, hunting lizards. Flattens itself when alarmed.",
+  "confusedWith": [
+   "29508",
+   "116496"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/wp-content/uploads/2025/06/Reptile-List_30-June-2025.pdf",
+   "https://www.inaturalist.org/taxa/539941"
+  ]
+ },
+ {
+  "id": "26726",
+  "scientificName": "Dasypeltis medici",
+  "commonName": "East African egg-eater",
+  "otherNames": [
+   "Rufous egg-eater"
+  ],
+  "afrikaansName": "Oos-Afrikaanse eiervreter",
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Cannot hurt you. It has almost no teeth. But it looks very like a night adder, so if you are not sure which snake bit you, go to hospital.",
+  "adultLengthCm": [
+   50,
+   100
+  ],
+  "lookFor": [
+   "Pinkish, orange or greyish body",
+   "Dark line or narrow blotches along the back",
+   "V marks on the neck",
+   "Very rough scales"
+  ],
+  "habitat": "Coastal forest and moist savanna.",
+  "range": "Northern KwaZulu-Natal, Mozambique and eastern Zimbabwe.",
+  "behaviour": "Active at night, climbing trees for birds' eggs. Strikes in bluff.",
+  "confusedWith": [
+   "26717",
+   "30820",
+   "26730"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/Dasypeltis/medici",
+   "https://www.inaturalist.org/taxa/26726"
+  ]
+ },
+ {
+  "id": "29005",
+  "scientificName": "Prosymna stuhlmanni",
+  "commonName": "East African shovel-snout",
+  "otherNames": [],
+  "afrikaansName": "Oos-Afrikaanse graafneusslang",
+  "family": "Prosymnidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and does not bite people.",
+  "adultLengthCm": [
+   18,
+   30
+  ],
+  "lookFor": [
+   "Small dark brown to black snake with a bluish shine",
+   "Paired white specks down the back in many",
+   "Yellowish shovel-like snout"
+  ],
+  "habitat": "Savanna and coastal thicket.",
+  "range": "Northern KwaZulu-Natal, Mpumalanga and Limpopo lowveld, Eswatini, Zimbabwe and Mozambique.",
+  "behaviour": "Gentle and burrowing. Active at night. Eats reptile eggs. May coil and uncoil like a watch spring.",
+  "confusedWith": [
+   "29014",
+   "116496"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/east-african-shovel-snout-2/",
+   "https://www.inaturalist.org/taxa/29005"
+  ]
+ },
+ {
+  "id": "29080",
+  "scientificName": "Philothamnus natalensis",
+  "commonName": "Eastern Natal green snake",
+  "otherNames": [
+   "Natal green snake"
+  ],
+  "afrikaansName": "Oostelike Natalse groenslang",
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   60,
+   130
+  ],
+  "lookFor": [
+   "Plain bright green body, sometimes with faint dark bars near the front",
+   "Large eye close to the front of the head",
+   "Yellowish or whitish belly",
+   "Much thinner than an adult green mamba"
+  ],
+  "habitat": "Forest edge, thicket and coastal gardens, often near water.",
+  "range": "Coastal KwaZulu-Natal, eastern Mpumalanga and Limpopo, Eswatini, Mozambique and eastern Zimbabwe.",
+  "behaviour": "Fast. Active by day in shrubs, hunting frogs and geckos.",
+  "confusedWith": [
+   "30411",
+   "30358",
+   "29073",
+   "797739",
+   "29084"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/articles/snake-comparison-eastern-natal-green-snake-vs-green-mamba/",
+   "https://www.africansnakebiteinstitute.com/articles/identifying-the-green-snakes-of-southern-africa/",
+   "https://www.africansnakebiteinstitute.com/snake/easily-confused-snakes-green-snakes/",
+   "https://www.inaturalist.org/taxa/29080"
+  ]
+ },
+ {
+  "id": "29683",
+  "scientificName": "Limnophis bangweolicus",
+  "commonName": "Eastern striped swamp snake",
+  "otherNames": [
+   "Bangweulu swamp snake"
+  ],
+  "afrikaansName": null,
+  "family": "Natricidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and seldom bites.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Small, stout olive-brown body",
+   "Pale and dark stripes along the lower sides",
+   "Orange, yellow or reddish belly"
+  ],
+  "habitat": "Papyrus swamps and floodplains.",
+  "range": "Okavango Delta, Namibia's Zambezi Region and Zambia.",
+  "behaviour": "Active by day in water, hunting fish and frogs.",
+  "confusedWith": [
+   "29359",
+   "30344"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Limnophis_bangweolicus",
+   "https://www.inaturalist.org/taxa/29683"
+  ]
+ },
+ {
+  "id": "29517",
+  "scientificName": "Lycophidion semiannule",
+  "commonName": "Eastern wolf snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous and seldom bites. It can look like the dangerous stiletto snake, so see a doctor if a bite hurts or swells.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Small grey-brown snake with darker spots or half-bands",
+   "Flat head with tiny eyes"
+  ],
+  "habitat": "Coastal savanna and thicket.",
+  "range": "Southern and central Mozambique, reaching northern KwaZulu-Natal.",
+  "behaviour": "Slow and gentle. Active at night, hunting lizards. Flattens itself when alarmed.",
+  "confusedWith": [
+   "29508",
+   "116496"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/wp-content/uploads/2025/06/Reptile-List_30-June-2025.pdf",
+   "https://www.inaturalist.org/taxa/29517"
+  ]
+ },
+ {
+  "id": "29766",
+  "scientificName": "Lamprophis fiskii",
+  "commonName": "Fisk's house snake",
+  "otherNames": [
+   "Fisk's snake"
+  ],
+  "afrikaansName": "Fisk-huisslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   25,
+   40
+  ],
+  "lookFor": [
+   "Small yellow or cream snake with two rows of dark brown blotches",
+   "Neat dark marks on the head",
+   "White belly"
+  ],
+  "habitat": "Dry Karoo scrub and sandy succulent veld.",
+  "range": "Karoo and Namaqualand in the Western and Northern Cape.",
+  "behaviour": "Very rarely seen. Active at night, hunting lizards. May hiss and coil tightly.",
+  "confusedWith": [
+   "1439531",
+   "28455",
+   "95802"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/fisks-house-snake/",
+   "https://www.inaturalist.org/taxa/29766"
+  ]
+ },
+ {
+  "id": "539927",
+  "scientificName": "Lycodonomorphus obscuriventris",
+  "commonName": "Floodplain water snake",
+  "otherNames": [],
+  "afrikaansName": "Vloedvlaktewaterslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   35,
+   60
+  ],
+  "lookFor": [
+   "Shiny dark brown to black body",
+   "Pale lips",
+   "Belly pinkish or yellowish, underside of the tail dark"
+  ],
+  "habitat": "Marshes, floodplains and pans.",
+  "range": "Mpumalanga and Limpopo lowveld, northern KwaZulu-Natal, Eswatini, Mozambique and eastern Zimbabwe.",
+  "behaviour": "Active at night, hunting frogs.",
+  "confusedWith": [
+   "29536",
+   "116496"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lycodonomorphus",
+   "https://www.inaturalist.org/taxa/539927"
+  ]
+ },
+ {
+  "id": "539844",
+  "scientificName": "Indotyphlops braminus",
+  "commonName": "Flowerpot snake",
+  "otherNames": [
+   "Brahminy blind snake"
+  ],
+  "afrikaansName": "Blompotslang",
+  "family": "Typhlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   10,
+   18
+  ],
+  "lookFor": [
+   "Tiny, shiny black or dark brown worm-like body",
+   "Both ends look alike",
+   "Often found in potting soil"
+  ],
+  "habitat": "Gardens, plant pots and compost. Brought in from Asia.",
+  "range": "Coastal towns such as Cape Town and Durban, and spreading.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32477",
+   "32666"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/flowerpot-snake-2/",
+   "https://www.inaturalist.org/taxa/539844"
+  ]
+ },
+ {
+  "id": "29356",
+  "scientificName": "Natriciteres sylvatica",
+  "commonName": "Forest marsh snake",
+  "otherNames": [],
+  "afrikaansName": "Woudvleislang",
+  "family": "Natricidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and seldom bites.",
+  "adultLengthCm": [
+   20,
+   40
+  ],
+  "lookFor": [
+   "Small dark olive to chestnut-brown body",
+   "Faint darker stripe down the back",
+   "Pale collar in some, yellowish belly"
+  ],
+  "habitat": "Damp forest floor near water.",
+  "range": "Northern KwaZulu-Natal, eastern Mpumalanga, Mozambique and eastern Zimbabwe.",
+  "behaviour": "Active by day, hunting small frogs and insects.",
+  "confusedWith": [
+   "29359",
+   "30326"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Natriciteres_sylvatica",
+   "https://www.inaturalist.org/taxa/29356"
+  ]
+ },
+ {
+  "id": "32452",
+  "scientificName": "Leptotyphlops sylvicolus",
+  "commonName": "Forest thread snake",
+  "otherNames": [],
+  "afrikaansName": "Woud-erdslangetjie",
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   8,
+   13
+  ],
+  "lookFor": [
+   "Very thin, worm-like shiny black or dark brown body",
+   "Same width from head to tail",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Forest soil and leaf litter.",
+  "range": "Coastal KwaZulu-Natal and Eastern Cape.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32442"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/32452"
+  ]
+ },
+ {
+  "id": "32666",
+  "scientificName": "Afrotyphlops fornasinii",
+  "commonName": "Fornasini's blind snake",
+  "otherNames": [],
+  "afrikaansName": "Fornasini-blindeslang",
+  "family": "Typhlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   12,
+   18
+  ],
+  "lookFor": [
+   "Tiny, worm-like grey-black body",
+   "Yellowish patches under the chin or tail in some",
+   "Rounded snout"
+  ],
+  "habitat": "Sandy coastal bush.",
+  "range": "Northern KwaZulu-Natal and Mozambique.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "539844",
+   "32696"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/32666"
+  ]
+ },
+ {
+  "id": "29084",
+  "scientificName": "Philothamnus hoplogaster",
+  "commonName": "Green water snake",
+  "otherNames": [
+   "South-eastern green snake"
+  ],
+  "afrikaansName": "Groenwaterslang",
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   30,
+   100
+  ],
+  "lookFor": [
+   "Plain bright green body",
+   "Smaller and shorter-headed than other green snakes",
+   "Yellowish or whitish belly"
+  ],
+  "habitat": "Reeds and grass beside streams, dams and wetlands.",
+  "range": "Eastern Cape, KwaZulu-Natal, Mpumalanga, Limpopo, Eswatini, eastern Zimbabwe, Mozambique and northern Botswana.",
+  "behaviour": "Active by day. Swims well and hunts frogs and fish.",
+  "confusedWith": [
+   "30411",
+   "30358",
+   "29073",
+   "29080",
+   "797739"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/green-water-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/identifying-the-green-snakes-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/29084"
+  ]
+ },
+ {
+  "id": "104371",
+  "scientificName": "Leptotyphlops incognitus",
+  "commonName": "Incognito thread snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Very thin, worm-like shiny black or dark brown body",
+   "Same width from head to tail",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Savanna and coastal bush.",
+  "range": "Northern KwaZulu-Natal, Mpumalanga, Limpopo, Eswatini, Zimbabwe and Mozambique.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32439"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/104371"
+  ]
+ },
+ {
+  "id": "104372",
+  "scientificName": "Leptotyphlops jacobseni",
+  "commonName": "Jacobsen's thread snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Very thin, worm-like shiny black or dark brown body",
+   "Same width from head to tail",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Mountain grassland and savanna.",
+  "range": "Mpumalanga and Limpopo.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32439"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/104372"
+  ]
+ },
+ {
+  "id": "29014",
+  "scientificName": "Prosymna janii",
+  "commonName": "Jan's shovel-snout",
+  "otherNames": [
+   "Mozambique shovel-snout"
+  ],
+  "afrikaansName": "Mosambiekse graafneusslang",
+  "family": "Prosymnidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and does not bite people.",
+  "adultLengthCm": [
+   20,
+   35
+  ],
+  "lookFor": [
+   "Small reddish-brown snake with dark spots and bars",
+   "Dark blotch on the neck",
+   "Clearly upturned shovel-like snout"
+  ],
+  "habitat": "Coastal dune forest and sandy thicket.",
+  "range": "Northern KwaZulu-Natal and southern Mozambique.",
+  "behaviour": "Gentle and burrowing. Active at night. Eats reptile eggs. May coil and uncoil like a watch spring.",
+  "confusedWith": [
+   "29005",
+   "30822"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/jans-shovel-snout-3/",
+   "https://www.inaturalist.org/taxa/29014"
+  ]
+ },
+ {
+  "id": "1439402",
+  "scientificName": "Prosymna lisima",
+  "commonName": "Kalahari shovel-snout",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Prosymnidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and does not bite people.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Small light brown snake with large black blotches that join up",
+   "Flat, shovel-like snout"
+  ],
+  "habitat": "Savanna on Kalahari sand.",
+  "range": "Northeastern Namibia (Zambezi Region), western Zambia and Angola.",
+  "behaviour": "Gentle and burrowing. Active at night. Eats reptile eggs. May coil and uncoil like a watch spring.",
+  "confusedWith": [
+   "29019"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/Prosymna/lisima",
+   "https://www.inaturalist.org/taxa/1439402"
+  ]
+ },
+ {
+  "id": "558925",
+  "scientificName": "Mopanveldophis zebrinus",
+  "commonName": "Kunene racer",
+  "otherNames": [
+   "Zebra racer"
+  ],
+  "afrikaansName": null,
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Slender grey body with dark bars on the front half",
+   "Large eyes with round pupils"
+  ],
+  "habitat": "Dry rocky mopane veld.",
+  "range": "Northwestern Namibia and southwestern Angola.",
+  "behaviour": "Fast and active by day. Rarely seen.",
+  "confusedWith": [
+   "29374",
+   "30477"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/kunene-racer-and-semiornate-snakes/",
+   "https://www.inaturalist.org/taxa/558925"
+  ]
+ },
+ {
+  "id": "29009",
+  "scientificName": "Prosymna lineata",
+  "commonName": "Lined shovel-snout",
+  "otherNames": [
+   "Striped shovel-snout"
+  ],
+  "afrikaansName": null,
+  "family": "Prosymnidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and does not bite people.",
+  "adultLengthCm": [
+   20,
+   35
+  ],
+  "lookFor": [
+   "Small brown snake with faint darker lines or spots",
+   "Broad, flat, shovel-like snout with a sharp edge",
+   "Shiny smooth scales"
+  ],
+  "habitat": "Dry savanna and grassland.",
+  "range": "Limpopo, North West, Gauteng, Mpumalanga, eastern Botswana and southern Zimbabwe.",
+  "behaviour": "Gentle and burrowing. Active at night. Eats reptile eggs. May coil and uncoil like a watch spring.",
+  "confusedWith": [
+   "29007",
+   "29017"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/lined-shovel-snout-2/",
+   "https://www.inaturalist.org/taxa/29009"
+  ]
+ },
+ {
+  "id": "106359",
+  "scientificName": "Myriopholis longicauda",
+  "commonName": "Long-tailed thread snake",
+  "otherNames": [],
+  "afrikaansName": "Langsterterdslangetjie",
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   14,
+   26
+  ],
+  "lookFor": [
+   "Very thin, pinkish or pinkish-brown worm-like body",
+   "Longer tail than other thread snakes",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Savanna soil.",
+  "range": "Limpopo, Mpumalanga lowveld, Zimbabwe, Mozambique, Botswana and Eswatini.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32439",
+   "32504"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/long-tailed-thread-snake-2/",
+   "https://www.inaturalist.org/taxa/106359"
+  ]
+ },
+ {
+  "id": "28948",
+  "scientificName": "Pseudaspis cana",
+  "commonName": "Mole snake",
+  "otherNames": [],
+  "afrikaansName": "Molslang",
+  "family": "Pseudaspididae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous, but large ones bite hard and can cause deep cuts that need stitches.",
+  "adultLengthCm": [
+   100,
+   210
+  ],
+  "lookFor": [
+   "Thick, muscular body with a small head and slightly hooked nose",
+   "Adults plain brown, reddish, grey or black",
+   "Young ones have zigzag or spotted patterns",
+   "Does not spread a hood"
+  ],
+  "habitat": "Grassland, fynbos, Karoo, dunes and farmland.",
+  "range": "Most of South Africa, Lesotho, Eswatini, Namibia, Botswana and parts of Zimbabwe and Mozambique.",
+  "behaviour": "Active by day, mostly in rodent burrows. Hisses, lunges and bites when cornered. Often killed by mistake.",
+  "confusedWith": [
+   "30487",
+   "30405",
+   "30478",
+   "30652",
+   "106446",
+   "30358",
+   "56629"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/mole-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/the-baby-boom-mole-snake-season/",
+   "https://www.inaturalist.org/taxa/28948"
+  ]
+ },
+ {
+  "id": "558916",
+  "scientificName": "Lycodonomorphus mlanjensis",
+  "commonName": "Mulanje water snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Shiny dark brown body",
+   "Yellowish or pinkish belly",
+   "Small eyes and no pattern"
+  ],
+  "habitat": "Mountain streams and damp grassland.",
+  "range": "Eastern Zimbabwe highlands, Mozambique and southern Malawi.",
+  "behaviour": "Active at night near water, hunting frogs.",
+  "confusedWith": [
+   "29536",
+   "539927"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lycodonomorphus",
+   "https://www.inaturalist.org/taxa/558916"
+  ]
+ },
+ {
+  "id": "1287676",
+  "scientificName": "Boaedon mentalis",
+  "commonName": "Namibian house snake",
+  "otherNames": [
+   "Bug-eyed house snake"
+  ],
+  "afrikaansName": null,
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   50,
+   100
+  ],
+  "lookFor": [
+   "Light tan to pinkish body, usually plain",
+   "Large, bulging eyes with upright pupils",
+   "Pale lines on the side of the head",
+   "White belly"
+  ],
+  "habitat": "Dry rocky country, scrub and around buildings.",
+  "range": "Namibia, the Northern Cape and nearby Western Cape, and southwestern Angola.",
+  "behaviour": "Active at night, hunting rodents and lizards.",
+  "confusedWith": [
+   "539396",
+   "30477"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/bug-eyed-house-snake/",
+   "https://reptile-database.reptarium.cz/species?genus=Boaedon&species=mentalis",
+   "https://www.inaturalist.org/taxa/1287676"
+  ]
+ },
+ {
+  "id": "104893",
+  "scientificName": "Lycophidion namibianum",
+  "commonName": "Namibian wolf snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous and seldom bites. It can look like the dangerous stiletto snake, so see a doctor if a bite hurts or swells.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Small dark brown snake speckled with white",
+   "Broad pale band around the snout",
+   "Flat head with tiny eyes"
+  ],
+  "habitat": "Rocky hills and dry savanna.",
+  "range": "Northern and central Namibia.",
+  "behaviour": "Slow and gentle. Active at night, hunting lizards. Flattens itself when alarmed.",
+  "confusedWith": [
+   "29508",
+   "116496"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lycophidion",
+   "https://www.inaturalist.org/taxa/104893"
+  ]
+ },
+ {
+  "id": "29359",
+  "scientificName": "Natriciteres olivacea",
+  "commonName": "Olive marsh snake",
+  "otherNames": [],
+  "afrikaansName": "Olyfvleislang",
+  "family": "Natricidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and seldom bites.",
+  "adultLengthCm": [
+   25,
+   50
+  ],
+  "lookFor": [
+   "Small olive, brown or greyish body",
+   "Broad darker stripe down the back, often with white specks",
+   "Yellowish belly, dark bars on the lips"
+  ],
+  "habitat": "Marshes, streams and pans.",
+  "range": "Northern KwaZulu-Natal, Mpumalanga and Limpopo lowveld, Eswatini, Zimbabwe, Mozambique, northern Botswana and northern Namibia.",
+  "behaviour": "Active by day and night, hunting frogs and fish. May shed its tail.",
+  "confusedWith": [
+   "29536",
+   "29356"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/olive-marsh-snake/",
+   "https://www.inaturalist.org/taxa/29359"
+  ]
+ },
+ {
+  "id": "1649495",
+  "scientificName": "Elaiophis inornatus",
+  "commonName": "Olive snake",
+  "otherNames": [
+   "Olive house snake",
+   "Black house snake",
+   "Lycodonomorphus inornatus (old name)"
+  ],
+  "afrikaansName": "Olyfhuisslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   45,
+   130
+  ],
+  "lookFor": [
+   "Plain olive, greyish-green or nearly black",
+   "No pattern and no pale lines on the head",
+   "Shiny smooth scales",
+   "Small eyes with upright pupils"
+  ],
+  "habitat": "Damp forest, grassland, fynbos and gardens.",
+  "range": "Western Cape, Eastern Cape, KwaZulu-Natal, Mpumalanga and Eswatini.",
+  "behaviour": "Slow and active at night. Hunts rodents, lizards and other snakes.",
+  "confusedWith": [
+   "539396",
+   "116531",
+   "116496",
+   "29536",
+   "30405"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/olive-snake/",
+   "https://discovery.ucl.ac.uk/id/eprint/10215988/1/Tiutenko_et_al-1691.pdf",
+   "https://www.inaturalist.org/taxa/1649495"
+  ]
+ },
+ {
+  "id": "29075",
+  "scientificName": "Philothamnus ornatus",
+  "commonName": "Ornate green snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   40,
+   80
+  ],
+  "lookFor": [
+   "Green body with a reddish-brown stripe down the back",
+   "Stripe has thin yellowish edges",
+   "Whitish or bronze belly"
+  ],
+  "habitat": "Reed beds and wetlands.",
+  "range": "Okavango and Zambezi wetlands in Botswana, Namibia and Zimbabwe.",
+  "behaviour": "Active by day, hunting frogs.",
+  "confusedWith": [
+   "29084",
+   "29073"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Philothamnus",
+   "https://www.inaturalist.org/taxa/29075"
+  ]
+ },
+ {
+  "id": "32439",
+  "scientificName": "Leptotyphlops scutifrons",
+  "commonName": "Peters' thread snake",
+  "otherNames": [
+   "Peters's worm snake"
+  ],
+  "afrikaansName": "Glansende erdslangetjie",
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   15,
+   28
+  ],
+  "lookFor": [
+   "Very thin, worm-like shiny black or dark brown body",
+   "Same width from head to tail",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Grassland and savanna, under stones.",
+  "range": "Much of eastern and northern southern Africa.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32442",
+   "26376",
+   "116496"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/peters-thread-snake-2/",
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/32439"
+  ]
+ },
+ {
+  "id": "29519",
+  "scientificName": "Lycophidion pygmaeum",
+  "commonName": "Pygmy wolf snake",
+  "otherNames": [],
+  "afrikaansName": "Dwergwolfslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous and seldom bites. It can look like the dangerous stiletto snake, so see a doctor if a bite hurts or swells.",
+  "adultLengthCm": [
+   15,
+   30
+  ],
+  "lookFor": [
+   "Very small dark brown to black snake",
+   "White line around the snout and sides of the head",
+   "Flat head with tiny eyes"
+  ],
+  "habitat": "Coastal grassland and forest.",
+  "range": "Northern KwaZulu-Natal and nearby Eswatini and Mpumalanga.",
+  "behaviour": "Slow and gentle. Active at night, hunting lizards. Flattens itself when alarmed.",
+  "confusedWith": [
+   "29508",
+   "116496"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/pygmy-wolf-snake/",
+   "https://www.inaturalist.org/taxa/29519"
+  ]
+ },
+ {
+  "id": "26717",
+  "scientificName": "Dasypeltis scabra",
+  "commonName": "Rhombic egg-eater",
+  "otherNames": [
+   "Common egg-eater"
+  ],
+  "afrikaansName": "Gewone eiervreter",
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Cannot hurt you. It has almost no teeth. But it looks very like a night adder, so if you are not sure which snake bit you, go to hospital.",
+  "adultLengthCm": [
+   45,
+   115
+  ],
+  "lookFor": [
+   "Grey-brown body with dark squarish blotches and side bars",
+   "Two or more narrow V marks on the neck",
+   "Slender body with a small, rounded head",
+   "Very rough scales"
+  ],
+  "habitat": "Most dry and moist country, wherever birds nest.",
+  "range": "Most of southern Africa except true desert and dense forest.",
+  "behaviour": "Active at night and eats only birds' eggs. Copies adders: coils, rubs its scales to hiss, and strikes with an open mouth.",
+  "confusedWith": [
+   "30820",
+   "30851",
+   "30863",
+   "95802",
+   "28954",
+   "26730"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/common-egg-eater/",
+   "https://www.africansnakebiteinstitute.com/snake/african-snake-common-egg-eater/",
+   "https://www.inaturalist.org/taxa/26717"
+  ]
+ },
+ {
+  "id": "32727",
+  "scientificName": "Rhinotyphlops schinzi",
+  "commonName": "Schinz's beaked blind snake",
+  "otherNames": [],
+  "afrikaansName": "Schinz-haakneusblindeslang",
+  "family": "Typhlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   15,
+   28
+  ],
+  "lookFor": [
+   "Pinkish or yellowish worm-like body with dark blotches",
+   "Hooked snout"
+  ],
+  "habitat": "Dry semi-desert soil.",
+  "range": "Northern Cape, Namibia and Botswana.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32735"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/32727"
+  ]
+ },
+ {
+  "id": "539226",
+  "scientificName": "Afrotyphlops schlegelii",
+  "commonName": "Schlegel's giant blind snake",
+  "otherNames": [
+   "Schlegel's beaked blind snake"
+  ],
+  "afrikaansName": "Schlegel-blindeslang",
+  "family": "Typhlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   45,
+   100
+  ],
+  "lookFor": [
+   "Thick, blunt, worm-like body the same width all along",
+   "Shiny grey-blue or brown, plain or blotched with black",
+   "Eyes are tiny dark spots",
+   "Hooked snout and short tail"
+  ],
+  "habitat": "Savanna and grassland soil.",
+  "range": "Limpopo, Mpumalanga, North West, Gauteng, northern KwaZulu-Natal, Eswatini, Botswana, Namibia and Zimbabwe.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "1630796",
+   "32696",
+   "116496"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/schlegels-beaked-blind-snake/",
+   "https://www.inaturalist.org/taxa/539226"
+  ]
+ },
+ {
+  "id": "29374",
+  "scientificName": "Meizodon semiornatus",
+  "commonName": "Semiornate snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   40,
+   80
+  ],
+  "lookFor": [
+   "Slender grey to olive-brown body",
+   "Dark crossbars on the front half that fade with age",
+   "Dark head"
+  ],
+  "habitat": "Riverside bush and savanna.",
+  "range": "Northern KwaZulu-Natal, Mpumalanga and Limpopo lowveld, Eswatini, Zimbabwe and Mozambique.",
+  "behaviour": "Active by day. Shelters under bark and in rotten logs.",
+  "confusedWith": [
+   "30405",
+   "56629",
+   "30358"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/semiornate-snake/",
+   "https://www.inaturalist.org/taxa/29374"
+  ]
+ },
+ {
+  "id": "539224",
+  "scientificName": "Afrotyphlops obtusus",
+  "commonName": "Slender blind snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Typhlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Thin, worm-like brown body",
+   "Rounded snout",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Mountain forest soil.",
+  "range": "Eastern Zimbabwe, Mozambique and Malawi.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32696"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/539224"
+  ]
+ },
+ {
+  "id": "32504",
+  "scientificName": "Namibiana gracilior",
+  "commonName": "Slender thread snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Extremely thin, dark brown worm-like body",
+   "Same width from head to tail"
+  ],
+  "habitat": "Dry Karoo and semi-desert soil.",
+  "range": "Northern Cape, drier Western Cape and southern Namibia.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32474",
+   "32477"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/32504"
+  ]
+ },
+ {
+  "id": "29018",
+  "scientificName": "Prosymna frontalis",
+  "commonName": "South-western shovel-snout",
+  "otherNames": [],
+  "afrikaansName": "Suidwestelike graafneusslang",
+  "family": "Prosymnidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and does not bite people.",
+  "adultLengthCm": [
+   20,
+   40
+  ],
+  "lookFor": [
+   "Small, slender light brown snake with dark-centred scales",
+   "One or more dark collars on the neck",
+   "Flat, shovel-like snout"
+  ],
+  "habitat": "Dry rocky country.",
+  "range": "Northern Cape along the Orange River, and Namibia.",
+  "behaviour": "Gentle and burrowing. Active at night. Eats reptile eggs. May coil and uncoil like a watch spring.",
+  "confusedWith": [
+   "29007",
+   "30464"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/south-western-shovel-snout-2/",
+   "https://www.inaturalist.org/taxa/29018"
+  ]
+ },
+ {
+  "id": "26730",
+  "scientificName": "Dasypeltis inornata",
+  "commonName": "Southern brown egg-eater",
+  "otherNames": [
+   "Brown egg-eater"
+  ],
+  "afrikaansName": "Bruin eiervreter",
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Cannot hurt you. It has almost no teeth.",
+  "adultLengthCm": [
+   60,
+   115
+  ],
+  "lookFor": [
+   "Plain light brown to reddish-brown body",
+   "Very rough scales",
+   "Small, rounded head with upright pupils"
+  ],
+  "habitat": "Moist savanna, forest edge and gardens with trees.",
+  "range": "Eastern Cape, KwaZulu-Natal, Mpumalanga, Limpopo and Eswatini.",
+  "behaviour": "Active at night and eats only birds' eggs. Hisses by rubbing its scales and strikes in bluff.",
+  "confusedWith": [
+   "539396",
+   "30820",
+   "26717"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/southern-brown-egg-eater/",
+   "https://www.inaturalist.org/taxa/26730"
+  ]
+ },
+ {
+  "id": "29073",
+  "scientificName": "Philothamnus semivariegatus",
+  "commonName": "Spotted bush snake",
+  "otherNames": [
+   "Variegated bush snake"
+  ],
+  "afrikaansName": "Gespikkelde bosslang",
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   60,
+   130
+  ],
+  "lookFor": [
+   "Slender green body with black spots or bars on the front half",
+   "Back half often bronze or grey-green",
+   "Golden-orange eye with a round pupil",
+   "Climbs walls and trees with ease"
+  ],
+  "habitat": "Trees, rocky hills, riverside bush and suburban gardens. Often enters houses.",
+  "range": "KwaZulu-Natal, Eastern Cape, Mpumalanga, Limpopo, Gauteng, North West, Eswatini, Botswana, Namibia, Zimbabwe and Mozambique.",
+  "behaviour": "Fast and nervous. Active by day, hunting geckos and tree frogs. Often killed by mistake for a green mamba or boomslang.",
+  "confusedWith": [
+   "30411",
+   "30358",
+   "29080",
+   "797739",
+   "29084",
+   "28334"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/spotted-bush-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/identifying-the-green-snakes-of-southern-africa/",
+   "https://www.africansnakebiteinstitute.com/articles/not-every-green-snake-is-a-green-mamba/",
+   "https://www.inaturalist.org/taxa/29073"
+  ]
+ },
+ {
+  "id": "1439531",
+  "scientificName": "Alopecion guttatum",
+  "commonName": "Spotted rock snake",
+  "otherNames": [
+   "Spotted house snake",
+   "Lamprophis guttatus (old name)"
+  ],
+  "afrikaansName": "Gevlekte rotsslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   35,
+   65
+  ],
+  "lookFor": [
+   "Slender pinkish, grey or light brown body",
+   "Pairs of dark brown blotches along the back",
+   "Flat head with large eyes and upright pupils"
+  ],
+  "habitat": "Rocky hills and mountains.",
+  "range": "Western, Eastern and Northern Cape, Lesotho, the escarpment to Mpumalanga, and southern Namibia.",
+  "behaviour": "Hides in rock cracks. Active at night, hunting lizards.",
+  "confusedWith": [
+   "28455",
+   "95802",
+   "26717",
+   "29766",
+   "28954"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/spotted-rock-snake/",
+   "https://reptile-database.reptarium.cz/Alopecion/guttatum",
+   "https://www.inaturalist.org/taxa/1439531"
+  ]
+ },
+ {
+  "id": "29512",
+  "scientificName": "Lycophidion multimaculatum",
+  "commonName": "Spotted wolf snake",
+  "otherNames": [
+   "Blotched wolf snake"
+  ],
+  "afrikaansName": null,
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous and seldom bites. It can look like the dangerous stiletto snake, so see a doctor if a bite hurts or swells.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Small grey-brown snake with rows of darker blotches",
+   "White-tipped scales",
+   "Flat head with tiny eyes"
+  ],
+  "habitat": "Moist savanna.",
+  "range": "Northern Namibia, northern Botswana and further north.",
+  "behaviour": "Slow and gentle. Active at night, hunting lizards. Flattens itself when alarmed.",
+  "confusedWith": [
+   "29508",
+   "116496"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/wp-content/uploads/2025/06/Reptile-List_30-June-2025.pdf",
+   "https://www.inaturalist.org/taxa/29512"
+  ]
+ },
+ {
+  "id": "29007",
+  "scientificName": "Prosymna sundevalli",
+  "commonName": "Sundevall's shovel-snout",
+  "otherNames": [
+   "Southern shovel-snout"
+  ],
+  "afrikaansName": "Sundevall-graafneusslang",
+  "family": "Prosymnidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and does not bite people.",
+  "adultLengthCm": [
+   18,
+   36
+  ],
+  "lookFor": [
+   "Small brown snake with paired dark spots down the back",
+   "Broad, flat, shovel-like snout with a sharp edge",
+   "Shiny smooth scales, short tail"
+  ],
+  "habitat": "Grassland, savanna, fynbos and Karoo scrub.",
+  "range": "Western, Northern and Eastern Cape, Free State and the Highveld provinces.",
+  "behaviour": "Gentle and burrowing. Active at night. Eats reptile eggs. May coil and uncoil like a watch spring.",
+  "confusedWith": [
+   "29009",
+   "30822",
+   "28954"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/sundevalls-shovel-snout-2/",
+   "https://www.inaturalist.org/taxa/29007"
+  ]
+ },
+ {
+  "id": "29753",
+  "scientificName": "Inyoka swazicus",
+  "commonName": "Swazi rock snake",
+  "otherNames": [],
+  "afrikaansName": "Swazi-rotsslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   45,
+   90
+  ],
+  "lookFor": [
+   "Slender dark reddish-brown to black body",
+   "Head clearly wider than the thin neck",
+   "Large bulging eyes",
+   "White belly"
+  ],
+  "habitat": "Rocky outcrops in grassland and savanna.",
+  "range": "Northern KwaZulu-Natal, Mpumalanga, Limpopo and Eswatini.",
+  "behaviour": "Lives in rock cracks and comes out at night for lizards. Gives off a bad smell if handled.",
+  "confusedWith": [
+   "539396",
+   "116496",
+   "1649495"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/swazi-rock-snake-3/",
+   "https://www.inaturalist.org/taxa/29753"
+  ]
+ },
+ {
+  "id": "32454",
+  "scientificName": "Leptotyphlops telloi",
+  "commonName": "Tello's thread snake",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Very thin, worm-like shiny black or dark brown body",
+   "Same width from head to tail",
+   "Eyes are tiny dark spots"
+  ],
+  "habitat": "Savanna soil.",
+  "range": "Southern Mozambique, the Lebombo hills and Eswatini.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32439"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/online-courses/online-course-beginners-guide-to-snake-identification-southern-africa/lessons/thread-and-blind-snakes/",
+   "https://www.inaturalist.org/taxa/32454"
+  ]
+ },
+ {
+  "id": "29017",
+  "scientificName": "Prosymna bivittata",
+  "commonName": "Two-striped shovel-snout",
+  "otherNames": [],
+  "afrikaansName": "Tweestreepgraafneusslang",
+  "family": "Prosymnidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and does not bite people.",
+  "adultLengthCm": [
+   18,
+   36
+  ],
+  "lookFor": [
+   "Small purplish-brown snake with a bright orange stripe down the back",
+   "Broad, flat, shovel-like snout",
+   "Shiny smooth scales"
+  ],
+  "habitat": "Sandy savanna.",
+  "range": "Northern Cape, North West, Limpopo, Botswana, northern Namibia and western Zimbabwe.",
+  "behaviour": "Gentle and burrowing. Active at night. Eats reptile eggs. May coil and uncoil like a watch spring.",
+  "confusedWith": [
+   "29007",
+   "29009"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/two-striped-shovel-snout-2/",
+   "https://www.inaturalist.org/taxa/29017"
+  ]
+ },
+ {
+  "id": "30325",
+  "scientificName": "Duberria variegata",
+  "commonName": "Variegated slug-eater",
+  "otherNames": [
+   "Spotted slug-eater"
+  ],
+  "afrikaansName": "Gevlekte slakvreter",
+  "family": "Pseudoxyrhophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and very seldom bites.",
+  "adultLengthCm": [
+   25,
+   42
+  ],
+  "lookFor": [
+   "Small brown snake with three rows of blackish spots",
+   "Thick-set body and tiny head"
+  ],
+  "habitat": "Coastal forest, thicket and grassland.",
+  "range": "Northern KwaZulu-Natal and southern Mozambique.",
+  "behaviour": "Slow and gentle. Rolls into a tight coil and gives off a smell when alarmed. Eats only slugs and snails.",
+  "confusedWith": [
+   "30326",
+   "30820",
+   "30822"
+  ],
+  "sources": [
+   "https://www.tyroneping.co.za/snakes-southern-africa/duberria-variegata/",
+   "https://www.inaturalist.org/taxa/30325"
+  ]
+ },
+ {
+  "id": "29515",
+  "scientificName": "Lycophidion variegatum",
+  "commonName": "Variegated wolf snake",
+  "otherNames": [],
+  "afrikaansName": "Gespikkelde wolfslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous and seldom bites. It can look like the dangerous stiletto snake, so see a doctor if a bite hurts or swells.",
+  "adultLengthCm": [
+   25,
+   44
+  ],
+  "lookFor": [
+   "Small dark snake heavily marbled with white specks",
+   "Flat head with tiny eyes",
+   "Dark belly"
+  ],
+  "habitat": "Rocky hills in savanna.",
+  "range": "Northern KwaZulu-Natal, Mpumalanga, Limpopo, Eswatini, Zimbabwe and Mozambique.",
+  "behaviour": "Slow and gentle. Active at night, hunting lizards. Flattens itself when alarmed.",
+  "confusedWith": [
+   "29508",
+   "116496"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/variegated-wolf-snake/",
+   "https://www.inaturalist.org/taxa/29515"
+  ]
+ },
+ {
+  "id": "29006",
+  "scientificName": "Prosymna visseri",
+  "commonName": "Visser's shovel-snout",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Prosymnidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and does not bite people.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Small, slender buff to brown snake with paired dark spots",
+   "Shovel-like snout with a rounded edge"
+  ],
+  "habitat": "Dry rocky country.",
+  "range": "Northwestern Namibia and southwestern Angola.",
+  "behaviour": "Gentle and burrowing. Active at night. Eats reptile eggs. May coil and uncoil like a watch spring.",
+  "confusedWith": [
+   "29018",
+   "29019"
+  ],
+  "sources": [
+   "https://species.wikimedia.org/wiki/Prosymna_visseri",
+   "https://www.inaturalist.org/taxa/29006"
+  ]
+ },
+ {
+  "id": "797739",
+  "scientificName": "Philothamnus occidentalis",
+  "commonName": "Western Natal green snake",
+  "otherNames": [],
+  "afrikaansName": "Westelike Natalse groenslang",
+  "family": "Colubridae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   60,
+   120
+  ],
+  "lookFor": [
+   "Plain bright green body",
+   "Large eye with a golden rim",
+   "Yellowish-green belly",
+   "Slender, with a long thin tail"
+  ],
+  "habitat": "Forest edge, riverside bush and moist grassland.",
+  "range": "Southern and Eastern Cape, inland KwaZulu-Natal, Gauteng, Mpumalanga, Limpopo and Eswatini.",
+  "behaviour": "Fast. Active by day, hunting frogs and geckos.",
+  "confusedWith": [
+   "30411",
+   "30358",
+   "29080",
+   "29073",
+   "29084"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/western-natal-green-snake/",
+   "https://www.africansnakebiteinstitute.com/articles/identifying-the-green-snakes-of-southern-africa/",
+   "https://www.inaturalist.org/taxa/797739"
+  ]
+ },
+ {
+  "id": "32474",
+  "scientificName": "Namibiana occidentalis",
+  "commonName": "Western thread snake",
+  "otherNames": [],
+  "afrikaansName": "Westelike erdslangetjie",
+  "family": "Leptotyphlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   18,
+   33
+  ],
+  "lookFor": [
+   "Very thin greyish-brown to purplish worm-like body",
+   "Same width from head to tail"
+  ],
+  "habitat": "Dry rocky country.",
+  "range": "Northwestern South Africa and Namibia.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "32504"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/western-thread-snake-2/",
+   "https://www.inaturalist.org/taxa/32474"
+  ]
+ },
+ {
+  "id": "29763",
+  "scientificName": "Lamprophis fuscus",
+  "commonName": "Yellow-bellied house snake",
+  "otherNames": [
+   "Yellow-bellied snake"
+  ],
+  "afrikaansName": "Geelpenshuisslang",
+  "family": "Lamprophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Not venomous. A bite may bleed a little. Clean it well.",
+  "adultLengthCm": [
+   35,
+   76
+  ],
+  "lookFor": [
+   "Small, plain olive-brown snake",
+   "Yellow belly and yellow upper lip",
+   "Small eyes and narrow head"
+  ],
+  "habitat": "Grassland and fynbos, often in old termite mounds.",
+  "range": "Scattered from the Western Cape through the Eastern Cape to KwaZulu-Natal, Mpumalanga, Gauteng and Eswatini.",
+  "behaviour": "Secretive and gentle. Active at night.",
+  "confusedWith": [
+   "539396",
+   "1649495",
+   "29536"
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/snake/yellow-bellied-house-snake/",
+   "https://www.inaturalist.org/taxa/29763"
+  ]
+ },
+ {
+  "id": "1630796",
+  "scientificName": "Afrotyphlops dinga",
+  "commonName": "Zambezi giant blind snake",
+  "otherNames": [
+   "Zambezi blind snake",
+   "Listed as Afrotyphlops mucruso in many books"
+  ],
+  "afrikaansName": null,
+  "family": "Typhlopidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless. It cannot bite people.",
+  "adultLengthCm": [
+   45,
+   95
+  ],
+  "lookFor": [
+   "Thick, blunt, worm-like body",
+   "Plain, blotched or lined with black, brown or grey",
+   "Eyes are tiny dark spots",
+   "Hooked snout and short tail"
+  ],
+  "habitat": "Savanna and grassland soil.",
+  "range": "Zimbabwe, Mozambique, northern Botswana, northeastern Namibia and further north.",
+  "behaviour": "Lives underground and comes up after rain. Eats termites and ants.",
+  "confusedWith": [
+   "539226",
+   "32696"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/Afrotyphlops/dinga",
+   "https://www.inaturalist.org/taxa/1630796"
+  ]
+ },
+ {
+  "id": "539631",
+  "scientificName": "Duberria rhodesiana",
+  "commonName": "Zimbabwean slug-eater",
+  "otherNames": [],
+  "afrikaansName": null,
+  "family": "Pseudoxyrhophiidae",
+  "danger": "harmless",
+  "venomType": null,
+  "medicalNote": "Harmless and very seldom bites.",
+  "adultLengthCm": null,
+  "lookFor": [
+   "Small reddish-brown snake with greyish sides",
+   "Tiny head, no clear neck"
+  ],
+  "habitat": "Damp mountain grassland and forest edge.",
+  "range": "Eastern Zimbabwe and nearby Mozambique.",
+  "behaviour": "Slow and gentle. Rolls into a tight coil and gives off a smell when alarmed. Eats only slugs and snails.",
+  "confusedWith": [
+   "30326"
+  ],
+  "sources": [
+   "https://reptile-database.reptarium.cz/Duberria/rhodesiana",
+   "https://www.inaturalist.org/taxa/539631"
+  ]
+ }
+]

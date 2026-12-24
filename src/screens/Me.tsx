@@ -78,6 +78,7 @@ export function Me({ app }: { app: AppState }) {
           <h2>How it works, and how often it is wrong</h2>
           <p>Your phone compares the photo with {labels ? labels.classes.length : 'many'} kinds of snakes and other animals. The photo is not sent anywhere.</p>
           {top1 && top3 && <p>On test photos it had never seen, the first answer was right {top1} of the time, and the right answer was in the first three {top3} of the time. Phone photos of a snake in long grass will do worse.</p>}
+          <p>It does not know every dangerous snake in southern Africa. Some rare ones are missing.</p>
           <p>Never use it to decide that a snake is safe to touch, or how to treat a bite.</p>
           <p className="small">Built with photos shared by iNaturalist observers. Free and open source.{REPO_URL && <> <a href={REPO_URL}>See the source code</a></>}</p>
         </section>

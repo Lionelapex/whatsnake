@@ -41,7 +41,7 @@ export function SpeciesDetails({ s }: { s: Species }) {
         {names.length > 0 && <><dt>Also called</dt><dd>{names.join(', ')}</dd></>}
       </dl>
       {alike.length > 0 && <section><h2>Easily mistaken for</h2><div className="grid">{alike.map((o) => <SpeciesTile key={o.id} s={o} />)}</div></section>}
-      <details><summary>Sources</summary><ul>{s.sources.map((u) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{u.replace(/^https?:\/\/(www\.)?/, '')}</a></li>)}</ul></details>
+      <details><summary>Sources</summary><p>Collected from the pages below. A snake expert has not reviewed this page yet.</p><ul>{s.sources.map((u) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{u.replace(/^https?:\/\/(www\.)?/, '')}</a></li>)}</ul></details>
     </div>
   )
 }

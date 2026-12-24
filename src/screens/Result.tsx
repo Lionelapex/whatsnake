@@ -3,14 +3,17 @@ import type { AppState } from '../App'
 import { APP_NAME } from '../config'
 import * as backend from '../lib/backend'
 import { getLabels, type Labels } from '../lib/classifier'
-import { dangerOf, getGroup, getSpecies, isSnake, nameOf, photoOf } from '../lib/data'
-import { decide, percent } from '../lib/decide'
+import { dangerOf, getGroup, getSpecies, isDangerous, isSnake, nameOf, photoOf } from '../lib/data'
+import { decide, percent, STRANGER } from '../lib/decide'
 import { listChecks, updateCheck } from '../lib/history'
 import type { Species } from '../lib/types'
 import { Credit, SpeciesDetails } from './SpeciesDetails'
 import { BittenLink, GuessRow, Icon, Page, Scales, TopBar } from '../ui'
 
-const an = (name: string) => (/^[aeiou]/i.test(name) ? 'an' : 'a')
+const PROPER = /^(\w+'s|Albany|Angolan|Cape|Congo|Gaboon|Mozambique|Mount|Namaqua|Natal|Nyanga|Southern African)\b/
+/** "Black mamba" to "a black mamba", "Oates's vine snake" to "an Oates's vine snake". */
+const withArticle = (name: string) =>
+  `${/^[aeiou]/i.test(name) ? 'an' : 'a'} ${PROPER.test(name) ? name : name[0].toLowerCase() + name.slice(1)}`
 
 export function Result({ app, id }: { app: AppState; id: string }) {
   const [check] = useState(() => listChecks().find((c) => c.id === id))
@@ -73,10 +76,9 @@ export function Result({ app, id }: { app: AppState; id: string }) {
       {warn && (
         <section className="alarm" role="alert">
           <h1>
-            {warnIsTop && v.certainty === 'confident' ? `This is very likely ${an(nameOf(warn.id))} ` : `This could be ${an(nameOf(warn.id))} `}
-            {nameOf(warn.id).toLowerCase().replace(/\b(cape|african|mozambique|angolan?|natal|kaokoveld|namibian)\b/g, (m) => m[0].toUpperCase() + m.slice(1))}
+            {warnIsTop && v.certainty === 'confident' ? 'This is very likely' : 'This could be'} {withArticle(nameOf(warn.id))}
           </h1>
-          <p>{warnDeadly ? 'Its bite can kill.' : 'Its bite needs a hospital.'} Move everyone and all pets away now. Watch it from far off, and do not try to catch or kill it.</p>
+          <p>{!getSpecies(warn.id)?.venomType ? 'It has no venom, but a big one can badly hurt a person or a pet.' : warnDeadly ? 'Its bite can kill.' : 'A bite needs a hospital.'} Move everyone and all pets away now. Watch it from far off, and do not try to catch or kill it.</p>
         </section>
       )}
 
@@ -84,7 +86,9 @@ export function Result({ app, id }: { app: AppState; id: string }) {
         {!top && <div className="stack"><h1>No animal found</h1><p>Zoom in on the animal and check again. If you saw a snake, keep your distance.</p></div>}
 
         {top && !warn && v.certainty === 'unsure' && (
-          <div className="stack"><h1>Not sure about this one</h1><p>Treat it as dangerous. The photo may be too dark, too far or blurry.</p></div>
+          <div className="stack">{top.id === STRANGER
+            ? <><h1>A snake we cannot name</h1><p>{getGroup(STRANGER)?.note}</p></>
+            : <><h1>Not sure about this one</h1><p>Treat it as dangerous. The photo may be too dark, too far or blurry.</p></>}</div>
         )}
 
         {top && !warn && v.certainty !== 'unsure' && (
@@ -95,7 +99,7 @@ export function Result({ app, id }: { app: AppState; id: string }) {
               {sp && <p className="latin">{sp.scientificName}</p>}
             </div>
             <div className="meter"><Scales p={top.p} danger="plain" tall /><span className="num">{percent(top.p)}</span></div>
-            <p className="calm">
+            <p className={isDangerous(danger) ? 'calm warn' : 'calm'}>
               {isSnake(top.id)
                 ? <><strong>{danger === 'harmless' ? 'Not known to be harmful to people.' : danger === 'mild' ? 'Its venom is mild for most people.' : 'Its venom is not well studied.'}</strong> Photos can mislead, so leave it alone and keep pets inside.</>
                 : <>{getGroup(top.id)?.description} {getGroup(top.id)?.note}</>}

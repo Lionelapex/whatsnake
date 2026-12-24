@@ -1,0 +1,128 @@
+[
+  {
+    "id": "group:other-snake",
+    "name": "A snake not on our list",
+    "description": "A rarer local snake, or an escaped pet, that the app has not learned to name.",
+    "danger": "unknown",
+    "note": "Treat it as dangerous. We do not know what it is. Keep at least 5 metres away and call a snake remover. If it bit someone, go to hospital at once."
+  },
+  {
+    "id": "group:crocodile",
+    "name": "Crocodile",
+    "description": "Large armoured reptile with a long, toothy snout and strong tail, in or near water.",
+    "danger": "deadly",
+    "note": "Can kill. Move well away from the water's edge and report it to the local authority or reserve."
+  },
+  {
+    "id": "group:tortoise-or-turtle",
+    "name": "Tortoise, terrapin or turtle",
+    "description": "Reptile with a hard shell.",
+    "danger": "harmless",
+    "note": "Leave it where it is. Terrapins can bite and scratch. Tortoises are protected, so do not take one home."
+  },
+  {
+    "id": "group:monitor-lizard",
+    "name": "Monitor lizard (leguaan)",
+    "description": "Very large lizard with strong legs, claws, a long tail and a forked tongue.",
+    "danger": "unknown",
+    "note": "Not a snake. It avoids people but bites hard, scratches and whips its tail when cornered. Give it space and a way out. See a doctor for a deep bite."
+  },
+  {
+    "id": "group:chameleon",
+    "name": "Chameleon",
+    "description": "Slow, climbing lizard with eyes that move separately and gripping feet.",
+    "danger": "harmless",
+    "note": "Not a snake and not dangerous. Leave it where it is."
+  },
+  {
+    "id": "group:gecko",
+    "name": "Gecko",
+    "description": "Small lizard with large eyes, often seen on walls at night.",
+    "danger": "harmless",
+    "note": "Not a snake and not dangerous."
+  },
+  {
+    "id": "group:legless-lizard",
+    "name": "Legless lizard or burrowing skink",
+    "description": "Smooth, shiny lizard with no legs or tiny legs. Easily mistaken for a small snake.",
+    "danger": "harmless",
+    "note": "Legless lizards are not venomous, but they are very easy to confuse with small snakes, including the stiletto snake. Do not pick it up."
+  },
+  {
+    "id": "group:lizard",
+    "name": "Lizard or skink",
+    "description": "Reptile with four legs and usually a long tail.",
+    "danger": "harmless",
+    "note": "Not a snake. Lizards here are not venomous. Large ones can nip."
+  },
+  {
+    "id": "group:worm",
+    "name": "Worm",
+    "description": "Soft, damp body with rings and no scales, or a worm-like amphibian or flatworm.",
+    "danger": "harmless",
+    "note": "Not a snake. If it has shiny scales, it may be a small snake, so do not pick it up."
+  },
+  {
+    "id": "group:frog",
+    "name": "Frog or toad",
+    "description": "Soft-skinned amphibian with four legs.",
+    "danger": "harmless",
+    "note": "Not a snake. Some have skin poison, so wash your hands if you touch one and keep pets away."
+  },
+  {
+    "id": "group:scorpion",
+    "name": "Scorpion",
+    "description": "Eight legs, two pincers and a tail with a sting.",
+    "danger": "dangerous",
+    "note": "Some scorpions here can kill, mostly small children and older people. Those with thick tails and thin pincers are the most dangerous. If stung, go to hospital and call the Poisons Information Helpline."
+  },
+  {
+    "id": "group:spider",
+    "name": "Spider or sun spider",
+    "description": "Eight legs. Sun spiders are fast and hairy with large jaws.",
+    "danger": "unknown",
+    "note": "Most spiders are harmless, but a few have a serious bite. The app cannot tell which. If bitten and unwell, go to hospital and call the Poisons Information Helpline."
+  },
+  {
+    "id": "group:centipede-or-millipede",
+    "name": "Centipede or millipede",
+    "description": "Long body with many legs.",
+    "danger": "unknown",
+    "note": "Large centipedes give a painful bite. Millipedes do not bite but can irritate skin and eyes. Do not touch."
+  },
+  {
+    "id": "group:insect",
+    "name": "Insect",
+    "description": "Six legs, often with wings. Includes caterpillars.",
+    "danger": "unknown",
+    "note": "Not a snake. Some insects sting or have irritating hairs. Get help at once for trouble breathing or a swollen face after a sting."
+  },
+  {
+    "id": "group:bird",
+    "name": "Bird",
+    "description": "Feathered animal.",
+    "danger": "harmless",
+    "note": "Not a snake."
+  },
+  {
+    "id": "group:mammal",
+    "name": "Mammal",
+    "description": "Furry animal.",
+    "danger": "unknown",
+    "note": "Not a snake. Any mammal bite or scratch can carry rabies. Wash it with soap and water for 15 minutes and see a doctor the same day."
+  },
+  {
+    "id": "group:fish",
+    "name": "Fish or eel",
+    "description": "Animal with fins and gills. Eels look like snakes but have fins.",
+    "danger": "unknown",
+    "note": "Not a snake. Some fish have sharp teeth or spines, and eels can bite."
+  },
+  {
+    "id": "group:other",
+    "name": "Something else",
+    "description": "A plant, object, person or anything the app does not recognise as an animal it knows.",
+    "danger": "unknown",
+    "note": "No snake was recognised, but the app can miss one. If you think there is a snake, keep your distance."
+  }
+]

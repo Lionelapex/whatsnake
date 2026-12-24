@@ -22,6 +22,8 @@ export interface Verdict {
 }
 
 export const NO_ANIMAL = 'group:other'
+/** A snake the model has not learned to name. Never presented as an answer. */
+export const STRANGER = 'group:other-snake'
 /** A dangerous snake with at least this share is always listed, however low it ranks. */
 const ALWAYS_LIST = 0.03
 
@@ -38,7 +40,7 @@ export function decide(all: Guess[], t: Thresholds, dangerOf: (id: string) => Da
   const rows = sorted.slice(0, 3)
   for (const g of risky.slice(0, 2)) if (g.p >= ALWAYS_LIST && !rows.includes(g)) rows.push(g)
 
-  const certainty = top.p >= t.confident ? 'confident' : top.p >= t.likely ? 'likely' : 'unsure'
+  const certainty = top.id === STRANGER ? 'unsure' : top.p >= t.confident ? 'confident' : top.p >= t.likely ? 'likely' : 'unsure'
   const noAnimal = top.id === NO_ANIMAL && !warnAbout && certainty !== 'unsure'
   return { certainty, top: noAnimal ? null : top, warnAbout, rows, dangerShare }
 }
