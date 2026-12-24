@@ -7,7 +7,7 @@ import { dangerOf, getGroup, getSpecies, isDangerous, isSnake, nameOf, photoOf }
 import { decide, percent, STRANGER } from '../lib/decide'
 import { listChecks, updateCheck } from '../lib/history'
 import type { Species } from '../lib/types'
-import { Credit, SpeciesDetails } from './SpeciesDetails'
+import { Credit, SpeciesDetails, SpeciesHead } from './SpeciesDetails'
 import { BittenLink, GuessRow, Icon, Page, Scales, TopBar } from '../ui'
 
 const PROPER = /^(\S+'s|Africa|Albany|Algerian|Angola|Atlas|Cape|Calabar|Central African|Congo|Dahomey|East African|Egyptian|Ethiopian|Gaboon|Great Lakes|Kenya|Madagascar|Mahafaly|Malagasy|Mali|Mograbin|Moila|Montpellier|Moorish|Mount|Mozambique|Namaqua|Natal|North-east African|Nubian|Nyanga|Rungwe|Sahara|Schokari|Southern African|Sudan|Usambara|West African)/
@@ -138,7 +138,7 @@ export function Result({ app, id }: { app: AppState; id: string }) {
               <figure>{shownPhoto ? <img src={shownPhoto.src} alt={shown.commonName} /> : <span className="nophoto">No photo yet</span>}<figcaption>{shown.commonName}</figcaption></figure>
             </div>
             <Credit id={shown.id} />
-            <h1>{shown.commonName}</h1>
+            <SpeciesHead s={shown} guess />
             <SpeciesDetails s={shown} />
           </section>
         )}

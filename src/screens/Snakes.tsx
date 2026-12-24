@@ -3,7 +3,7 @@ import { getLabels } from '../lib/classifier'
 import { getSpecies, isDangerous, photoOf, searchSpecies } from '../lib/data'
 import { BittenLink, Page, TopBar } from '../ui'
 import { LearnLink } from './Learn'
-import { Credit, SpeciesDetails, SpeciesTile } from './SpeciesDetails'
+import { Credit, SpeciesDetails, SpeciesHead, SpeciesTile } from './SpeciesDetails'
 
 export function Snakes() {
   const [query, setQuery] = useState('')
@@ -37,12 +37,13 @@ export function SpeciesPage({ id }: { id: string }) {
   return (
     <Page at="snakes">
       <TopBar title="Snakes" />
-      {photo && <img className="result-photo" src={photo.src} alt={s.commonName} />}
+      {photo && <img className="result-photo big" src={photo.src} alt={s.commonName} />}
+      <SpeciesHead s={s} />
       <div className="pad stack roomy">
-        <div><h1>{s.commonName}</h1><p className="latin">{s.scientificName}</p><Credit id={id} /></div>
         {unseen && <p className="notice">A photo check cannot recognise this snake yet. It may show the name of a similar snake.</p>}
         <SpeciesDetails s={s} />
         {isDangerous(s.danger) && <BittenLink />}
+        <Credit id={id} />
       </div>
     </Page>
   )
