@@ -29,6 +29,11 @@ npm run dev
 The app works without any settings. For sign-in and the admin page, follow
 [docs/SETUP-SUPABASE.md](docs/SETUP-SUPABASE.md).
 
+## How it learns
+
+[docs/TRAINING.md](docs/TRAINING.md) explains the training with diagrams. To help add photos, see
+[docs/COLLECT-PHOTOS.md](docs/COLLECT-PHOTOS.md).
+
 ## Put it online for free
 
 1. Push this repository to GitHub.
