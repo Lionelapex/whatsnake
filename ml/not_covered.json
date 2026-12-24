@@ -1,0 +1,1496 @@
+{
+ "rareMedicalNotCovered": [
+  {
+   "id": "116502",
+   "scientificName": "Atractaspis duerdeni",
+   "observationsWorld": 10
+  },
+  {
+   "id": "30821",
+   "scientificName": "Causus bilineatus",
+   "observationsWorld": 9
+  },
+  {
+   "id": "94804",
+   "scientificName": "Atheris broadleyi",
+   "observationsWorld": 7
+  },
+  {
+   "id": "30661",
+   "scientificName": "Elapsoidea nigra",
+   "observationsWorld": 7
+  },
+  {
+   "id": "797663",
+   "scientificName": "Echis romani",
+   "observationsWorld": 7
+  },
+  {
+   "id": "111014",
+   "scientificName": "Pseudohaje goldii",
+   "observationsWorld": 7
+  },
+  {
+   "id": "30856",
+   "scientificName": "Bitis parviocula",
+   "observationsWorld": 6
+  },
+  {
+   "id": "116524",
+   "scientificName": "Homoroselaps dorsalis",
+   "observationsWorld": 8
+  },
+  {
+   "id": "106448",
+   "scientificName": "Naja nubiae",
+   "observationsWorld": 6
+  },
+  {
+   "id": "30490",
+   "scientificName": "Naja katiensis",
+   "observationsWorld": 6
+  },
+  {
+   "id": "116494",
+   "scientificName": "Atractaspis aterrima",
+   "observationsWorld": 5
+  },
+  {
+   "id": "94806",
+   "scientificName": "Atheris mabuensis",
+   "observationsWorld": 4
+  },
+  {
+   "id": "116512",
+   "scientificName": "Atractaspis watsoni",
+   "observationsWorld": 4
+  },
+  {
+   "id": "30860",
+   "scientificName": "Bitis worthingtoni",
+   "observationsWorld": 4
+  },
+  {
+   "id": "31007",
+   "scientificName": "Proatheris superciliaris",
+   "observationsWorld": 5
+  },
+  {
+   "id": "27720",
+   "scientificName": "Toxicodryas pulverulenta",
+   "observationsWorld": 4
+  },
+  {
+   "id": "116506",
+   "scientificName": "Atractaspis irregularis",
+   "observationsWorld": 4
+  },
+  {
+   "id": "30474",
+   "scientificName": "Pseudohaje nigra",
+   "observationsWorld": 3
+  },
+  {
+   "id": "30817",
+   "scientificName": "Atheris barbouri",
+   "observationsWorld": 4
+  },
+  {
+   "id": "116510",
+   "scientificName": "Atractaspis reticulata",
+   "observationsWorld": 3
+  },
+  {
+   "id": "31095",
+   "scientificName": "Echis jogeri",
+   "observationsWorld": 3
+  },
+  {
+   "id": "116500",
+   "scientificName": "Atractaspis corpulenta",
+   "observationsWorld": 3
+  },
+  {
+   "id": "30666",
+   "scientificName": "Elapsoidea laticincta",
+   "observationsWorld": 3
+  },
+  {
+   "id": "73701",
+   "scientificName": "Bitis inornata",
+   "observationsWorld": 5
+  },
+  {
+   "id": "30993",
+   "scientificName": "Pseudocerastes fieldi",
+   "observationsWorld": 24
+  },
+  {
+   "id": "116499",
+   "scientificName": "Atractaspis congica",
+   "observationsWorld": 2
+  },
+  {
+   "id": "145958",
+   "scientificName": "Atheris matildae",
+   "observationsWorld": 6
+  },
+  {
+   "id": "1545887",
+   "scientificName": "Hemachatus nyangensis",
+   "observationsWorld": 2
+  },
+  {
+   "id": "30881",
+   "scientificName": "Atheris desaixi",
+   "observationsWorld": 2
+  },
+  {
+   "id": "116497",
+   "scientificName": "Atractaspis boulengeri",
+   "observationsWorld": 2
+  },
+  {
+   "id": "1714208",
+   "scientificName": "Thelotornis uluguruensis",
+   "observationsWorld": 2
+  },
+  {
+   "id": "145961",
+   "scientificName": "Atractaspis phillipsi",
+   "observationsWorld": 2
+  },
+  {
+   "id": "30459",
+   "scientificName": "Walterinnesia aegyptia",
+   "observationsWorld": 20
+  },
+  {
+   "id": "1161469",
+   "scientificName": "Atheris hetfieldi",
+   "observationsWorld": 1
+  },
+  {
+   "id": "99746",
+   "scientificName": "Elapsoidea guentherii",
+   "observationsWorld": 1
+  },
+  {
+   "id": "116501",
+   "scientificName": "Atractaspis dahomeyensis",
+   "observationsWorld": 1
+  }
+ ],
+ "rareOtherPooled": [
+  {
+   "id": "28769",
+   "scientificName": "Rhamphiophis rubropunctatus",
+   "observationsWorld": 24
+  },
+  {
+   "id": "28994",
+   "scientificName": "Psammophis leopardinus",
+   "observationsWorld": 24
+  },
+  {
+   "id": "26484",
+   "scientificName": "Amblyodipsas microphthalma",
+   "observationsWorld": 24
+  },
+  {
+   "id": "29990",
+   "scientificName": "Grayia ornata",
+   "observationsWorld": 23
+  },
+  {
+   "id": "26496",
+   "scientificName": "Amblyodipsas concolor",
+   "observationsWorld": 23
+  },
+  {
+   "id": "29515",
+   "scientificName": "Lycophidion variegatum",
+   "observationsWorld": 23
+  },
+  {
+   "id": "29374",
+   "scientificName": "Meizodon semiornatus",
+   "observationsWorld": 23
+  },
+  {
+   "id": "539631",
+   "scientificName": "Duberria rhodesiana",
+   "observationsWorld": 23
+  },
+  {
+   "id": "104371",
+   "scientificName": "Leptotyphlops incognitus",
+   "observationsWorld": 22
+  },
+  {
+   "id": "964802",
+   "scientificName": "Mehelya poensis",
+   "observationsWorld": 22
+  },
+  {
+   "id": "29664",
+   "scientificName": "Liophidium mayottensis",
+   "observationsWorld": 21
+  },
+  {
+   "id": "29908",
+   "scientificName": "Hormonotus modestus",
+   "observationsWorld": 21
+  },
+  {
+   "id": "102594",
+   "scientificName": "Hemirhagerrhis hildebrandtii",
+   "observationsWorld": 21
+  },
+  {
+   "id": "28595",
+   "scientificName": "Parastenophis betsileanus",
+   "observationsWorld": 20
+  },
+  {
+   "id": "29759",
+   "scientificName": "Boaedon lineatus",
+   "observationsWorld": 19
+  },
+  {
+   "id": "26865",
+   "scientificName": "Crotaphopeltis tornieri",
+   "observationsWorld": 19
+  },
+  {
+   "id": "29867",
+   "scientificName": "Ithycyphus perineti",
+   "observationsWorld": 19
+  },
+  {
+   "id": "965984",
+   "scientificName": "Psammophis afroccidentalis",
+   "observationsWorld": 18
+  },
+  {
+   "id": "29753",
+   "scientificName": "Inyoka swazicus",
+   "observationsWorld": 18
+  },
+  {
+   "id": "26373",
+   "scientificName": "Aparallactus guentheri",
+   "observationsWorld": 18
+  },
+  {
+   "id": "29079",
+   "scientificName": "Philothamnus macrops",
+   "observationsWorld": 18
+  },
+  {
+   "id": "26734",
+   "scientificName": "Dasypeltis fasciata",
+   "observationsWorld": 19
+  },
+  {
+   "id": "29868",
+   "scientificName": "Ithycyphus oursi",
+   "observationsWorld": 18
+  },
+  {
+   "id": "558916",
+   "scientificName": "Lycodonomorphus mlanjensis",
+   "observationsWorld": 18
+  },
+  {
+   "id": "29519",
+   "scientificName": "Lycophidion pygmaeum",
+   "observationsWorld": 17
+  },
+  {
+   "id": "29085",
+   "scientificName": "Philothamnus heterolepidotus",
+   "observationsWorld": 17
+  },
+  {
+   "id": "29665",
+   "scientificName": "Liophidium rhodogaster",
+   "observationsWorld": 17
+  },
+  {
+   "id": "68431",
+   "scientificName": "Liopholidophis rhadinaea",
+   "observationsWorld": 17
+  },
+  {
+   "id": "540137",
+   "scientificName": "Psammophis phillipsii",
+   "observationsWorld": 17
+  },
+  {
+   "id": "32727",
+   "scientificName": "Rhinotyphlops schinzi",
+   "observationsWorld": 16
+  },
+  {
+   "id": "32202",
+   "scientificName": "Eryx muelleri",
+   "observationsWorld": 16
+  },
+  {
+   "id": "26735",
+   "scientificName": "Dasypeltis atra",
+   "observationsWorld": 15
+  },
+  {
+   "id": "32543",
+   "scientificName": "Myriopholis algeriensis",
+   "observationsWorld": 17
+  },
+  {
+   "id": "29353",
+   "scientificName": "Natriciteres variegata",
+   "observationsWorld": 15
+  },
+  {
+   "id": "28584",
+   "scientificName": "Phisalixella arctifasciata",
+   "observationsWorld": 15
+  },
+  {
+   "id": "26354",
+   "scientificName": "Aparallactus modestus",
+   "observationsWorld": 15
+  },
+  {
+   "id": "28995",
+   "scientificName": "Psammophis aegyptius",
+   "observationsWorld": 15
+  },
+  {
+   "id": "28770",
+   "scientificName": "Rhamphiophis oxyrhynchus",
+   "observationsWorld": 14
+  },
+  {
+   "id": "99126",
+   "scientificName": "Dasypeltis sahelensis",
+   "observationsWorld": 15
+  },
+  {
+   "id": "32442",
+   "scientificName": "Leptotyphlops conjunctus",
+   "observationsWorld": 14
+  },
+  {
+   "id": "32666",
+   "scientificName": "Afrotyphlops fornasinii",
+   "observationsWorld": 14
+  },
+  {
+   "id": "29011",
+   "scientificName": "Prosymna ruspolii",
+   "observationsWorld": 13
+  },
+  {
+   "id": "27605",
+   "scientificName": "Bothrophthalmus lineatus",
+   "observationsWorld": 13
+  },
+  {
+   "id": "29356",
+   "scientificName": "Natriciteres sylvatica",
+   "observationsWorld": 13
+  },
+  {
+   "id": "29017",
+   "scientificName": "Prosymna bivittata",
+   "observationsWorld": 13
+  },
+  {
+   "id": "30010",
+   "scientificName": "Hapsidophrys lineata",
+   "observationsWorld": 13
+  },
+  {
+   "id": "26468",
+   "scientificName": "Amblyodipsas ventrimaculata",
+   "observationsWorld": 13
+  },
+  {
+   "id": "539224",
+   "scientificName": "Afrotyphlops obtusus",
+   "observationsWorld": 12
+  },
+  {
+   "id": "29525",
+   "scientificName": "Lycophidion albomaculatum",
+   "observationsWorld": 12
+  },
+  {
+   "id": "28590",
+   "scientificName": "Lycodryas granuliceps",
+   "observationsWorld": 12
+  },
+  {
+   "id": "28585",
+   "scientificName": "Lycodryas pseudogranuliceps",
+   "observationsWorld": 12
+  },
+  {
+   "id": "32518",
+   "scientificName": "Leptotyphlops distanti",
+   "observationsWorld": 12
+  },
+  {
+   "id": "116566",
+   "scientificName": "Xenocalamus mechowii",
+   "observationsWorld": 12
+  },
+  {
+   "id": "30345",
+   "scientificName": "Psammophis praeornatus",
+   "observationsWorld": 12
+  },
+  {
+   "id": "29018",
+   "scientificName": "Prosymna frontalis",
+   "observationsWorld": 12
+  },
+  {
+   "id": "30344",
+   "scientificName": "Psammophis lineatus",
+   "observationsWorld": 11
+  },
+  {
+   "id": "29922",
+   "scientificName": "Heteroliodon occipitalis",
+   "observationsWorld": 11
+  },
+  {
+   "id": "32452",
+   "scientificName": "Leptotyphlops sylvicolus",
+   "observationsWorld": 12
+  },
+  {
+   "id": "29754",
+   "scientificName": "Boaedon olivaceus",
+   "observationsWorld": 11
+  },
+  {
+   "id": "32160",
+   "scientificName": "Python anchietae",
+   "observationsWorld": 11
+  },
+  {
+   "id": "29091",
+   "scientificName": "Philothamnus carinatus",
+   "observationsWorld": 10
+  },
+  {
+   "id": "26537",
+   "scientificName": "Dipsadoboa duchesnii",
+   "observationsWorld": 10
+  },
+  {
+   "id": "28728",
+   "scientificName": "Scaphiophis albopunctatus",
+   "observationsWorld": 10
+  },
+  {
+   "id": "29083",
+   "scientificName": "Philothamnus hughesi",
+   "observationsWorld": 10
+  },
+  {
+   "id": "29581",
+   "scientificName": "Liopholidophis sexlineatus",
+   "observationsWorld": 9
+  },
+  {
+   "id": "29683",
+   "scientificName": "Limnophis bangweolicus",
+   "observationsWorld": 9
+  },
+  {
+   "id": "540179",
+   "scientificName": "Rhinotyphlops unitaeniatus",
+   "observationsWorld": 9
+  },
+  {
+   "id": "30073",
+   "scientificName": "Compsophis infralineatus",
+   "observationsWorld": 9
+  },
+  {
+   "id": "68425",
+   "scientificName": "Liopholidophis dolicocercus",
+   "observationsWorld": 9
+  },
+  {
+   "id": "28893",
+   "scientificName": "Pseudoxyrhopus quinquelineatus",
+   "observationsWorld": 9
+  },
+  {
+   "id": "28888",
+   "scientificName": "Pseudoxyrhopus heterurus",
+   "observationsWorld": 9
+  },
+  {
+   "id": "30328",
+   "scientificName": "Duberria shirana",
+   "observationsWorld": 9
+  },
+  {
+   "id": "28971",
+   "scientificName": "Psammophis punctulatus",
+   "observationsWorld": 9
+  },
+  {
+   "id": "116521",
+   "scientificName": "Chilorhinophis gerardi",
+   "observationsWorld": 8
+  },
+  {
+   "id": "29015",
+   "scientificName": "Prosymna meleagris",
+   "observationsWorld": 8
+  },
+  {
+   "id": "113856",
+   "scientificName": "Telescopus tripolitanus",
+   "observationsWorld": 8
+  },
+  {
+   "id": "797704",
+   "scientificName": "Limaformosa savorgnani",
+   "observationsWorld": 8
+  },
+  {
+   "id": "29752",
+   "scientificName": "Boaedon virgatus",
+   "observationsWorld": 8
+  },
+  {
+   "id": "104891",
+   "scientificName": "Lycophidion depressirostre",
+   "observationsWorld": 8
+  },
+  {
+   "id": "29543",
+   "scientificName": "Lycodonomorphus bicolor",
+   "observationsWorld": 8
+  },
+  {
+   "id": "116569",
+   "scientificName": "Xenocalamus transvaalensis",
+   "observationsWorld": 8
+  },
+  {
+   "id": "102595",
+   "scientificName": "Hemirhagerrhis viperina",
+   "observationsWorld": 8
+  },
+  {
+   "id": "28938",
+   "scientificName": "Pseudoboodon lemniscatus",
+   "observationsWorld": 8
+  },
+  {
+   "id": "26508",
+   "scientificName": "Dipsadoboa weileri",
+   "observationsWorld": 8
+  },
+  {
+   "id": "28454",
+   "scientificName": "Telescopus gezirae",
+   "observationsWorld": 8
+  },
+  {
+   "id": "27082",
+   "scientificName": "Platyceps florulentus",
+   "observationsWorld": 8
+  },
+  {
+   "id": "29358",
+   "scientificName": "Natriciteres fuliginoides",
+   "observationsWorld": 8
+  },
+  {
+   "id": "29076",
+   "scientificName": "Philothamnus nitidus",
+   "observationsWorld": 7
+  },
+  {
+   "id": "26513",
+   "scientificName": "Dipsadoboa viridis",
+   "observationsWorld": 8
+  },
+  {
+   "id": "99383",
+   "scientificName": "Dipsadoboa unicolor",
+   "observationsWorld": 7
+  },
+  {
+   "id": "116537",
+   "scientificName": "Micrelaps vaillanti",
+   "observationsWorld": 7
+  },
+  {
+   "id": "558844",
+   "scientificName": "Boaedon perisilvestris",
+   "observationsWorld": 7
+  },
+  {
+   "id": "99125",
+   "scientificName": "Dasypeltis gansi",
+   "observationsWorld": 8
+  },
+  {
+   "id": "28967",
+   "scientificName": "Psammophis rukwae",
+   "observationsWorld": 7
+  },
+  {
+   "id": "99124",
+   "scientificName": "Dasypeltis confusa",
+   "observationsWorld": 7
+  },
+  {
+   "id": "28779",
+   "scientificName": "Rhamnophis batesii",
+   "observationsWorld": 7
+  },
+  {
+   "id": "93493",
+   "scientificName": "Afrotyphlops punctatus",
+   "observationsWorld": 7
+  },
+  {
+   "id": "27322",
+   "scientificName": "Chamaelycus fasciatus",
+   "observationsWorld": 6
+  },
+  {
+   "id": "27566",
+   "scientificName": "Buhoma depressiceps",
+   "observationsWorld": 6
+  },
+  {
+   "id": "28961",
+   "scientificName": "Psammophis tanganicus",
+   "observationsWorld": 6
+  },
+  {
+   "id": "73857",
+   "scientificName": "Macroprotodon abubakeri",
+   "observationsWorld": 6
+  },
+  {
+   "id": "964798",
+   "scientificName": "Mehelya stenophthalmus",
+   "observationsWorld": 6
+  },
+  {
+   "id": "32504",
+   "scientificName": "Namibiana gracilior",
+   "observationsWorld": 6
+  },
+  {
+   "id": "29661",
+   "scientificName": "Liophidium vaillanti",
+   "observationsWorld": 6
+  },
+  {
+   "id": "30171",
+   "scientificName": "Alluaudina bellyi",
+   "observationsWorld": 6
+  },
+  {
+   "id": "26873",
+   "scientificName": "Crotaphopeltis degeni",
+   "observationsWorld": 6
+  },
+  {
+   "id": "27156",
+   "scientificName": "Platyceps brevis",
+   "observationsWorld": 6
+  },
+  {
+   "id": "29988",
+   "scientificName": "Grayia tholloni",
+   "observationsWorld": 6
+  },
+  {
+   "id": "1474166",
+   "scientificName": "Boaedon montanus",
+   "observationsWorld": 6
+  },
+  {
+   "id": "29766",
+   "scientificName": "Lamprophis fiskii",
+   "observationsWorld": 6
+  },
+  {
+   "id": "26370",
+   "scientificName": "Aparallactus jacksonii",
+   "observationsWorld": 6
+  },
+  {
+   "id": "28444",
+   "scientificName": "Telescopus variegatus",
+   "observationsWorld": 6
+  },
+  {
+   "id": "28327",
+   "scientificName": "Thrasops jacksonii",
+   "observationsWorld": 6
+  },
+  {
+   "id": "26471",
+   "scientificName": "Amblyodipsas unicolor",
+   "observationsWorld": 5
+  },
+  {
+   "id": "30000",
+   "scientificName": "Gonionotophis brussauxi",
+   "observationsWorld": 5
+  },
+  {
+   "id": "29086",
+   "scientificName": "Philothamnus heterodermus",
+   "observationsWorld": 5
+  },
+  {
+   "id": "28582",
+   "scientificName": "Phisalixella variabilis",
+   "observationsWorld": 5
+  },
+  {
+   "id": "32559",
+   "scientificName": "Afrotyphlops schmidti",
+   "observationsWorld": 5
+  },
+  {
+   "id": "28958",
+   "scientificName": "Psammophis sibilans",
+   "observationsWorld": 5
+  },
+  {
+   "id": "26523",
+   "scientificName": "Dipsadoboa shrevei",
+   "observationsWorld": 5
+  },
+  {
+   "id": "29955",
+   "scientificName": "Hydraethiops melanogaster",
+   "observationsWorld": 5
+  },
+  {
+   "id": "539952",
+   "scientificName": "Madatyphlops arenarius",
+   "observationsWorld": 5
+  },
+  {
+   "id": "28996",
+   "scientificName": "Psammophis zambiensis",
+   "observationsWorld": 5
+  },
+  {
+   "id": "32487",
+   "scientificName": "Leptotyphlops macrops",
+   "observationsWorld": 5
+  },
+  {
+   "id": "1129175",
+   "scientificName": "Boaedon fradei",
+   "observationsWorld": 5
+  },
+  {
+   "id": "26520",
+   "scientificName": "Dipsadoboa underwoodi",
+   "observationsWorld": 5
+  },
+  {
+   "id": "104892",
+   "scientificName": "Lycophidion irroratum",
+   "observationsWorld": 5
+  },
+  {
+   "id": "29512",
+   "scientificName": "Lycophidion multimaculatum",
+   "observationsWorld": 5
+  },
+  {
+   "id": "1716572",
+   "scientificName": "Duberria atriventris",
+   "observationsWorld": 5
+  },
+  {
+   "id": "28328",
+   "scientificName": "Thrasops occidentalis",
+   "observationsWorld": 5
+  },
+  {
+   "id": "539927",
+   "scientificName": "Lycodonomorphus obscuriventris",
+   "observationsWorld": 5
+  },
+  {
+   "id": "29003",
+   "scientificName": "Prosymna ambigua",
+   "observationsWorld": 4
+  },
+  {
+   "id": "32491",
+   "scientificName": "Namibiana labialis",
+   "observationsWorld": 4
+  },
+  {
+   "id": "28587",
+   "scientificName": "Lycodryas inopinae",
+   "observationsWorld": 4
+  },
+  {
+   "id": "1031647",
+   "scientificName": "Psammophylax ocellatus",
+   "observationsWorld": 4
+  },
+  {
+   "id": "29464",
+   "scientificName": "Macroprotodon cucullatus",
+   "observationsWorld": 16
+  },
+  {
+   "id": "104894",
+   "scientificName": "Lycophidion semicinctum",
+   "observationsWorld": 4
+  },
+  {
+   "id": "27563",
+   "scientificName": "Buhoma vauerocegae",
+   "observationsWorld": 4
+  },
+  {
+   "id": "29933",
+   "scientificName": "Hemirhagerrhis kelleri",
+   "observationsWorld": 4
+  },
+  {
+   "id": "29373",
+   "scientificName": "Meizodon regularis",
+   "observationsWorld": 4
+  },
+  {
+   "id": "797702",
+   "scientificName": "Limaformosa crossi",
+   "observationsWorld": 4
+  },
+  {
+   "id": "29518",
+   "scientificName": "Lycophidion ornatum",
+   "observationsWorld": 4
+  },
+  {
+   "id": "29667",
+   "scientificName": "Liophidium chabaudi",
+   "observationsWorld": 4
+  },
+  {
+   "id": "27131",
+   "scientificName": "Bamanophis dorri",
+   "observationsWorld": 4
+  },
+  {
+   "id": "95911",
+   "scientificName": "Bothrophthalmus brunneus",
+   "observationsWorld": 4
+  },
+  {
+   "id": "26511",
+   "scientificName": "Dipsadoboa werneri",
+   "observationsWorld": 4
+  },
+  {
+   "id": "29999",
+   "scientificName": "Gonionotophis klingi",
+   "observationsWorld": 4
+  },
+  {
+   "id": "29370",
+   "scientificName": "Micropisthodon ochraceus",
+   "observationsWorld": 4
+  },
+  {
+   "id": "29524",
+   "scientificName": "Lycophidion laterale",
+   "observationsWorld": 4
+  },
+  {
+   "id": "26541",
+   "scientificName": "Dipsadoboa brevirostris",
+   "observationsWorld": 4
+  },
+  {
+   "id": "32744",
+   "scientificName": "Letheobia gracilis",
+   "observationsWorld": 3
+  },
+  {
+   "id": "539941",
+   "scientificName": "Lycophidion nanum",
+   "observationsWorld": 3
+  },
+  {
+   "id": "116551",
+   "scientificName": "Polemon notatus",
+   "observationsWorld": 3
+  },
+  {
+   "id": "32481",
+   "scientificName": "Myriopholis narirostris",
+   "observationsWorld": 3
+  },
+  {
+   "id": "27115",
+   "scientificName": "Platyceps rogersi",
+   "observationsWorld": 15
+  },
+  {
+   "id": "28594",
+   "scientificName": "Lycodryas gaimardi",
+   "observationsWorld": 3
+  },
+  {
+   "id": "30079",
+   "scientificName": "Compsophis boulengeri",
+   "observationsWorld": 3
+  },
+  {
+   "id": "30170",
+   "scientificName": "Alluaudina mocquardi",
+   "observationsWorld": 3
+  },
+  {
+   "id": "116544",
+   "scientificName": "Polemon collaris",
+   "observationsWorld": 3
+  },
+  {
+   "id": "540138",
+   "scientificName": "Psammophylax multisquamis",
+   "observationsWorld": 3
+  },
+  {
+   "id": "1031613",
+   "scientificName": "Dipsadoboa montisilva",
+   "observationsWorld": 3
+  },
+  {
+   "id": "1367332",
+   "scientificName": "Philothamnus mayombensis",
+   "observationsWorld": 3
+  },
+  {
+   "id": "539940",
+   "scientificName": "Lycophidion meleagre",
+   "observationsWorld": 3
+  },
+  {
+   "id": "1304754",
+   "scientificName": "Lycophidion jacksoni",
+   "observationsWorld": 3
+  },
+  {
+   "id": "104893",
+   "scientificName": "Lycophidion namibianum",
+   "observationsWorld": 3
+  },
+  {
+   "id": "1695399",
+   "scientificName": "Telescopus somalicus",
+   "observationsWorld": 3
+  },
+  {
+   "id": "29454",
+   "scientificName": "Madagascarophis ocellatus",
+   "observationsWorld": 3
+  },
+  {
+   "id": "104372",
+   "scientificName": "Leptotyphlops jacobseni",
+   "observationsWorld": 3
+  },
+  {
+   "id": "105446",
+   "scientificName": "Meizodon coronatus",
+   "observationsWorld": 3
+  },
+  {
+   "id": "28891",
+   "scientificName": "Pseudoxyrhopus microps",
+   "observationsWorld": 3
+  },
+  {
+   "id": "318710",
+   "scientificName": "Madagascarophis fuchsi",
+   "observationsWorld": 3
+  },
+  {
+   "id": "797701",
+   "scientificName": "Limaformosa chanleri",
+   "observationsWorld": 3
+  },
+  {
+   "id": "104373",
+   "scientificName": "Leptotyphlops kafubi",
+   "observationsWorld": 3
+  },
+  {
+   "id": "539956",
+   "scientificName": "Madatyphlops domerguei",
+   "observationsWorld": 3
+  },
+  {
+   "id": "29516",
+   "scientificName": "Lycophidion uzungwense",
+   "observationsWorld": 3
+  },
+  {
+   "id": "32679",
+   "scientificName": "Afrotyphlops congestus",
+   "observationsWorld": 3
+  },
+  {
+   "id": "29012",
+   "scientificName": "Prosymna semifasciata",
+   "observationsWorld": 3
+  },
+  {
+   "id": "116540",
+   "scientificName": "Polemon acanthias",
+   "observationsWorld": 2
+  },
+  {
+   "id": "1439489",
+   "scientificName": "Bofa erlangeri",
+   "observationsWorld": 2
+  },
+  {
+   "id": "1672945",
+   "scientificName": "Platyceps smithii",
+   "observationsWorld": 2
+  },
+  {
+   "id": "1129177",
+   "scientificName": "Boaedon bocagei",
+   "observationsWorld": 3
+  },
+  {
+   "id": "106358",
+   "scientificName": "Myriopholis ionidesi",
+   "observationsWorld": 2
+  },
+  {
+   "id": "29019",
+   "scientificName": "Prosymna angolensis",
+   "observationsWorld": 2
+  },
+  {
+   "id": "146372",
+   "scientificName": "Platyceps elegantissimus",
+   "observationsWorld": 9
+  },
+  {
+   "id": "539221",
+   "scientificName": "Afrotyphlops liberiensis",
+   "observationsWorld": 2
+  },
+  {
+   "id": "116542",
+   "scientificName": "Polemon bocourti",
+   "observationsWorld": 2
+  },
+  {
+   "id": "28593",
+   "scientificName": "Lycodryas citrinus",
+   "observationsWorld": 2
+  },
+  {
+   "id": "29006",
+   "scientificName": "Prosymna visseri",
+   "observationsWorld": 2
+  },
+  {
+   "id": "116522",
+   "scientificName": "Elapotinus picteti",
+   "observationsWorld": 2
+  },
+  {
+   "id": "29013",
+   "scientificName": "Prosymna pitmani",
+   "observationsWorld": 2
+  },
+  {
+   "id": "539604",
+   "scientificName": "Dasypeltis palmarum",
+   "observationsWorld": 2
+  },
+  {
+   "id": "28727",
+   "scientificName": "Scaphiophis raffreyi",
+   "observationsWorld": 2
+  },
+  {
+   "id": "93489",
+   "scientificName": "Afrotyphlops angolensis",
+   "observationsWorld": 2
+  },
+  {
+   "id": "113855",
+   "scientificName": "Telescopus dhara",
+   "observationsWorld": 29
+  },
+  {
+   "id": "104695",
+   "scientificName": "Liophidium pattoni",
+   "observationsWorld": 2
+  },
+  {
+   "id": "1250225",
+   "scientificName": "Dasypeltis congolensis",
+   "observationsWorld": 2
+  },
+  {
+   "id": "27612",
+   "scientificName": "Bothrolycus ater",
+   "observationsWorld": 2
+  },
+  {
+   "id": "1129178",
+   "scientificName": "Boaedon angolensis",
+   "observationsWorld": 2
+  },
+  {
+   "id": "26486",
+   "scientificName": "Amblyodipsas katangensis",
+   "observationsWorld": 2
+  },
+  {
+   "id": "889753",
+   "scientificName": "Polemon ater",
+   "observationsWorld": 2
+  },
+  {
+   "id": "200343",
+   "scientificName": "Dasypeltis parascabra",
+   "observationsWorld": 2
+  },
+  {
+   "id": "106357",
+   "scientificName": "Myriopholis cairi",
+   "observationsWorld": 2
+  },
+  {
+   "id": "29092",
+   "scientificName": "Philothamnus bequaerti",
+   "observationsWorld": 2
+  },
+  {
+   "id": "539958",
+   "scientificName": "Madatyphlops microcephalus",
+   "observationsWorld": 2
+  },
+  {
+   "id": "558842",
+   "scientificName": "Boaedon longilineatus",
+   "observationsWorld": 2
+  },
+  {
+   "id": "29533",
+   "scientificName": "Lycodonomorphus whytii",
+   "observationsWorld": 2
+  },
+  {
+   "id": "28940",
+   "scientificName": "Pseudoboodon boehmei",
+   "observationsWorld": 2
+  },
+  {
+   "id": "114112",
+   "scientificName": "Thrasops schmidti",
+   "observationsWorld": 2
+  },
+  {
+   "id": "29087",
+   "scientificName": "Philothamnus ruandae",
+   "observationsWorld": 2
+  },
+  {
+   "id": "29365",
+   "scientificName": "Montaspis gilvomaculata",
+   "observationsWorld": 1
+  },
+  {
+   "id": "540058",
+   "scientificName": "Philothamnus pobeguini",
+   "observationsWorld": 1
+  },
+  {
+   "id": "28894",
+   "scientificName": "Pseudoxyrhopus sokosoko",
+   "observationsWorld": 1
+  },
+  {
+   "id": "540241",
+   "scientificName": "Telescopus finkeldeyi",
+   "observationsWorld": 1
+  },
+  {
+   "id": "26869",
+   "scientificName": "Crotaphopeltis barotseensis",
+   "observationsWorld": 1
+  },
+  {
+   "id": "68443",
+   "scientificName": "Liopholidophis dimorphus",
+   "observationsWorld": 1
+  },
+  {
+   "id": "104895",
+   "scientificName": "Lycophidion taylori",
+   "observationsWorld": 1
+  },
+  {
+   "id": "200342",
+   "scientificName": "Dasypeltis latericia",
+   "observationsWorld": 1
+  },
+  {
+   "id": "539961",
+   "scientificName": "Madatyphlops rajeryi",
+   "observationsWorld": 1
+  },
+  {
+   "id": "29748",
+   "scientificName": "Langaha pseudoalluaudi",
+   "observationsWorld": 1
+  },
+  {
+   "id": "29010",
+   "scientificName": "Prosymna somalica",
+   "observationsWorld": 1
+  },
+  {
+   "id": "28970",
+   "scientificName": "Psammophis pulcher",
+   "observationsWorld": 1
+  },
+  {
+   "id": "1545898",
+   "scientificName": "Dipsadoboa riparia",
+   "observationsWorld": 1
+  },
+  {
+   "id": "104369",
+   "scientificName": "Leptotyphlops emini",
+   "observationsWorld": 1
+  },
+  {
+   "id": "539397",
+   "scientificName": "Boaedon radfordi",
+   "observationsWorld": 1
+  },
+  {
+   "id": "558841",
+   "scientificName": "Boaedon littoralis",
+   "observationsWorld": 1
+  },
+  {
+   "id": "146473",
+   "scientificName": "Telescopus obtusus",
+   "observationsWorld": 1
+  },
+  {
+   "id": "32557",
+   "scientificName": "Xenotyphlops grandidieri",
+   "observationsWorld": 1
+  },
+  {
+   "id": "28980",
+   "scientificName": "Psammophis jallae",
+   "observationsWorld": 1
+  },
+  {
+   "id": "539993",
+   "scientificName": "Myriopholis parkeri",
+   "observationsWorld": 1
+  },
+  {
+   "id": "558920",
+   "scientificName": "Madagascarophis lolo",
+   "observationsWorld": 1
+  },
+  {
+   "id": "116552",
+   "scientificName": "Polemon robustus",
+   "observationsWorld": 1
+  },
+  {
+   "id": "28583",
+   "scientificName": "Phisalixella tulearensis",
+   "observationsWorld": 1
+  },
+  {
+   "id": "539951",
+   "scientificName": "Madatyphlops andasibensis",
+   "observationsWorld": 1
+  },
+  {
+   "id": "29020",
+   "scientificName": "Prosymna greigerti",
+   "observationsWorld": 1
+  },
+  {
+   "id": "82809",
+   "scientificName": "Crotaphopeltis hippocrepis",
+   "observationsWorld": 1
+  },
+  {
+   "id": "1129174",
+   "scientificName": "Boaedon variegatus",
+   "observationsWorld": 1
+  },
+  {
+   "id": "104488",
+   "scientificName": "Letheobia swahilica",
+   "observationsWorld": 1
+  },
+  {
+   "id": "1695409",
+   "scientificName": "Telescopus urii",
+   "observationsWorld": 15
+  },
+  {
+   "id": "68432",
+   "scientificName": "Thamnosophis stumpffi",
+   "observationsWorld": 1
+  },
+  {
+   "id": "30307",
+   "scientificName": "Eirenis coronella",
+   "observationsWorld": 10
+  },
+  {
+   "id": "1545862",
+   "scientificName": "Philothamnus chifunderai",
+   "observationsWorld": 1
+  },
+  {
+   "id": "29147",
+   "scientificName": "Pararhadinaea melanogaster",
+   "observationsWorld": 1
+  },
+  {
+   "id": "539218",
+   "scientificName": "Afrotyphlops calabresii",
+   "observationsWorld": 1
+  },
+  {
+   "id": "116533",
+   "scientificName": "Micrelaps bicoloratus",
+   "observationsWorld": 1
+  },
+  {
+   "id": "26347",
+   "scientificName": "Aparallactus nigriceps",
+   "observationsWorld": 1
+  },
+  {
+   "id": "32483",
+   "scientificName": "Myriopholis boueti",
+   "observationsWorld": 1
+  },
+  {
+   "id": "1439401",
+   "scientificName": "Pseudoboodon abyssinicus",
+   "observationsWorld": 1
+  },
+  {
+   "id": "93492",
+   "scientificName": "Afrotyphlops nigrocandidus",
+   "observationsWorld": 1
+  },
+  {
+   "id": "29681",
+   "scientificName": "Limnophis bicolor",
+   "observationsWorld": 1
+  },
+  {
+   "id": "539942",
+   "scientificName": "Lycophidion pembanum",
+   "observationsWorld": 1
+  },
+  {
+   "id": "1367333",
+   "scientificName": "Philothamnus brunneus",
+   "observationsWorld": 1
+  },
+  {
+   "id": "29517",
+   "scientificName": "Lycophidion semiannule",
+   "observationsWorld": 1
+  },
+  {
+   "id": "32542",
+   "scientificName": "Myriopholis albiventer",
+   "observationsWorld": 1
+  },
+  {
+   "id": "734628",
+   "scientificName": "Letheobia akagerae",
+   "observationsWorld": 1
+  },
+  {
+   "id": "29666",
+   "scientificName": "Liophidium apperti",
+   "observationsWorld": 1
+  },
+  {
+   "id": "29660",
+   "scientificName": "Liophidium trilineatum",
+   "observationsWorld": 1
+  },
+  {
+   "id": "539998",
+   "scientificName": "Natriciteres pembana",
+   "observationsWorld": 1
+  },
+  {
+   "id": "797705",
+   "scientificName": "Limaformosa vernayi",
+   "observationsWorld": 1
+  },
+  {
+   "id": "1642247",
+   "scientificName": "Prosymna collaris",
+   "observationsWorld": 1
+  },
+  {
+   "id": "1148879",
+   "scientificName": "Kladirostratus acutus",
+   "observationsWorld": 1
+  },
+  {
+   "id": "28897",
+   "scientificName": "Pseudoxyrhopus ambreensis",
+   "observationsWorld": 1
+  },
+  {
+   "id": "1695405",
+   "scientificName": "Telescopus mazuchi",
+   "observationsWorld": 1
+  }
+ ]
+}

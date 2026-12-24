@@ -2,722 +2,2355 @@
  {
   "id": "30851",
   "scientificName": "Bitis arietans",
-  "photosAvailable": 3819,
+  "photosAvailable": 6732,
   "observationsSouthernAfrica": 3378,
-  "observationsWorld": 3819
+  "observationsAfrica": 3780,
+  "observationsWorld": 3819,
+  "africaRegions": [
+   "southern",
+   "east",
+   "west",
+   "north",
+   "central"
+  ]
  },
  {
   "id": "30358",
   "scientificName": "Dispholidus typus",
-  "photosAvailable": 2170,
+  "photosAvailable": 5139,
   "observationsSouthernAfrica": 2010,
-  "observationsWorld": 2170
+  "observationsAfrica": 2162,
+  "observationsWorld": 2170,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central",
+   "west"
+  ]
  },
  {
   "id": "30326",
   "scientificName": "Duberria lutrix",
-  "photosAvailable": 1890,
+  "photosAvailable": 3915,
   "observationsSouthernAfrica": 1874,
-  "observationsWorld": 1890
+  "observationsAfrica": 1884,
+  "observationsWorld": 1890,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
  },
  {
   "id": "28948",
   "scientificName": "Pseudaspis cana",
-  "photosAvailable": 1872,
+  "photosAvailable": 3742,
   "observationsSouthernAfrica": 1866,
-  "observationsWorld": 1872
- },
- {
-  "id": "539396",
-  "scientificName": "Boaedon capensis",
-  "photosAvailable": 1812,
-  "observationsSouthernAfrica": 1736,
-  "observationsWorld": 1812
+  "observationsAfrica": 1872,
+  "observationsWorld": 1872,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
  },
  {
   "id": "82808",
   "scientificName": "Crotaphopeltis hotamboeia",
-  "photosAvailable": 1828,
+  "photosAvailable": 3472,
   "observationsSouthernAfrica": 1520,
-  "observationsWorld": 1828
+  "observationsAfrica": 1821,
+  "observationsWorld": 1828,
+  "africaRegions": [
+   "southern",
+   "east",
+   "west",
+   "central"
+  ]
  },
  {
-  "id": "28954",
-  "scientificName": "Psammophylax rhombeatus",
-  "photosAvailable": 1259,
-  "observationsSouthernAfrica": 1256,
-  "observationsWorld": 1259
- },
- {
-  "id": "29536",
-  "scientificName": "Lycodonomorphus rufulus",
-  "photosAvailable": 1173,
-  "observationsSouthernAfrica": 1172,
-  "observationsWorld": 1173
+  "id": "539396",
+  "scientificName": "Boaedon capensis",
+  "photosAvailable": 3341,
+  "observationsSouthernAfrica": 1736,
+  "observationsAfrica": 1808,
+  "observationsWorld": 1812,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
  },
  {
   "id": "29073",
   "scientificName": "Philothamnus semivariegatus",
-  "photosAvailable": 1318,
+  "photosAvailable": 2558,
   "observationsSouthernAfrica": 1152,
-  "observationsWorld": 1318
+  "observationsAfrica": 1316,
+  "observationsWorld": 1318,
+  "africaRegions": [
+   "southern",
+   "east",
+   "west",
+   "central"
+  ]
+ },
+ {
+  "id": "28954",
+  "scientificName": "Psammophylax rhombeatus",
+  "photosAvailable": 2381,
+  "observationsSouthernAfrica": 1256,
+  "observationsAfrica": 1256,
+  "observationsWorld": 1259,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "29536",
+  "scientificName": "Lycodonomorphus rufulus",
+  "photosAvailable": 2383,
+  "observationsSouthernAfrica": 1172,
+  "observationsAfrica": 1172,
+  "observationsWorld": 1173,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
   "id": "30487",
   "scientificName": "Naja nivea",
-  "photosAvailable": 1136,
+  "photosAvailable": 2372,
   "observationsSouthernAfrica": 1133,
-  "observationsWorld": 1136
+  "observationsAfrica": 1133,
+  "observationsWorld": 1136,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
   "id": "26717",
   "scientificName": "Dasypeltis scabra",
-  "photosAvailable": 1068,
+  "photosAvailable": 2054,
   "observationsSouthernAfrica": 1025,
-  "observationsWorld": 1068
- },
- {
-  "id": "30820",
-  "scientificName": "Causus rhombeatus",
-  "photosAvailable": 937,
-  "observationsSouthernAfrica": 912,
-  "observationsWorld": 937
+  "observationsAfrica": 1065,
+  "observationsWorld": 1068,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
  },
  {
   "id": "111451",
   "scientificName": "Python natalensis",
-  "photosAvailable": 992,
+  "photosAvailable": 1720,
   "observationsSouthernAfrica": 905,
-  "observationsWorld": 992
+  "observationsAfrica": 990,
+  "observationsWorld": 992,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
+ },
+ {
+  "id": "30820",
+  "scientificName": "Causus rhombeatus",
+  "photosAvailable": 1568,
+  "observationsSouthernAfrica": 912,
+  "observationsAfrica": 933,
+  "observationsWorld": 937,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
  },
  {
   "id": "28963",
   "scientificName": "Psammophis subtaeniatus",
-  "photosAvailable": 640,
+  "photosAvailable": 1228,
   "observationsSouthernAfrica": 632,
-  "observationsWorld": 640
+  "observationsAfrica": 640,
+  "observationsWorld": 640,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
  },
  {
   "id": "1649495",
   "scientificName": "Elaiophis inornatus",
-  "photosAvailable": 611,
+  "photosAvailable": 1343,
   "observationsSouthernAfrica": 610,
-  "observationsWorld": 611
+  "observationsAfrica": 610,
+  "observationsWorld": 611,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
   "id": "28985",
   "scientificName": "Psammophis crucifer",
-  "photosAvailable": 588,
+  "photosAvailable": 1240,
   "observationsSouthernAfrica": 587,
-  "observationsWorld": 588
+  "observationsAfrica": 587,
+  "observationsWorld": 588,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
   "id": "26376",
   "scientificName": "Aparallactus capensis",
-  "photosAvailable": 550,
+  "photosAvailable": 1063,
   "observationsSouthernAfrica": 533,
-  "observationsWorld": 550
- },
- {
-  "id": "797739",
-  "scientificName": "Philothamnus occidentalis",
-  "photosAvailable": 523,
-  "observationsSouthernAfrica": 519,
-  "observationsWorld": 523
- },
- {
-  "id": "28976",
-  "scientificName": "Psammophis notostictus",
-  "photosAvailable": 509,
-  "observationsSouthernAfrica": 509,
-  "observationsWorld": 509
+  "observationsAfrica": 549,
+  "observationsWorld": 550,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
  },
  {
   "id": "30488",
   "scientificName": "Naja mossambica",
-  "photosAvailable": 533,
+  "photosAvailable": 1060,
   "observationsSouthernAfrica": 501,
-  "observationsWorld": 533
+  "observationsAfrica": 533,
+  "observationsWorld": 533,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
  },
  {
-  "id": "30863",
-  "scientificName": "Bitis atropos",
-  "photosAvailable": 468,
-  "observationsSouthernAfrica": 463,
-  "observationsWorld": 468
+  "id": "797739",
+  "scientificName": "Philothamnus occidentalis",
+  "photosAvailable": 1188,
+  "observationsSouthernAfrica": 519,
+  "observationsAfrica": 519,
+  "observationsWorld": 523,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
-  "id": "95802",
-  "scientificName": "Bitis caudalis",
-  "photosAvailable": 465,
-  "observationsSouthernAfrica": 449,
-  "observationsWorld": 465
- },
- {
-  "id": "28334",
-  "scientificName": "Thelotornis capensis",
-  "photosAvailable": 441,
-  "observationsSouthernAfrica": 441,
-  "observationsWorld": 441
- },
- {
-  "id": "116525",
-  "scientificName": "Homoroselaps lacteus",
-  "photosAvailable": 428,
-  "observationsSouthernAfrica": 423,
-  "observationsWorld": 428
+  "id": "28976",
+  "scientificName": "Psammophis notostictus",
+  "photosAvailable": 1240,
+  "observationsSouthernAfrica": 509,
+  "observationsAfrica": 509,
+  "observationsWorld": 509,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
   "id": "30405",
   "scientificName": "Dendroaspis polylepis",
-  "photosAvailable": 473,
+  "photosAvailable": 903,
   "observationsSouthernAfrica": 405,
-  "observationsWorld": 473
+  "observationsAfrica": 471,
+  "observationsWorld": 473,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central",
+   "west"
+  ]
+ },
+ {
+  "id": "30863",
+  "scientificName": "Bitis atropos",
+  "photosAvailable": 961,
+  "observationsSouthernAfrica": 463,
+  "observationsAfrica": 463,
+  "observationsWorld": 468,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "95802",
+  "scientificName": "Bitis caudalis",
+  "photosAvailable": 906,
+  "observationsSouthernAfrica": 449,
+  "observationsAfrica": 452,
+  "observationsWorld": 465,
+  "africaRegions": [
+   "southern",
+   "central"
+  ]
+ },
+ {
+  "id": "559131",
+  "scientificName": "Sanzinia madagascariensis",
+  "photosAvailable": 732,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 449,
+  "observationsWorld": 450,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "28334",
+  "scientificName": "Thelotornis capensis",
+  "photosAvailable": 866,
+  "observationsSouthernAfrica": 441,
+  "observationsAfrica": 441,
+  "observationsWorld": 441,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
   "id": "29508",
   "scientificName": "Lycophidion capense",
-  "photosAvailable": 436,
+  "photosAvailable": 943,
   "observationsSouthernAfrica": 391,
-  "observationsWorld": 436
+  "observationsAfrica": 436,
+  "observationsWorld": 436,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
  },
  {
-  "id": "29080",
-  "scientificName": "Philothamnus natalensis",
-  "photosAvailable": 390,
-  "observationsSouthernAfrica": 390,
-  "observationsWorld": 390
+  "id": "116525",
+  "scientificName": "Homoroselaps lacteus",
+  "photosAvailable": 767,
+  "observationsSouthernAfrica": 423,
+  "observationsAfrica": 423,
+  "observationsWorld": 428,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
   "id": "29084",
   "scientificName": "Philothamnus hoplogaster",
-  "photosAvailable": 422,
+  "photosAvailable": 933,
   "observationsSouthernAfrica": 349,
-  "observationsWorld": 422
+  "observationsAfrica": 421,
+  "observationsWorld": 422,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
  },
  {
-  "id": "28960",
-  "scientificName": "Psammophis brevirostris",
-  "photosAvailable": 349,
-  "observationsSouthernAfrica": 349,
-  "observationsWorld": 349
+  "id": "29080",
+  "scientificName": "Philothamnus natalensis",
+  "photosAvailable": 851,
+  "observationsSouthernAfrica": 390,
+  "observationsAfrica": 390,
+  "observationsWorld": 390,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
-  "id": "32696",
-  "scientificName": "Afrotyphlops bibronii",
-  "photosAvailable": 327,
-  "observationsSouthernAfrica": 326,
-  "observationsWorld": 327
- },
- {
-  "id": "32735",
-  "scientificName": "Rhinotyphlops lalandei",
-  "photosAvailable": 313,
-  "observationsSouthernAfrica": 312,
-  "observationsWorld": 313
- },
- {
-  "id": "30652",
-  "scientificName": "Hemachatus haemachatus",
-  "photosAvailable": 292,
-  "observationsSouthernAfrica": 291,
-  "observationsWorld": 292
+  "id": "29456",
+  "scientificName": "Madagascarophis colubrinus",
+  "photosAvailable": 682,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 387,
+  "observationsWorld": 387,
+  "africaRegions": [
+   "madagascar"
+  ]
  },
  {
   "id": "56629",
   "scientificName": "Psammophis mossambicus",
-  "photosAvailable": 377,
+  "photosAvailable": 818,
   "observationsSouthernAfrica": 282,
-  "observationsWorld": 377
+  "observationsAfrica": 376,
+  "observationsWorld": 377,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
  },
  {
-  "id": "28981",
-  "scientificName": "Psammophis leightoni",
-  "photosAvailable": 247,
-  "observationsSouthernAfrica": 245,
-  "observationsWorld": 247
+  "id": "28960",
+  "scientificName": "Psammophis brevirostris",
+  "photosAvailable": 819,
+  "observationsSouthernAfrica": 349,
+  "observationsAfrica": 349,
+  "observationsWorld": 349,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
-  "id": "106446",
-  "scientificName": "Naja annulifera",
-  "photosAvailable": 240,
-  "observationsSouthernAfrica": 239,
-  "observationsWorld": 240
+  "id": "32152",
+  "scientificName": "Python sebae",
+  "photosAvailable": 603,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 343,
+  "observationsWorld": 348,
+  "africaRegions": [
+   "east",
+   "west",
+   "central"
+  ]
  },
  {
-  "id": "116496",
-  "scientificName": "Atractaspis bibronii",
-  "photosAvailable": 249,
-  "observationsSouthernAfrica": 218,
-  "observationsWorld": 249
+  "id": "29744",
+  "scientificName": "Leioheterodon madagascariensis",
+  "photosAvailable": 635,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 340,
+  "observationsWorld": 340,
+  "africaRegions": [
+   "madagascar"
+  ]
  },
  {
-  "id": "539226",
-  "scientificName": "Afrotyphlops schlegelii",
-  "photosAvailable": 215,
-  "observationsSouthernAfrica": 215,
-  "observationsWorld": 215
+  "id": "32696",
+  "scientificName": "Afrotyphlops bibronii",
+  "photosAvailable": 775,
+  "observationsSouthernAfrica": 326,
+  "observationsAfrica": 326,
+  "observationsWorld": 327,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
-  "id": "30857",
-  "scientificName": "Bitis peringueyi",
-  "photosAvailable": 219,
-  "observationsSouthernAfrica": 214,
-  "observationsWorld": 219
+  "id": "30810",
+  "scientificName": "Cerastes cerastes",
+  "photosAvailable": 671,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 316,
+  "observationsWorld": 368,
+  "africaRegions": [
+   "north",
+   "east"
+  ]
  },
  {
-  "id": "29764",
-  "scientificName": "Lamprophis aurora",
-  "photosAvailable": 205,
-  "observationsSouthernAfrica": 204,
-  "observationsWorld": 205
+  "id": "32735",
+  "scientificName": "Rhinotyphlops lalandei",
+  "photosAvailable": 821,
+  "observationsSouthernAfrica": 312,
+  "observationsAfrica": 312,
+  "observationsWorld": 313,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
-  "id": "28447",
-  "scientificName": "Telescopus semiannulatus",
-  "photosAvailable": 235,
-  "observationsSouthernAfrica": 195,
-  "observationsWorld": 235
- },
- {
-  "id": "30411",
-  "scientificName": "Dendroaspis angusticeps",
-  "photosAvailable": 212,
-  "observationsSouthernAfrica": 174,
-  "observationsWorld": 212
- },
- {
-  "id": "63995",
-  "scientificName": "Amblyodipsas polylepis",
-  "photosAvailable": 175,
-  "observationsSouthernAfrica": 159,
-  "observationsWorld": 175
- },
- {
-  "id": "30477",
-  "scientificName": "Naja nigricincta",
-  "photosAvailable": 161,
-  "observationsSouthernAfrica": 159,
-  "observationsWorld": 161
- },
- {
-  "id": "30822",
-  "scientificName": "Causus defilippii",
-  "photosAvailable": 187,
-  "observationsSouthernAfrica": 152,
-  "observationsWorld": 187
- },
- {
-  "id": "29005",
-  "scientificName": "Prosymna stuhlmanni",
-  "photosAvailable": 165,
-  "observationsSouthernAfrica": 137,
-  "observationsWorld": 165
- },
- {
-  "id": "30464",
-  "scientificName": "Aspidelaps lubricus",
-  "photosAvailable": 135,
-  "observationsSouthernAfrica": 134,
-  "observationsWorld": 135
- },
- {
-  "id": "29932",
-  "scientificName": "Hemirhagerrhis nototaenia",
-  "photosAvailable": 161,
-  "observationsSouthernAfrica": 131,
-  "observationsWorld": 161
- },
- {
-  "id": "28955",
-  "scientificName": "Psammophylax tritaeniatus",
-  "photosAvailable": 133,
-  "observationsSouthernAfrica": 130,
-  "observationsWorld": 133
+  "id": "30652",
+  "scientificName": "Hemachatus haemachatus",
+  "photosAvailable": 477,
+  "observationsSouthernAfrica": 291,
+  "observationsAfrica": 291,
+  "observationsWorld": 292,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
   "id": "797733",
   "scientificName": "Naja subfulva",
-  "photosAvailable": 266,
+  "photosAvailable": 628,
   "observationsSouthernAfrica": 123,
-  "observationsWorld": 266
+  "observationsAfrica": 266,
+  "observationsWorld": 266,
+  "africaRegions": [
+   "east",
+   "southern",
+   "central"
+  ]
  },
  {
-  "id": "1439531",
-  "scientificName": "Alopecion guttatum",
-  "photosAvailable": 120,
-  "observationsSouthernAfrica": 119,
-  "observationsWorld": 120
+  "id": "116496",
+  "scientificName": "Atractaspis bibronii",
+  "photosAvailable": 527,
+  "observationsSouthernAfrica": 218,
+  "observationsAfrica": 249,
+  "observationsWorld": 249,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
  },
  {
-  "id": "1630796",
-  "scientificName": "Afrotyphlops dinga",
-  "photosAvailable": 174,
-  "observationsSouthernAfrica": 118,
-  "observationsWorld": 174
- },
- {
-  "id": "26730",
-  "scientificName": "Dasypeltis inornata",
-  "photosAvailable": 118,
-  "observationsSouthernAfrica": 117,
-  "observationsWorld": 118
- },
- {
-  "id": "30858",
-  "scientificName": "Bitis rubida",
-  "photosAvailable": 115,
-  "observationsSouthernAfrica": 111,
-  "observationsWorld": 115
- },
- {
-  "id": "26539",
-  "scientificName": "Dipsadoboa aulica",
-  "photosAvailable": 111,
-  "observationsSouthernAfrica": 110,
-  "observationsWorld": 111
- },
- {
-  "id": "539844",
-  "scientificName": "Indotyphlops braminus",
-  "photosAvailable": 5776,
-  "observationsSouthernAfrica": 109,
-  "observationsWorld": 5776
- },
- {
-  "id": "116531",
-  "scientificName": "Macrelaps microlepidotus",
-  "photosAvailable": 109,
-  "observationsSouthernAfrica": 109,
-  "observationsWorld": 109
- },
- {
-  "id": "95803",
-  "scientificName": "Bitis cornuta",
-  "photosAvailable": 109,
-  "observationsSouthernAfrica": 107,
-  "observationsWorld": 109
- },
- {
-  "id": "29007",
-  "scientificName": "Prosymna sundevalli",
-  "photosAvailable": 85,
-  "observationsSouthernAfrica": 85,
-  "observationsWorld": 85
- },
- {
-  "id": "29679",
-  "scientificName": "Amplorhinus multimaculatus",
-  "photosAvailable": 85,
-  "observationsSouthernAfrica": 85,
-  "observationsWorld": 85
- },
- {
-  "id": "30402",
-  "scientificName": "Dipsina multimaculata",
-  "photosAvailable": 85,
-  "observationsSouthernAfrica": 85,
-  "observationsWorld": 85
- },
- {
-  "id": "1287676",
-  "scientificName": "Boaedon mentalis",
-  "photosAvailable": 84,
-  "observationsSouthernAfrica": 84,
-  "observationsWorld": 84
- },
- {
-  "id": "797682",
-  "scientificName": "Gracililima nyassae",
-  "photosAvailable": 97,
-  "observationsSouthernAfrica": 84,
-  "observationsWorld": 97
- },
- {
-  "id": "32477",
-  "scientificName": "Leptotyphlops nigricans",
-  "photosAvailable": 81,
-  "observationsSouthernAfrica": 81,
-  "observationsWorld": 81
- },
- {
-  "id": "106359",
-  "scientificName": "Myriopholis longicauda",
-  "photosAvailable": 72,
-  "observationsSouthernAfrica": 71,
-  "observationsWorld": 72
- },
- {
-  "id": "95801",
-  "scientificName": "Bitis armata",
-  "photosAvailable": 71,
-  "observationsSouthernAfrica": 70,
-  "observationsWorld": 71
- },
- {
-  "id": "30461",
-  "scientificName": "Aspidelaps scutatus",
-  "photosAvailable": 69,
-  "observationsSouthernAfrica": 69,
-  "observationsWorld": 69
- },
- {
-  "id": "26360",
-  "scientificName": "Aparallactus lunulatus",
-  "photosAvailable": 85,
-  "observationsSouthernAfrica": 67,
-  "observationsWorld": 85
- },
- {
-  "id": "32439",
-  "scientificName": "Leptotyphlops scutifrons",
-  "photosAvailable": 63,
-  "observationsSouthernAfrica": 62,
-  "observationsWorld": 63
+  "id": "28981",
+  "scientificName": "Psammophis leightoni",
+  "photosAvailable": 477,
+  "observationsSouthernAfrica": 245,
+  "observationsAfrica": 247,
+  "observationsWorld": 247,
+  "africaRegions": [
+   "southern",
+   "central"
+  ]
  },
  {
   "id": "28964",
   "scientificName": "Psammophis orientalis",
-  "photosAvailable": 244,
+  "photosAvailable": 503,
   "observationsSouthernAfrica": 61,
-  "observationsWorld": 244
+  "observationsAfrica": 244,
+  "observationsWorld": 244,
+  "africaRegions": [
+   "east",
+   "southern"
+  ]
  },
  {
-  "id": "30859",
-  "scientificName": "Bitis schneideri",
-  "photosAvailable": 63,
-  "observationsSouthernAfrica": 58,
-  "observationsWorld": 63
+  "id": "106446",
+  "scientificName": "Naja annulifera",
+  "photosAvailable": 482,
+  "observationsSouthernAfrica": 239,
+  "observationsAfrica": 239,
+  "observationsWorld": 240,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
-  "id": "28338",
-  "scientificName": "Thelotornis mossambicanus",
-  "photosAvailable": 104,
-  "observationsSouthernAfrica": 57,
-  "observationsWorld": 104
+  "id": "28447",
+  "scientificName": "Telescopus semiannulatus",
+  "photosAvailable": 400,
+  "observationsSouthernAfrica": 195,
+  "observationsAfrica": 235,
+  "observationsWorld": 235,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
  },
  {
-  "id": "99744",
-  "scientificName": "Elapsoidea boulengeri",
-  "photosAvailable": 59,
-  "observationsSouthernAfrica": 54,
-  "observationsWorld": 59
+  "id": "28966",
+  "scientificName": "Psammophis schokari",
+  "photosAvailable": 753,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 230,
+  "observationsWorld": 390,
+  "africaRegions": [
+   "north",
+   "east"
+  ]
  },
  {
-  "id": "29093",
-  "scientificName": "Philothamnus angolensis",
-  "photosAvailable": 92,
-  "observationsSouthernAfrica": 52,
-  "observationsWorld": 92
+  "id": "29368",
+  "scientificName": "Mimophis mahfalensis",
+  "photosAvailable": 459,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 229,
+  "observationsWorld": 229,
+  "africaRegions": [
+   "madagascar"
+  ]
  },
  {
-  "id": "30481",
-  "scientificName": "Naja anchietae",
-  "photosAvailable": 57,
-  "observationsSouthernAfrica": 51,
-  "observationsWorld": 57
+  "id": "73821",
+  "scientificName": "Hemorrhois hippocrepis",
+  "photosAvailable": 4453,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 228,
+  "observationsWorld": 2351,
+  "africaRegions": [
+   "north"
+  ]
  },
  {
-  "id": "28993",
-  "scientificName": "Psammophis angolensis",
-  "photosAvailable": 70,
-  "observationsSouthernAfrica": 51,
-  "observationsWorld": 70
+  "id": "539226",
+  "scientificName": "Afrotyphlops schlegelii",
+  "photosAvailable": 388,
+  "observationsSouthernAfrica": 215,
+  "observationsAfrica": 215,
+  "observationsWorld": 215,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
-  "id": "28771",
-  "scientificName": "Rhamphiophis rostratus",
-  "photosAvailable": 101,
-  "observationsSouthernAfrica": 50,
-  "observationsWorld": 101
+  "id": "30857",
+  "scientificName": "Bitis peringueyi",
+  "photosAvailable": 446,
+  "observationsSouthernAfrica": 214,
+  "observationsAfrica": 214,
+  "observationsWorld": 219,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
-  "id": "30658",
-  "scientificName": "Elapsoidea sundevallii",
-  "photosAvailable": 51,
-  "observationsSouthernAfrica": 50,
-  "observationsWorld": 51
+  "id": "30411",
+  "scientificName": "Dendroaspis angusticeps",
+  "photosAvailable": 358,
+  "observationsSouthernAfrica": 174,
+  "observationsAfrica": 211,
+  "observationsWorld": 212,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
  },
  {
-  "id": "797700",
-  "scientificName": "Limaformosa capensis",
-  "photosAvailable": 59,
-  "observationsSouthernAfrica": 48,
-  "observationsWorld": 59
+  "id": "29764",
+  "scientificName": "Lamprophis aurora",
+  "photosAvailable": 340,
+  "observationsSouthernAfrica": 204,
+  "observationsAfrica": 204,
+  "observationsWorld": 205,
+  "africaRegions": [
+   "southern"
+  ]
  },
  {
-  "id": "116565",
-  "scientificName": "Xenocalamus bicolor",
-  "photosAvailable": 48,
-  "observationsSouthernAfrica": 47,
-  "observationsWorld": 48
+  "id": "29351",
+  "scientificName": "Natrix maura",
+  "photosAvailable": 12082,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 196,
+  "observationsWorld": 6465,
+  "africaRegions": [
+   "north"
+  ]
  },
  {
-  "id": "29539",
-  "scientificName": "Lycodonomorphus laevissimus",
-  "photosAvailable": 45,
-  "observationsSouthernAfrica": 45,
-  "observationsWorld": 45
+  "id": "30822",
+  "scientificName": "Causus defilippii",
+  "photosAvailable": 351,
+  "observationsSouthernAfrica": 152,
+  "observationsAfrica": 186,
+  "observationsWorld": 187,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
  },
  {
-  "id": "30853",
-  "scientificName": "Bitis gabonica",
-  "photosAvailable": 151,
-  "observationsSouthernAfrica": 45,
-  "observationsWorld": 151
+  "id": "32120",
+  "scientificName": "Acrantophis madagascariensis",
+  "photosAvailable": 370,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 182,
+  "observationsWorld": 182,
+  "africaRegions": [
+   "madagascar"
+  ]
  },
  {
-  "id": "30325",
-  "scientificName": "Duberria variegata",
-  "photosAvailable": 43,
-  "observationsSouthernAfrica": 43,
-  "observationsWorld": 43
+  "id": "29074",
+  "scientificName": "Philothamnus punctatus",
+  "photosAvailable": 331,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 178,
+  "observationsWorld": 178,
+  "africaRegions": [
+   "east"
+  ]
  },
  {
-  "id": "28455",
-  "scientificName": "Telescopus beetzi",
-  "photosAvailable": 43,
-  "observationsSouthernAfrica": 41,
-  "observationsWorld": 43
+  "id": "63995",
+  "scientificName": "Amblyodipsas polylepis",
+  "photosAvailable": 454,
+  "observationsSouthernAfrica": 159,
+  "observationsAfrica": 174,
+  "observationsWorld": 175,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
  },
  {
-  "id": "1714705",
-  "scientificName": "Thelotornis oatesi",
-  "photosAvailable": 48,
-  "observationsSouthernAfrica": 34,
-  "observationsWorld": 48
- },
- {
-  "id": "30861",
-  "scientificName": "Bitis xeropaga",
-  "photosAvailable": 29,
-  "observationsSouthernAfrica": 28,
-  "observationsWorld": 29
- },
- {
-  "id": "26726",
-  "scientificName": "Dasypeltis medici",
-  "photosAvailable": 44,
-  "observationsSouthernAfrica": 28,
-  "observationsWorld": 44
- },
- {
-  "id": "95800",
-  "scientificName": "Bitis albanica",
-  "photosAvailable": 21,
-  "observationsSouthernAfrica": 20,
-  "observationsWorld": 21
- },
- {
-  "id": "35164",
-  "scientificName": "Hydrophis platurus",
-  "photosAvailable": 622,
-  "observationsSouthernAfrica": 15,
-  "observationsWorld": 622
- },
- {
-  "id": "29359",
-  "scientificName": "Natriciteres olivacea",
-  "photosAvailable": 45,
-  "observationsSouthernAfrica": 12,
-  "observationsWorld": 45
+  "id": "1630796",
+  "scientificName": "Afrotyphlops dinga",
+  "photosAvailable": 395,
+  "observationsSouthernAfrica": 118,
+  "observationsAfrica": 174,
+  "observationsWorld": 174,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
  },
  {
   "id": "30476",
   "scientificName": "Naja nigricollis",
-  "photosAvailable": 174,
+  "photosAvailable": 311,
   "observationsSouthernAfrica": 12,
-  "observationsWorld": 174
+  "observationsAfrica": 174,
+  "observationsWorld": 174,
+  "africaRegions": [
+   "east",
+   "west",
+   "central",
+   "southern"
+  ]
+ },
+ {
+  "id": "29005",
+  "scientificName": "Prosymna stuhlmanni",
+  "photosAvailable": 325,
+  "observationsSouthernAfrica": 137,
+  "observationsAfrica": 165,
+  "observationsWorld": 165,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
+ },
+ {
+  "id": "30477",
+  "scientificName": "Naja nigricincta",
+  "photosAvailable": 353,
+  "observationsSouthernAfrica": 159,
+  "observationsAfrica": 160,
+  "observationsWorld": 161,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "29932",
+  "scientificName": "Hemirhagerrhis nototaenia",
+  "photosAvailable": 301,
+  "observationsSouthernAfrica": 131,
+  "observationsAfrica": 160,
+  "observationsWorld": 161,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
+ },
+ {
+  "id": "30350",
+  "scientificName": "Dromicodryas bernieri",
+  "photosAvailable": 297,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 156,
+  "observationsWorld": 156,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "29760",
+  "scientificName": "Boaedon fuliginosus",
+  "photosAvailable": 327,
+  "observationsSouthernAfrica": 1,
+  "observationsAfrica": 154,
+  "observationsWorld": 156,
+  "africaRegions": [
+   "east",
+   "west",
+   "north"
+  ]
+ },
+ {
+  "id": "68430",
+  "scientificName": "Thamnosophis lateralis",
+  "photosAvailable": 290,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 150,
+  "observationsWorld": 150,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "30853",
+  "scientificName": "Bitis gabonica",
+  "photosAvailable": 272,
+  "observationsSouthernAfrica": 45,
+  "observationsAfrica": 147,
+  "observationsWorld": 151,
+  "africaRegions": [
+   "central",
+   "southern",
+   "east",
+   "west"
+  ]
+ },
+ {
+  "id": "539844",
+  "scientificName": "Indotyphlops braminus",
+  "photosAvailable": 12636,
+  "observationsSouthernAfrica": 109,
+  "observationsAfrica": 141,
+  "observationsWorld": 5776,
+  "africaRegions": [
+   "southern",
+   "madagascar",
+   "east",
+   "north"
+  ]
+ },
+ {
+  "id": "30464",
+  "scientificName": "Aspidelaps lubricus",
+  "photosAvailable": 249,
+  "observationsSouthernAfrica": 134,
+  "observationsAfrica": 135,
+  "observationsWorld": 135,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "28955",
+  "scientificName": "Psammophylax tritaeniatus",
+  "photosAvailable": 253,
+  "observationsSouthernAfrica": 130,
+  "observationsAfrica": 133,
+  "observationsWorld": 133,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
+ },
+ {
+  "id": "32121",
+  "scientificName": "Acrantophis dumerili",
+  "photosAvailable": 241,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 122,
+  "observationsWorld": 122,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "539766",
+  "scientificName": "Hapsidophrys smaragdina",
+  "photosAvailable": 343,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 121,
+  "observationsWorld": 123,
+  "africaRegions": [
+   "west",
+   "central",
+   "east"
+  ]
+ },
+ {
+  "id": "540186",
+  "scientificName": "Sanzinia volontany",
+  "photosAvailable": 226,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 120,
+  "observationsWorld": 120,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "1439531",
+  "scientificName": "Alopecion guttatum",
+  "photosAvailable": 217,
+  "observationsSouthernAfrica": 119,
+  "observationsAfrica": 119,
+  "observationsWorld": 120,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "734634",
+  "scientificName": "Mimophis occultus",
+  "photosAvailable": 216,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 117,
+  "observationsWorld": 117,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "26730",
+  "scientificName": "Dasypeltis inornata",
+  "photosAvailable": 214,
+  "observationsSouthernAfrica": 117,
+  "observationsAfrica": 117,
+  "observationsWorld": 118,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "30858",
+  "scientificName": "Bitis rubida",
+  "photosAvailable": 298,
+  "observationsSouthernAfrica": 111,
+  "observationsAfrica": 111,
+  "observationsWorld": 115,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "26539",
+  "scientificName": "Dipsadoboa aulica",
+  "photosAvailable": 188,
+  "observationsSouthernAfrica": 110,
+  "observationsAfrica": 111,
+  "observationsWorld": 111,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "96895",
+  "scientificName": "Causus maculatus",
+  "photosAvailable": 243,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 110,
+  "observationsWorld": 111,
+  "africaRegions": [
+   "west",
+   "central",
+   "east"
+  ]
+ },
+ {
+  "id": "116531",
+  "scientificName": "Macrelaps microlepidotus",
+  "photosAvailable": 257,
+  "observationsSouthernAfrica": 109,
+  "observationsAfrica": 109,
+  "observationsWorld": 109,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "95803",
+  "scientificName": "Bitis cornuta",
+  "photosAvailable": 214,
+  "observationsSouthernAfrica": 107,
+  "observationsAfrica": 107,
+  "observationsWorld": 109,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "28338",
+  "scientificName": "Thelotornis mossambicanus",
+  "photosAvailable": 197,
+  "observationsSouthernAfrica": 57,
+  "observationsAfrica": 103,
+  "observationsWorld": 104,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
+ },
+ {
+  "id": "73858",
+  "scientificName": "Macroprotodon brevis",
+  "photosAvailable": 1497,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 102,
+  "observationsWorld": 696,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "30877",
+  "scientificName": "Atheris squamigera",
+  "photosAvailable": 189,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 101,
+  "observationsWorld": 101,
+  "africaRegions": [
+   "central",
+   "east"
+  ]
+ },
+ {
+  "id": "28771",
+  "scientificName": "Rhamphiophis rostratus",
+  "photosAvailable": 199,
+  "observationsSouthernAfrica": 50,
+  "observationsAfrica": 101,
+  "observationsWorld": 101,
+  "africaRegions": [
+   "east",
+   "southern"
+  ]
+ },
+ {
+  "id": "30815",
+  "scientificName": "Cerastes vipera",
+  "photosAvailable": 234,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 100,
+  "observationsWorld": 133,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "30349",
+  "scientificName": "Dromicodryas quadrilineatus",
+  "photosAvailable": 207,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 100,
+  "observationsWorld": 100,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "30479",
+  "scientificName": "Naja haje",
+  "photosAvailable": 199,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 100,
+  "observationsWorld": 101,
+  "africaRegions": [
+   "north",
+   "east",
+   "west",
+   "central"
+  ]
+ },
+ {
+  "id": "797682",
+  "scientificName": "Gracililima nyassae",
+  "photosAvailable": 187,
+  "observationsSouthernAfrica": 84,
+  "observationsAfrica": 96,
+  "observationsWorld": 97,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
+ },
+ {
+  "id": "29093",
+  "scientificName": "Philothamnus angolensis",
+  "photosAvailable": 194,
+  "observationsSouthernAfrica": 52,
+  "observationsAfrica": 92,
+  "observationsWorld": 92,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
+ },
+ {
+  "id": "29742",
+  "scientificName": "Leioheterodon modestus",
+  "photosAvailable": 177,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 89,
+  "observationsWorld": 89,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "30855",
+  "scientificName": "Bitis nasicornis",
+  "photosAvailable": 154,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 87,
+  "observationsWorld": 87,
+  "africaRegions": [
+   "east",
+   "central",
+   "west"
+  ]
+ },
+ {
+  "id": "30408",
+  "scientificName": "Dendroaspis jamesoni",
+  "photosAvailable": 226,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 87,
+  "observationsWorld": 88,
+  "africaRegions": [
+   "central",
+   "east",
+   "west"
+  ]
+ },
+ {
+  "id": "28333",
+  "scientificName": "Thelotornis usambaricus",
+  "photosAvailable": 166,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 85,
+  "observationsWorld": 86,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "30402",
+  "scientificName": "Dipsina multimaculata",
+  "photosAvailable": 185,
+  "observationsSouthernAfrica": 85,
+  "observationsAfrica": 85,
+  "observationsWorld": 85,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "26360",
+  "scientificName": "Aparallactus lunulatus",
+  "photosAvailable": 200,
+  "observationsSouthernAfrica": 67,
+  "observationsAfrica": 85,
+  "observationsWorld": 85,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
+ },
+ {
+  "id": "29679",
+  "scientificName": "Amplorhinus multimaculatus",
+  "photosAvailable": 214,
+  "observationsSouthernAfrica": 85,
+  "observationsAfrica": 85,
+  "observationsWorld": 85,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "29007",
+  "scientificName": "Prosymna sundevalli",
+  "photosAvailable": 184,
+  "observationsSouthernAfrica": 85,
+  "observationsAfrica": 85,
+  "observationsWorld": 85,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "1287676",
+  "scientificName": "Boaedon mentalis",
+  "photosAvailable": 151,
+  "observationsSouthernAfrica": 84,
+  "observationsAfrica": 84,
+  "observationsWorld": 84,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "32477",
+  "scientificName": "Leptotyphlops nigricans",
+  "photosAvailable": 186,
+  "observationsSouthernAfrica": 81,
+  "observationsAfrica": 81,
+  "observationsWorld": 81,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "31039",
+  "scientificName": "Daboia mauritanica",
+  "photosAvailable": 114,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 81,
+  "observationsWorld": 84,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "68426",
+  "scientificName": "Thamnosophis epistibes",
+  "photosAvailable": 139,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 80,
+  "observationsWorld": 80,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "30074",
+  "scientificName": "Compsophis laphystius",
+  "photosAvailable": 123,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 78,
+  "observationsWorld": 78,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "30489",
+  "scientificName": "Naja melanoleuca",
+  "photosAvailable": 177,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 75,
+  "observationsWorld": 76,
+  "africaRegions": [
+   "west",
+   "central"
+  ]
+ },
+ {
+  "id": "99688",
+  "scientificName": "Echis leucogaster",
+  "photosAvailable": 149,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 73,
+  "observationsWorld": 77,
+  "africaRegions": [
+   "north",
+   "west"
+  ]
+ },
+ {
+  "id": "106359",
+  "scientificName": "Myriopholis longicauda",
+  "photosAvailable": 133,
+  "observationsSouthernAfrica": 71,
+  "observationsAfrica": 72,
+  "observationsWorld": 72,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "28993",
+  "scientificName": "Psammophis angolensis",
+  "photosAvailable": 144,
+  "observationsSouthernAfrica": 51,
+  "observationsAfrica": 70,
+  "observationsWorld": 70,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
+ },
+ {
+  "id": "95801",
+  "scientificName": "Bitis armata",
+  "photosAvailable": 140,
+  "observationsSouthernAfrica": 70,
+  "observationsAfrica": 70,
+  "observationsWorld": 71,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "30461",
+  "scientificName": "Aspidelaps scutatus",
+  "photosAvailable": 148,
+  "observationsSouthernAfrica": 69,
+  "observationsAfrica": 69,
+  "observationsWorld": 69,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "29449",
+  "scientificName": "Malpolon monspessulanus",
+  "photosAvailable": 9361,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 67,
+  "observationsWorld": 4805,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "797722",
+  "scientificName": "Malpolon moilensis",
+  "photosAvailable": 306,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 67,
+  "observationsWorld": 134,
+  "africaRegions": [
+   "north",
+   "central"
+  ]
+ },
+ {
+  "id": "29750",
+  "scientificName": "Langaha madagascariensis",
+  "photosAvailable": 140,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 65,
+  "observationsWorld": 65,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "27064",
+  "scientificName": "Hemorrhois algirus",
+  "photosAvailable": 107,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 63,
+  "observationsWorld": 68,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "32439",
+  "scientificName": "Leptotyphlops scutifrons",
+  "photosAvailable": 173,
+  "observationsSouthernAfrica": 62,
+  "observationsAfrica": 63,
+  "observationsWorld": 63,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "29529",
+  "scientificName": "Lycodryas maculatus",
+  "photosAvailable": 117,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 62,
+  "observationsWorld": 63,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "114036",
+  "scientificName": "Thelotornis kirtlandii",
+  "photosAvailable": 178,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 62,
+  "observationsWorld": 65,
+  "africaRegions": [
+   "west",
+   "central",
+   "east"
+  ]
+ },
+ {
+  "id": "30882",
+  "scientificName": "Atheris chlorechis",
+  "photosAvailable": 149,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 60,
+  "observationsWorld": 62,
+  "africaRegions": [
+   "west"
+  ]
+ },
+ {
+  "id": "200408",
+  "scientificName": "Macroprotodon mauritanicus",
+  "photosAvailable": 339,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 60,
+  "observationsWorld": 170,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "797700",
+  "scientificName": "Limaformosa capensis",
+  "photosAvailable": 97,
+  "observationsSouthernAfrica": 48,
+  "observationsAfrica": 59,
+  "observationsWorld": 59,
+  "africaRegions": [
+   "southern",
+   "east",
+   "central"
+  ]
+ },
+ {
+  "id": "99744",
+  "scientificName": "Elapsoidea boulengeri",
+  "photosAvailable": 138,
+  "observationsSouthernAfrica": 54,
+  "observationsAfrica": 59,
+  "observationsWorld": 59,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
+ },
+ {
+  "id": "68429",
+  "scientificName": "Thamnosophis infrasignatus",
+  "photosAvailable": 123,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 58,
+  "observationsWorld": 58,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "30859",
+  "scientificName": "Bitis schneideri",
+  "photosAvailable": 109,
+  "observationsSouthernAfrica": 58,
+  "observationsAfrica": 58,
+  "observationsWorld": 63,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "30481",
+  "scientificName": "Naja anchietae",
+  "photosAvailable": 139,
+  "observationsSouthernAfrica": 51,
+  "observationsAfrica": 57,
+  "observationsWorld": 57,
+  "africaRegions": [
+   "southern",
+   "central"
+  ]
+ },
+ {
+  "id": "32158",
+  "scientificName": "Python regius",
+  "photosAvailable": 143,
+  "observationsSouthernAfrica": 1,
+  "observationsAfrica": 54,
+  "observationsWorld": 93,
+  "africaRegions": [
+   "west"
+  ]
+ },
+ {
+  "id": "109304",
+  "scientificName": "Philothamnus battersbyi",
+  "photosAvailable": 134,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 53,
+  "observationsWorld": 53,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "27722",
+  "scientificName": "Toxicodryas blandingii",
+  "photosAvailable": 141,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 51,
+  "observationsWorld": 54,
+  "africaRegions": [
+   "west",
+   "central"
+  ]
+ },
+ {
+  "id": "30658",
+  "scientificName": "Elapsoidea sundevallii",
+  "photosAvailable": 125,
+  "observationsSouthernAfrica": 50,
+  "observationsAfrica": 50,
+  "observationsWorld": 51,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "29492",
+  "scientificName": "Lytorhynchus diadema",
+  "photosAvailable": 279,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 49,
+  "observationsWorld": 144,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "29871",
+  "scientificName": "Ithycyphus miniatus",
+  "photosAvailable": 104,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 48,
+  "observationsWorld": 48,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "1714705",
+  "scientificName": "Thelotornis oatesi",
+  "photosAvailable": 121,
+  "observationsSouthernAfrica": 34,
+  "observationsAfrica": 48,
+  "observationsWorld": 48,
+  "africaRegions": [
+   "southern",
+   "central",
+   "east"
+  ]
+ },
+ {
+  "id": "30407",
+  "scientificName": "Dendroaspis viridis",
+  "photosAvailable": 99,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 48,
+  "observationsWorld": 49,
+  "africaRegions": [
+   "west"
+  ]
+ },
+ {
+  "id": "28986",
+  "scientificName": "Psammophis elegans",
+  "photosAvailable": 124,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 48,
+  "observationsWorld": 51,
+  "africaRegions": [
+   "west"
+  ]
+ },
+ {
+  "id": "116565",
+  "scientificName": "Xenocalamus bicolor",
+  "photosAvailable": 106,
+  "observationsSouthernAfrica": 47,
+  "observationsAfrica": 47,
+  "observationsWorld": 48,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "29539",
+  "scientificName": "Lycodonomorphus laevissimus",
+  "photosAvailable": 96,
+  "observationsSouthernAfrica": 45,
+  "observationsAfrica": 45,
+  "observationsWorld": 45,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "29359",
+  "scientificName": "Natriciteres olivacea",
+  "photosAvailable": 95,
+  "observationsSouthernAfrica": 12,
+  "observationsAfrica": 45,
+  "observationsWorld": 45,
+  "africaRegions": [
+   "east",
+   "southern",
+   "central"
+  ]
+ },
+ {
+  "id": "26726",
+  "scientificName": "Dasypeltis medici",
+  "photosAvailable": 76,
+  "observationsSouthernAfrica": 28,
+  "observationsAfrica": 44,
+  "observationsWorld": 44,
+  "africaRegions": [
+   "southern",
+   "east"
+  ]
+ },
+ {
+  "id": "31088",
+  "scientificName": "Echis pyramidum",
+  "photosAvailable": 72,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 43,
+  "observationsWorld": 44,
+  "africaRegions": [
+   "east",
+   "north"
+  ]
+ },
+ {
+  "id": "82807",
+  "scientificName": "Naja ashei",
+  "photosAvailable": 76,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 43,
+  "observationsWorld": 44,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "30325",
+  "scientificName": "Duberria variegata",
+  "photosAvailable": 119,
+  "observationsSouthernAfrica": 43,
+  "observationsAfrica": 43,
+  "observationsWorld": 43,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "28455",
+  "scientificName": "Telescopus beetzi",
+  "photosAvailable": 61,
+  "observationsSouthernAfrica": 41,
+  "observationsAfrica": 41,
+  "observationsWorld": 43,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "29450",
+  "scientificName": "Malpolon insignitus",
+  "photosAvailable": 1700,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 39,
+  "observationsWorld": 847,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "30880",
+  "scientificName": "Atheris nitschei",
+  "photosAvailable": 73,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 39,
+  "observationsWorld": 39,
+  "africaRegions": [
+   "east",
+   "central"
+  ]
+ },
+ {
+  "id": "797732",
+  "scientificName": "Naja savannula",
+  "photosAvailable": 91,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 38,
+  "observationsWorld": 38,
+  "africaRegions": [
+   "west"
+  ]
+ },
+ {
+  "id": "29743",
+  "scientificName": "Leioheterodon geayi",
+  "photosAvailable": 62,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 38,
+  "observationsWorld": 38,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "28780",
+  "scientificName": "Rhamnophis aethiopissa",
+  "photosAvailable": 108,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 37,
+  "observationsWorld": 37,
+  "africaRegions": [
+   "east",
+   "central",
+   "west"
+  ]
+ },
+ {
+  "id": "1719136",
+  "scientificName": "Psammophis trivirgatus",
+  "photosAvailable": 61,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 37,
+  "observationsWorld": 37,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "29009",
+  "scientificName": "Prosymna lineata",
+  "photosAvailable": 83,
+  "observationsSouthernAfrica": 36,
+  "observationsAfrica": 36,
+  "observationsWorld": 36,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "26888",
+  "scientificName": "Coronella girondica",
+  "photosAvailable": 4099,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 36,
+  "observationsWorld": 2016,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "110765",
+  "scientificName": "Psammophis biseriatus",
+  "photosAvailable": 73,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 35,
+  "observationsWorld": 35,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "32208",
+  "scientificName": "Eryx colubrinus",
+  "photosAvailable": 63,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 35,
+  "observationsWorld": 36,
+  "africaRegions": [
+   "east",
+   "north",
+   "west"
+  ]
+ },
+ {
+  "id": "30486",
+  "scientificName": "Naja pallida",
+  "photosAvailable": 85,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 35,
+  "observationsWorld": 36,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "28860",
+  "scientificName": "Pythonodipsas carinata",
+  "photosAvailable": 67,
+  "observationsSouthernAfrica": 32,
+  "observationsAfrica": 33,
+  "observationsWorld": 33,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "29987",
+  "scientificName": "Grayia smithii",
+  "photosAvailable": 86,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 32,
+  "observationsWorld": 38,
+  "africaRegions": [
+   "west",
+   "central",
+   "east"
+  ]
+ },
+ {
+  "id": "29663",
+  "scientificName": "Liophidium torquatum",
+  "photosAvailable": 70,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 31,
+  "observationsWorld": 31,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "28965",
+  "scientificName": "Psammophis sudanensis",
+  "photosAvailable": 59,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 30,
+  "observationsWorld": 30,
+  "africaRegions": [
+   "east",
+   "west",
+   "central"
+  ]
+ },
+ {
+  "id": "145965",
+  "scientificName": "Bitis rhinoceros",
+  "photosAvailable": 75,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 29,
+  "observationsWorld": 29,
+  "africaRegions": [
+   "west"
+  ]
+ },
+ {
+  "id": "32610",
+  "scientificName": "Afrotyphlops lineolatus",
+  "photosAvailable": 97,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 29,
+  "observationsWorld": 29,
+  "africaRegions": [
+   "east",
+   "central",
+   "west"
+  ]
+ },
+ {
+  "id": "539884",
+  "scientificName": "Leptotyphlops merkeri",
+  "photosAvailable": 54,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 29,
+  "observationsWorld": 29,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "29455",
+  "scientificName": "Madagascarophis meridionalis",
+  "photosAvailable": 64,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 29,
+  "observationsWorld": 29,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "99689",
+  "scientificName": "Echis ocellatus",
+  "photosAvailable": 44,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 29,
+  "observationsWorld": 29,
+  "africaRegions": [
+   "west"
+  ]
+ },
+ {
+  "id": "28635",
+  "scientificName": "Spalerosophis dolichospilus",
+  "photosAvailable": 57,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 29,
+  "observationsWorld": 31,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "32123",
+  "scientificName": "Calabaria reinhardtii",
+  "photosAvailable": 74,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 28,
+  "observationsWorld": 30,
+  "africaRegions": [
+   "central",
+   "west"
+  ]
+ },
+ {
+  "id": "1250150",
+  "scientificName": "Toxicodryas adamantea",
+  "photosAvailable": 78,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 28,
+  "observationsWorld": 28,
+  "africaRegions": [
+   "central",
+   "east"
+  ]
+ },
+ {
+  "id": "30921",
+  "scientificName": "Vipera monticola",
+  "photosAvailable": 41,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 28,
+  "observationsWorld": 28,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "30861",
+  "scientificName": "Bitis xeropaga",
+  "photosAvailable": 68,
+  "observationsSouthernAfrica": 28,
+  "observationsAfrica": 28,
+  "observationsWorld": 29,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "26529",
+  "scientificName": "Dipsadoboa flavida",
+  "photosAvailable": 64,
+  "observationsSouthernAfrica": 14,
+  "observationsAfrica": 28,
+  "observationsWorld": 29,
+  "africaRegions": [
+   "east",
+   "southern"
+  ]
+ },
+ {
+  "id": "29089",
+  "scientificName": "Philothamnus dorsalis",
+  "photosAvailable": 119,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 27,
+  "observationsWorld": 28,
+  "africaRegions": [
+   "central"
+  ]
+ },
+ {
+  "id": "28952",
+  "scientificName": "Psammophylax variabilis",
+  "photosAvailable": 39,
+  "observationsSouthernAfrica": 7,
+  "observationsAfrica": 26,
+  "observationsWorld": 26,
+  "africaRegions": [
+   "east",
+   "southern"
+  ]
+ },
+ {
+  "id": "109305",
+  "scientificName": "Philothamnus irregularis",
+  "photosAvailable": 91,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 26,
+  "observationsWorld": 27,
+  "africaRegions": [
+   "west"
+  ]
+ },
+ {
+  "id": "27329",
+  "scientificName": "Afronatrix anoscopus",
+  "photosAvailable": 113,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 26,
+  "observationsWorld": 26,
+  "africaRegions": [
+   "west",
+   "central"
+  ]
+ },
+ {
+  "id": "29763",
+  "scientificName": "Lamprophis fuscus",
+  "photosAvailable": 44,
+  "observationsSouthernAfrica": 25,
+  "observationsAfrica": 25,
+  "observationsWorld": 25,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "32474",
+  "scientificName": "Namibiana occidentalis",
+  "photosAvailable": 43,
+  "observationsSouthernAfrica": 25,
+  "observationsAfrica": 25,
+  "observationsWorld": 25,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "28895",
+  "scientificName": "Pseudoxyrhopus tritaeniatus",
+  "photosAvailable": 46,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 25,
+  "observationsWorld": 25,
+  "africaRegions": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "29014",
+  "scientificName": "Prosymna janii",
+  "photosAvailable": 42,
+  "observationsSouthernAfrica": 25,
+  "observationsAfrica": 25,
+  "observationsWorld": 25,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "28962",
+  "scientificName": "Psammophis trigrammus",
+  "photosAvailable": 53,
+  "observationsSouthernAfrica": 24,
+  "observationsAfrica": 24,
+  "observationsWorld": 25,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "64080",
+  "scientificName": "Spalerosophis diadema",
+  "photosAvailable": 328,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 24,
+  "observationsWorld": 184,
+  "africaRegions": [
+   "north",
+   "west"
+  ]
+ },
+ {
+  "id": "1250149",
+  "scientificName": "Toxicodryas vexator",
+  "photosAvailable": 64,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 24,
+  "observationsWorld": 24,
+  "africaRegions": [
+   "east",
+   "central"
+  ]
+ },
+ {
+  "id": "30823",
+  "scientificName": "Causus lichtensteinii",
+  "photosAvailable": 47,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 22,
+  "observationsWorld": 22,
+  "africaRegions": [
+   "east",
+   "west",
+   "central"
+  ]
+ },
+ {
+  "id": "94805",
+  "scientificName": "Atheris hispida",
+  "photosAvailable": 39,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 22,
+  "observationsWorld": 22,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "30654",
+  "scientificName": "Elapsoidea loveridgei",
+  "photosAvailable": 41,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 21,
+  "observationsWorld": 21,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "30883",
+  "scientificName": "Atheris ceratophora",
+  "photosAvailable": 40,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 21,
+  "observationsWorld": 21,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "95800",
+  "scientificName": "Bitis albanica",
+  "photosAvailable": 24,
+  "observationsSouthernAfrica": 20,
+  "observationsAfrica": 20,
+  "observationsWorld": 21,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "30878",
+  "scientificName": "Atheris rungweensis",
+  "photosAvailable": 27,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 18,
+  "observationsWorld": 18,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "100411",
+  "scientificName": "Eryx jaculus",
+  "photosAvailable": 661,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 18,
+  "observationsWorld": 369,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "797731",
+  "scientificName": "Naja guineensis",
+  "photosAvailable": 44,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 16,
+  "observationsWorld": 16,
+  "africaRegions": [
+   "west"
+  ]
+ },
+ {
+  "id": "35164",
+  "scientificName": "Hydrophis platurus",
+  "photosAvailable": 1206,
+  "observationsSouthernAfrica": 15,
+  "observationsAfrica": 15,
+  "observationsWorld": 622,
+  "africaRegions": [
+   "southern"
+  ]
+ },
+ {
+  "id": "30662",
+  "scientificName": "Elapsoidea semiannulata",
+  "photosAvailable": 35,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 15,
+  "observationsWorld": 15,
+  "africaRegions": [
+   "west",
+   "central"
+  ]
+ },
+ {
+  "id": "116505",
+  "scientificName": "Atractaspis fallax",
+  "photosAvailable": 40,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 13,
+  "observationsWorld": 13,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "30456",
+  "scientificName": "Naja annulata",
+  "photosAvailable": 21,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 13,
+  "observationsWorld": 13,
+  "africaRegions": [
+   "central",
+   "east"
+  ]
+ },
+ {
+  "id": "31037",
+  "scientificName": "Montatheris hindii",
+  "photosAvailable": 31,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 13,
+  "observationsWorld": 13,
+  "africaRegions": [
+   "east"
+  ]
+ },
+ {
+  "id": "30819",
+  "scientificName": "Causus resimus",
+  "photosAvailable": 22,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 13,
+  "observationsWorld": 13,
+  "africaRegions": [
+   "east",
+   "central"
+  ]
+ },
+ {
+  "id": "31085",
+  "scientificName": "Echis coloratus",
+  "photosAvailable": 204,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 6,
+  "observationsWorld": 121,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "966781",
+  "scientificName": "Natrix astreptophora",
+  "photosAvailable": 2964,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 5,
+  "observationsWorld": 1587,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "109636",
+  "scientificName": "Platyceps saharicus",
+  "photosAvailable": 79,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 5,
+  "observationsWorld": 33,
+  "africaRegions": [
+   "north"
+  ]
+ },
+ {
+  "id": "106360",
+  "scientificName": "Myriopholis macrorhyncha",
+  "photosAvailable": 118,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 4,
+  "observationsWorld": 63,
+  "africaRegions": [
+   "east",
+   "west",
+   "north"
+  ]
+ },
+ {
+  "id": "27072",
+  "scientificName": "Platyceps rhodorachis",
+  "photosAvailable": 345,
+  "observationsSouthernAfrica": 0,
+  "observationsAfrica": 3,
+  "observationsWorld": 160,
+  "africaRegions": [
+   "east"
+  ]
  },
  {
   "id": "group:other-snake",
   "name": "A snake not on our list (rare local species or escaped pet)",
   "photosAvailable": 0,
-  "note": "rare local: Prosymna lineata, Pythonodipsas carinata, Prosymna janii, Lamprophis fuscus, Namibiana occidentalis, Amblyodipsas microphthalma, Psammophis trigrammus, Psammophis leopardinus, Duberria rhodesiana, Lycophidion variegatum, Amblyodipsas concolor, Inyoka swazicus, Lycophidion pygmaeum, Lycodonomorphus mlanjensis, Rhinotyphlops schinzi, Afrotyphlops fornasinii, Leptotyphlops conjunctus, Leptotyphlops incognitus, Dipsadoboa flavida, Prosymna bivittata, Amblyodipsas ventrimaculata, Meizodon semiornatus, Leptotyphlops distanti, Xenocalamus mechowii, Leptotyphlops sylvicolus, Afrotyphlops obtusus, Python anchietae, Prosymna frontalis, Limnophis bangweolicus, Xenocalamus transvaalensis, Chilorhinophis gerardi, Aparallactus guentheri, Natriciteres sylvatica, Psammophylax variabilis, Hemirhagerrhis viperina, Lamprophis fiskii, Namibiana gracilior, Lycodonomorphus obscuriventris, Namibiana labialis, Dipsadoboa montisilva, Lycophidion nanum, Leptotyphlops jacobseni, Lycophidion namibianum, Prosymna visseri, Psammophis lineatus, Prosymna pitmani, Pantherophis guttatus, Prosymna angolensis, Lycophidion multimaculatum, Lampropeltis californiae, Afrotyphlops schmidti, Boaedon fuliginosus, Lycophidion semiannule, Aparallactus nigriceps, Duberria shirana, Montaspis gilvomaculata, Telescopus finkeldeyi, Python regius, Myriopholis ionidesi, Boaedon fradei, Limaformosa vernayi; pets: Pantherophis guttatus, Lampropeltis californiae, Python regius, Boa constrictor, Python bivittatus, Lampropeltis triangulum, Morelia spilota"
+  "note": "rare local: Rhamphiophis rubropunctatus, Psammophis leopardinus, Amblyodipsas microphthalma, Grayia ornata, Amblyodipsas concolor, Lycophidion variegatum, Meizodon semiornatus, Duberria rhodesiana, Leptotyphlops incognitus, Mehelya poensis, Liophidium mayottensis, Hormonotus modestus, Hemirhagerrhis hildebrandtii, Parastenophis betsileanus, Boaedon lineatus, Crotaphopeltis tornieri, Ithycyphus perineti, Psammophis afroccidentalis, Inyoka swazicus, Aparallactus guentheri, Philothamnus macrops, Dasypeltis fasciata, Ithycyphus oursi, Lycodonomorphus mlanjensis, Lycophidion pygmaeum, Philothamnus heterolepidotus, Liophidium rhodogaster, Liopholidophis rhadinaea, Psammophis phillipsii, Rhinotyphlops schinzi, Eryx muelleri, Dasypeltis atra, Myriopholis algeriensis, Natriciteres variegata, Phisalixella arctifasciata, Aparallactus modestus, Psammophis aegyptius, Rhamphiophis oxyrhynchus, Dasypeltis sahelensis, Leptotyphlops conjunctus, Afrotyphlops fornasinii, Prosymna ruspolii, Bothrophthalmus lineatus, Natriciteres sylvatica, Prosymna bivittata, Hapsidophrys lineata, Amblyodipsas ventrimaculata, Afrotyphlops obtusus, Lycophidion albomaculatum, Lycodryas granuliceps, Lycodryas pseudogranuliceps, Leptotyphlops distanti, Xenocalamus mechowii, Psammophis praeornatus, Prosymna frontalis, Psammophis lineatus, Heteroliodon occipitalis, Leptotyphlops sylvicolus, Boaedon olivaceus, Python anchietae, Philothamnus carinatus, Dipsadoboa duchesnii, Scaphiophis albopunctatus, Philothamnus hughesi, Liopholidophis sexlineatus, Limnophis bangweolicus, Rhinotyphlops unitaeniatus, Compsophis infralineatus, Liopholidophis dolicocercus, Pseudoxyrhopus quinquelineatus, Pseudoxyrhopus heterurus, Duberria shirana, Psammophis punctulatus, Chilorhinophis gerardi, Prosymna meleagris, Telescopus tripolitanus, Limaformosa savorgnani, Boaedon virgatus, Lycophidion depressirostre, Lycodonomorphus bicolor, Xenocalamus transvaalensis, Hemirhagerrhis viperina, Pseudoboodon lemniscatus, Dipsadoboa weileri, Telescopus gezirae, Platyceps florulentus, Natriciteres fuliginoides, Philothamnus nitidus, Dipsadoboa viridis, Dipsadoboa unicolor, Micrelaps vaillanti, Boaedon perisilvestris, Dasypeltis gansi, Psammophis rukwae, Dasypeltis confusa, Rhamnophis batesii, Afrotyphlops punctatus, Chamaelycus fasciatus, Buhoma depressiceps, Psammophis tanganicus, Macroprotodon abubakeri, Mehelya stenophthalmus, Namibiana gracilior, Liophidium vaillanti, Alluaudina bellyi, Crotaphopeltis degeni, Platyceps brevis, Grayia tholloni, Boaedon montanus, Lamprophis fiskii, Aparallactus jacksonii, Telescopus variegatus, Thrasops jacksonii, Amblyodipsas unicolor, Gonionotophis brussauxi, Philothamnus heterodermus, Phisalixella variabilis, Afrotyphlops schmidti, Psammophis sibilans, Dipsadoboa shrevei, Hydraethiops melanogaster, Madatyphlops arenarius, Psammophis zambiensis, Leptotyphlops macrops, Boaedon fradei, Dipsadoboa underwoodi, Lycophidion irroratum, Lycophidion multimaculatum, Duberria atriventris, Thrasops occidentalis, Lycodonomorphus obscuriventris, Prosymna ambigua, Namibiana labialis, Lycodryas inopinae, Psammophylax ocellatus, Macroprotodon cucullatus, Lycophidion semicinctum, Buhoma vauerocegae, Hemirhagerrhis kelleri, Meizodon regularis, Limaformosa crossi, Lycophidion ornatum, Liophidium chabaudi, Bamanophis dorri, Bothrophthalmus brunneus, Dipsadoboa werneri, Gonionotophis klingi, Micropisthodon ochraceus, Lycophidion laterale, Dipsadoboa brevirostris, Letheobia gracilis, Lycophidion nanum, Polemon notatus, Myriopholis narirostris, Platyceps rogersi, Lycodryas gaimardi, Compsophis boulengeri, Alluaudina mocquardi, Polemon collaris, Psammophylax multisquamis, Dipsadoboa montisilva, Philothamnus mayombensis, Lycophidion meleagre, Lycophidion jacksoni, Lycophidion namibianum, Telescopus somalicus, Madagascarophis ocellatus, Leptotyphlops jacobseni, Meizodon coronatus, Pseudoxyrhopus microps, Madagascarophis fuchsi, Limaformosa chanleri, Leptotyphlops kafubi, Madatyphlops domerguei, Lycophidion uzungwense, Afrotyphlops congestus, Prosymna semifasciata, Polemon acanthias, Bofa erlangeri, Platyceps smithii, Boaedon bocagei, Myriopholis ionidesi, Prosymna angolensis, Platyceps elegantissimus, Afrotyphlops liberiensis, Polemon bocourti, Lycodryas citrinus, Prosymna visseri, Elapotinus picteti, Prosymna pitmani, Dasypeltis palmarum, Scaphiophis raffreyi, Afrotyphlops angolensis, Telescopus dhara, Liophidium pattoni, Dasypeltis congolensis, Bothrolycus ater, Boaedon angolensis, Amblyodipsas katangensis, Polemon ater, Dasypeltis parascabra, Myriopholis cairi, Philothamnus bequaerti, Madatyphlops microcephalus, Boaedon longilineatus, Lycodonomorphus whytii, Pseudoboodon boehmei, Thrasops schmidti, Philothamnus ruandae, Montaspis gilvomaculata, Philothamnus pobeguini, Pseudoxyrhopus sokosoko, Telescopus finkeldeyi, Crotaphopeltis barotseensis, Liopholidophis dimorphus, Lycophidion taylori, Dasypeltis latericia, Madatyphlops rajeryi, Langaha pseudoalluaudi, Prosymna somalica, Psammophis pulcher, Dipsadoboa riparia, Leptotyphlops emini, Boaedon radfordi, Boaedon littoralis, Telescopus obtusus, Xenotyphlops grandidieri, Psammophis jallae, Myriopholis parkeri, Madagascarophis lolo, Polemon robustus, Phisalixella tulearensis, Madatyphlops andasibensis, Prosymna greigerti, Crotaphopeltis hippocrepis, Boaedon variegatus, Letheobia swahilica, Telescopus urii, Thamnosophis stumpffi, Eirenis coronella, Philothamnus chifunderai, Pararhadinaea melanogaster, Afrotyphlops calabresii, Micrelaps bicoloratus, Aparallactus nigriceps, Myriopholis boueti, Pseudoboodon abyssinicus, Afrotyphlops nigrocandidus, Limnophis bicolor, Lycophidion pembanum, Philothamnus brunneus, Lycophidion semiannule, Myriopholis albiventer, Letheobia akagerae, Liophidium apperti, Liophidium trilineatum, Natriciteres pembana, Limaformosa vernayi, Prosymna collaris, Kladirostratus acutus, Pseudoxyrhopus ambreensis, Telescopus mazuchi; pets: Pantherophis guttatus, Lampropeltis californiae, Python regius, Boa constrictor, Python bivittatus, Lampropeltis triangulum, Morelia spilota"
  },
  {
   "id": "group:crocodile",
   "name": "Crocodile",
-  "photosAvailable": 5279
+  "photosAvailable": 7392
  },
  {
   "id": "group:tortoise-or-turtle",
   "name": "Tortoise, terrapin or turtle",
-  "photosAvailable": 22188
+  "photosAvailable": 38149
  },
  {
   "id": "group:monitor-lizard",
   "name": "Monitor lizard (leguaan)",
-  "photosAvailable": 4630
+  "photosAvailable": 7737
  },
  {
   "id": "group:chameleon",
   "name": "Chameleon",
-  "photosAvailable": 12844
+  "photosAvailable": 22898
  },
  {
   "id": "group:gecko",
   "name": "Gecko",
-  "photosAvailable": 24126
+  "photosAvailable": 39757
  },
  {
   "id": "group:legless-lizard",
   "name": "Legless lizard or burrowing skink",
-  "photosAvailable": 3022
+  "photosAvailable": 7198
  },
  {
   "id": "group:lizard",
   "name": "Lizard or skink",
-  "photosAvailable": 51607
+  "photosAvailable": 86460
  },
  {
   "id": "group:worm",
   "name": "Worm (earthworm, caecilian or flatworm)",
-  "photosAvailable": 2692
+  "photosAvailable": 5916
  },
  {
   "id": "group:frog",
   "name": "Frog or toad",
-  "photosAvailable": 57003
+  "photosAvailable": 99590
  },
  {
   "id": "group:scorpion",
   "name": "Scorpion",
-  "photosAvailable": 17173
+  "photosAvailable": 31994
  },
  {
   "id": "group:spider",
   "name": "Spider or sun spider",
-  "photosAvailable": 35720
+  "photosAvailable": 81808
  },
  {
   "id": "group:centipede-or-millipede",
   "name": "Centipede or millipede",
-  "photosAvailable": 18859
+  "photosAvailable": 35372
  },
  {
   "id": "group:insect",
   "name": "Insect",
-  "photosAvailable": 576127
+  "photosAvailable": 1066035
  },
  {
   "id": "group:bird",
   "name": "Bird",
-  "photosAvailable": 905066
+  "photosAvailable": 1488341
  },
  {
   "id": "group:mammal",
   "name": "Mammal",
-  "photosAvailable": 246353
+  "photosAvailable": 405567
  },
  {
   "id": "group:fish",
   "name": "Fish or eel",
-  "photosAvailable": 27155
+  "photosAvailable": 42028
  },
  {
   "id": "group:other",
   "name": "Something else (plant, object, person, other)",
-  "photosAvailable": 115167
+  "photosAvailable": 237363
  }
 ]

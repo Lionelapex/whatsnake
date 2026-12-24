@@ -1,0 +1,74 @@
+# The recogniser
+
+An image classifier that runs in the browser. It sorts a square photo into 212 classes: 194 snake species from mainland
+Africa and Madagascar, "a snake not on our list", and 17 other groups (lizard, gecko, frog, spider, object or plant, ...).
+Test results, thresholds and weak spots are in [REPORT.md](REPORT.md).
+
+## Train it again
+
+    python -m venv .venv && . .venv/bin/activate          # Windows: .venv\Scripts\activate
+    pip install -r requirements.txt
+    python run_all.py --workdir ~/whatsnake-ml --device auto --batch 48 --epochs 5
+
+This downloads the photos in `photos.csv.gz` (about 5 GB) and the starting weights (170 MB), trains, exports to
+`public/model/` and evaluates. Run the same command again after an interruption: finished steps are skipped and training
+resumes from its last checkpoint (every 600 steps). To train again from the start, use another `--name`.
+
+- `--device auto` uses a GPU when PyTorch sees one, otherwise the CPU. Mixed precision is on for both.
+- Out of GPU memory: lower `--batch`.
+- `--refresh-data` picks new photos from the current iNaturalist tables. It streams 35 GB, needs bash, curl, zcat, awk and
+  mawk, and can change `classes.json`. Photographers in `observer_splits.csv.gz` stay in the same split.
+
+The published model has one extra step that `run_all.py` does not do: `06_probe.py` made the starting last layer, and
+`15_interpolate.py` blended 80% of the fine-tuned weights with 20% of that starting model. It gave about half a point on
+validation. `run_all.py` also does not rewrite REPORT.md; `16_report.py` does.
+
+### On a graphics card
+
+A GPU makes a longer and larger run practical. Things to try, in this order: `--epochs 15` with `--freeze 0`; a larger
+picture with `--backbone hieradet_d_small_dino-v2-inat21 --size 384` (more detail, and about twice the work on the phone);
+distilling from a larger teacher such as `rope_vit_reg4_b14_capi-inat21` (`07_finetune.py --teacher`, soft targets as an npz
+file with `p` and `photo`; there is no script that makes that file yet).
+
+**AMD cards (for example RX 6800 XT).** Use Linux and the ROCm build of PyTorch: install ROCm as AMD describes, then install
+`torch` and `torchvision` from the ROCm index that pytorch.org shows, instead of the versions in `requirements.txt`. ROCm
+appears to PyTorch as `cuda`, so `--device auto` finds it. Check with
+`python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0))"`.
+On Windows, ROCm support in PyTorch for RX 6000 cards is not official. **None of this has been tested on any GPU**: the
+published model was trained on 3 CPU cores.
+
+## How it works
+
+| Step | Script |
+|---|---|
+| Filter the iNaturalist open data tables | `01_fetch_metadata.sh` |
+| Choose classes and photos, split by photographer | `02_select.py`, `region.py`, `danger.py` |
+| Everyday objects and people from Open Images | `02b_openimages.py` |
+| Download, drop near-duplicates and unsuitable licences | `03_download.py`, `04_clean.py`, `14_photo_list.py` |
+| Compare backbones with a linear head | `05_embed.py`, `06_probe.py` |
+| Fine-tune | `07_finetune.py` |
+| Blend with the starting model | `15_interpolate.py` |
+| Export to ONNX, evaluate, write REPORT.md | `08_export.py`, `09_evaluate.py`, `metrics.py`, `16_report.py` |
+| Reference photos | `10_reference_candidates.py`, `11_reference_pick.py`, `reference_picks.json` |
+| BioCLIP 2 comparison | `12_bioclip_compare.py` |
+| Parity test in WASM | `13_fixtures.py`, `check_wasm.mjs`, `fixtures/` |
+
+- Splits are by photographer: nobody's photos are in more than one of train, validation and test. Validation and test photos
+  of snakes were taken in Africa, except the escaped-pet photos used for "a snake not on our list".
+- Rare classes are sampled more often in training (class size to the power -0.4).
+- Temperature and thresholds are chosen on validation photos only.
+- Danger levels come from `data/species.json`. Evaluation stops if a class has no entry there.
+- Weights are stored as 8-bit numbers and expanded to 32-bit when the model runs. That keeps the download small without
+  needing 8-bit maths in the browser.
+- `not_covered.json` lists African species with too few photos to train on, dangerous ones first.
+
+## Licences
+
+- **Code in this folder:** MIT, like the rest of the repository.
+- **Trained weights (`public/model/model.onnx`): CC BY-NC 4.0.** Most training photos are licensed for non-commercial use, so
+  the weights are too. A commercial version needs a model trained without the CC BY-NC photos.
+- **Starting weights:** [birder-project/hieradet_d_small_dino-v2-inat21](https://huggingface.co/birder-project/hieradet_d_small_dino-v2-inat21),
+  Apache-2.0, trained by its authors on iNaturalist 2021.
+- **Photos:** iNaturalist open data and Open Images V7. Every photo with its licence, photographer id and page is listed in
+  `photos.csv.gz`; counts are in `photo_licences.csv`. Training used 28,836 CC BY-NC, 4,790 CC BY and 918 CC0 photos.
+  No-derivatives and share-alike photos are used for testing only.

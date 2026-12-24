@@ -1,0 +1,151 @@
+{
+ "modelVersion": "2026.12.24-2",
+ "note": "Expected values use PIL antialiased bilinear resize. Canvas resizing differs slightly: accept the same top 1 and |dp| <= 0.05 on these photos.",
+ "images": [
+  {
+   "file": "30851.jpeg",
+   "trueId": "30851",
+   "credit": "iNaturalist observer 2408765",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://www.inaturalist.org/photos/58554889",
+   "top5": [
+    {
+     "id": "30851",
+     "p": 0.4477
+    },
+    {
+     "id": "30863",
+     "p": 0.2206
+    },
+    {
+     "id": "30858",
+     "p": 0.1537
+    },
+    {
+     "id": "95803",
+     "p": 0.0414
+    },
+    {
+     "id": "30461",
+     "p": 0.0213
+    }
+   ]
+  },
+  {
+   "file": "30358.jpg",
+   "trueId": "30358",
+   "credit": "iNaturalist observer 2697445",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://www.inaturalist.org/photos/607770332",
+   "top5": [
+    {
+     "id": "30358",
+     "p": 0.779
+    },
+    {
+     "id": "28960",
+     "p": 0.0519
+    },
+    {
+     "id": "56629",
+     "p": 0.0323
+    },
+    {
+     "id": "30405",
+     "p": 0.0234
+    },
+    {
+     "id": "30464",
+     "p": 0.0231
+    }
+   ]
+  },
+  {
+   "file": "30487.png",
+   "trueId": "30487",
+   "credit": "iNaturalist observer 1030272",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://www.inaturalist.org/photos/177115474",
+   "top5": [
+    {
+     "id": "30487",
+     "p": 0.7605
+    },
+    {
+     "id": "29743",
+     "p": 0.0827
+    },
+    {
+     "id": "797733",
+     "p": 0.0333
+    },
+    {
+     "id": "group:other-snake",
+     "p": 0.0234
+    },
+    {
+     "id": "30461",
+     "p": 0.0225
+    }
+   ]
+  },
+  {
+   "file": "26717.jpg",
+   "trueId": "26717",
+   "credit": "iNaturalist observer 1030272",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://www.inaturalist.org/photos/413747396",
+   "top5": [
+    {
+     "id": "26717",
+     "p": 0.7363
+    },
+    {
+     "id": "100411",
+     "p": 0.0434
+    },
+    {
+     "id": "1439531",
+     "p": 0.0364
+    },
+    {
+     "id": "29932",
+     "p": 0.03
+    },
+    {
+     "id": "95801",
+     "p": 0.0289
+    }
+   ]
+  },
+  {
+   "file": "group_lizard.jpg",
+   "trueId": "group:lizard",
+   "credit": "iNaturalist observer 6268265",
+   "license": "CC0 1.0",
+   "sourceUrl": "https://www.inaturalist.org/photos/469757038",
+   "top5": [
+    {
+     "id": "group:lizard",
+     "p": 0.9133
+    },
+    {
+     "id": "group:monitor-lizard",
+     "p": 0.0253
+    },
+    {
+     "id": "group:gecko",
+     "p": 0.0134
+    },
+    {
+     "id": "28966",
+     "p": 0.0075
+    },
+    {
+     "id": "group:legless-lizard",
+     "p": 0.0062
+    }
+   ]
+  }
+ ]
+}

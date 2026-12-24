@@ -3,8 +3,8 @@
 WhatSnake looks at a photo and says which African snake it most likely is. This page shows how it learns, first in
 plain words and then in technical detail.
 
-**Where things stand on 24 December 2026:** photos are collected and cleaned, and two starting models are being
-compared. The main training comes next. Figures marked *first test* come from before the main training.
+**Where things stand on 24 December 2026:** the first round of training is finished and running in the app as a
+test version. It is not good enough to rely on yet. All scores are in [ml/REPORT.md](../ml/REPORT.md).
 
 ## The whole picture
 
@@ -48,12 +48,12 @@ The model also learns what is *not* a snake, such as lizards, worms, spiders, fr
 
 ```mermaid
 flowchart TD
-    A[40,057 photos downloaded] --> B[Remove broken files<br/>and near copies]
-    B --> C[37,670 photos kept]
-    C --> D[25,954 for learning]
-    C --> E[4,653 for practice tests]
-    C --> F[7,029 for the final exam]
-    C --> G[34 of rare snakes<br/>it was never taught]
+    A[Photos downloaded] --> B[Remove broken files<br/>and near copies]
+    B --> C[49,913 photos kept]
+    C --> D[34,544 for learning]
+    C --> E[5,958 for practice tests]
+    C --> F[9,219 for the final exam]
+    C --> G[192 of rare snakes<br/>it was never taught]
 ```
 
 - **Learning:** the model sees these again and again.
@@ -69,10 +69,10 @@ background.
 We do not start from nothing. We start from a model that already learned about 10,000 kinds of animals and plants, and
 test which one learns snakes best.
 
-| Starting model | Right first time | Right in top three | Status |
+| Starting model | Right first time | Right in top three | Result |
 |---|---|---|---|
-| ResNet-50 | 50% | 72% | *First test* |
-| Hiera small | | | Being tested |
+| ResNet-50 | 50% | 72% | Not chosen (southern Africa photos only) |
+| Hiera small | 58% | 77% | Chosen (all of Africa) |
 
 These are for snake photos, before the main training.
 
@@ -111,9 +111,22 @@ flowchart TD
     E -- No --> G[Say it is not sure:<br/>treat it as dangerous]
 ```
 
+**Round 1 scores** on the 9,219 final exam photos:
+
+| Test | Score |
+|---|---|
+| Right snake comes first | 62% |
+| Right snake is in the top three | 80% |
+| Dangerous snake gets a non-dangerous first answer | 16% |
+| Dangerous snake gets no red warning at all | 1.1% |
+| Other snakes that get a red warning anyway | 39% |
+| When the app says "very likely", it is right | 95% |
+
+It is weakest in East, Central and West Africa, and on snakes with few photos.
+
 ## Step 6: Into the app
 
-The finished model is shrunk to under 30 MB and runs on the phone itself. It downloads once, and then works without
+The finished model is shrunk to about 35 MB and runs on the phone itself. It downloads once, and then works without
 signal.
 
 ## Growing across Africa
@@ -126,8 +139,8 @@ flowchart TD
 ```
 
 A search of the iNaturalist records on 24 December 2026 found 47,256 confirmed snake sightings in and around Africa.
-About 200 species have enough photos to learn from, and 111 of them were not in the first list. The exact list is
-still being settled.
+About 200 species have enough photos to learn from, and 111 of them were not in the first list. The first model
+knows 194 of them.
 
 The amount of data is very uneven. These dangerous snakes are important and still need many more photos:
 

@@ -1,0 +1,2 @@
+"""Medically important genera: they get the lower photo floor in 02_select.py. Danger levels for the metrics come from data/species.json."""
+MEDICAL_GENERA=set('Naja Pseudohaje Dendroaspis Bitis Echis Cerastes Atheris Atractaspis Causus Thelotornis Dispholidus Daboia Macrovipera Walterinnesia Montatheris Vipera Elapsoidea Proatheris Hemachatus Aspidelaps Homoroselaps Hydrophis Macrelaps Pseudocerastes Toxicodryas'.split())
