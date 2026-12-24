@@ -1,0 +1,27 @@
+name: Something is broken
+description: A button, page or photo check does not work.
+title: "Bug: "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: Say what you did, what you expected and what happened. A screenshot helps. This page is public, so hide private details.
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes:
+      label: Which phone or computer, and which browser?
+      placeholder: "For example: Samsung A14 with Chrome"
+    validations: { required: true }
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen every time?
+      options: ["Yes", "Sometimes", "It happened once"]
+  - type: dropdown
+    id: online
+    attributes:
+      label: Did you have signal?
+      options: ["Yes", "No", "I do not know"]

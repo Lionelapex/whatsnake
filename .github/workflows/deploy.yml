@@ -1,9 +1,9 @@
+# Tests and publishes the app from main. Pull requests are tested by check.yml, which cannot publish.
 name: Test and publish
 
 on:
   push:
     branches: [main]
-  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -30,7 +30,7 @@ jobs:
         with: { path: dist }
 
   publish:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     permissions: { pages: write, id-token: write }

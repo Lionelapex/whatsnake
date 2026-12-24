@@ -1,0 +1,32 @@
+name: Wrong information
+description: A fact, name, danger level, first aid step or phone number is wrong.
+title: "Wrong information: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Was someone bitten? Do not wait for an answer here.** Get medical help now. [Open the bite help](https://lionelapex.github.io/whatsnake/#/help).
+
+        Thank you for helping. Everything you write here is public.
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      placeholder: "For example: the puff adder page, or the emergency numbers for Kenya"
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What does it say now?
+    validations: { required: true }
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it say?
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes:
+      label: How do you know?
+      description: Add a link, a book and page number, or say what you do for work. We cannot change safety facts without a source.
+    validations: { required: true }
