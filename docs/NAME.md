@@ -1,3 +1,16 @@
+# Name: BonaNoga
+
+Decision: **BonaNoga** (Setswana / Sepedi: "see the snake"). Registry check on 2026-12-24, by RDAP:
+bonanoga.com (Verisign), bonanoga.app (Google Registry) and bonanoga.org (PIR) all answered 404, "no such domain".
+google.* answered 200 and a random string 404 on the same servers, so the check works. bonanoga.co.za was not checked:
+that registry was not reachable. Domains can go at any time; only buying one reserves it.
+Also: yardspot.com is taken; yardspot.app and .org had no registration. Have a Setswana or Sepedi speaker confirm the
+phrase before launch. No trade mark search was done.
+
+The research below was written before those registries could be reached.
+
+---
+
 # App name
 
 Checked 2026-12-24. Recommendation: **BonaNoga** (check with native speakers and a registrar before using it).

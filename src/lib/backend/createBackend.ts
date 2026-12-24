@@ -263,15 +263,20 @@ export function createBackend(deps: BackendDeps) {
       p_anon_device_id: item.userId ? null : deviceId(),
     }
     if (item.userId) return asUser((c) => c.rpc('record_scan', args), (data) => data)
-    // Signed out: one plain request, so supabase-js is not downloaded.
+    return callSignedOut('record_scan', args)
+  }
+
+  /** One plain request, so supabase-js is not downloaded for people who are signed out. */
+  async function callSignedOut(name: string, args: object): Promise<Result<unknown>> {
+    if (!deps.isOnline()) return fail('offline')
     try {
-      const response = await timedFetch(`${url}/rest/v1/rpc/record_scan`, {
+      const response = await timedFetch(`${url}/rest/v1/rpc/${name}`, {
         method: 'POST',
         headers: { apikey: anonKey, 'Content-Type': 'application/json' },
         body: JSON.stringify(args),
       })
-      if (response.ok) return ok(null)
-      return toFailure(((await response.json().catch(() => null)) as ApiError | null) ?? {}, response.status)
+      const body: unknown = await response.json().catch(() => null)
+      return response.ok ? ok(body) : toFailure((body as ApiError | null) ?? {}, response.status)
     } catch (e) {
       return fail('offline', String(e))
     }
@@ -367,16 +372,29 @@ export function createBackend(deps: BackendDeps) {
   }
 
   /**
-   * Was the answer right? Signed-in people can say so at any time. For a signed-out scan it only works
-   * while the scan is still waiting on the device: the server accepts new anonymous scans but no changes.
+   * Was the answer right? Signed-in people can say so at any time. A scan made while signed out takes
+   * feedback for 7 days, from the same device, also after signing in. Otherwise the answer is "not_found".
    */
   async function setFeedback(id: string, feedback: Feedback, suggestedClassId: string | null = null): Promise<Result<null>> {
     if (!isConfigured) return fail('not_configured')
     await flushing
     if (queue.update(id, { feedback, suggestedClassId })) return ok(null)
-    return changeOne((c) =>
-      c.from('scans').update({ feedback, suggested_class_id: suggestedClassId }).eq('id', id).select('id'),
-    )
+    if (storedSession()) {
+      const result = await changeOne((c) =>
+        c.from('scans').update({ feedback, suggested_class_id: suggestedClassId }).eq('id', id).select('id'),
+      )
+      if (result.ok || result.reason !== 'not_found') return result
+    }
+    const device = store.getItem(DEVICE_KEY)
+    if (!device) return fail('not_found') // nothing was ever sent from here while signed out
+    const result = await callSignedOut('set_anon_feedback', {
+      p_id: id,
+      p_anon_device_id: device,
+      p_feedback: feedback,
+      p_suggested_class_id: suggestedClassId,
+    })
+    if (!result.ok) return result
+    return result.data === true ? ok(null) : fail('not_found')
   }
 
   // ---- admin ----

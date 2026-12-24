@@ -17,6 +17,7 @@ export function Result({ app, id }: { app: AppState; id: string }) {
   const [labels, setLabels] = useState<Labels | null>(null)
   const [feedback, setFeedback] = useState(check?.feedback)
   const [shared, setShared] = useState('')
+  const [rateFailed, setRateFailed] = useState(false)
   const [picked, setPicked] = useState<string | null>(null)
   const details = useRef<HTMLElement>(null)
   useEffect(() => { getLabels().then(setLabels).catch(() => {}) }, [])
@@ -38,10 +39,14 @@ export function Result({ app, id }: { app: AppState; id: string }) {
   const shown = options.find((o) => o.id === picked) ?? options.find((o) => o.id === warn?.id) ?? options[0]
   const shownPhoto = shown && photoOf(shown.id)
 
-  const rate = (f: 'right' | 'wrong') => {
+  const rate = async (f: 'right' | 'wrong') => {
+    // Read again: the server id arrives after this screen opens.
+    const scanId = listChecks().find((c) => c.id === id)?.scanId
+    const sent = !scanId || (await backend.setFeedback(scanId, f)).ok
+    setRateFailed(!sent)
+    if (!sent) return
     setFeedback(f)
     updateCheck(id, { feedback: f })
-    if (check.scanId) backend.setFeedback(check.scanId, f)
   }
   const share = async () => {
     const lines = v.rows.map((r) => `${nameOf(r.id)}: ${percent(r.p)}`).join('\n')
@@ -150,6 +155,7 @@ export function Result({ app, id }: { app: AppState; id: string }) {
                 <button type="button" className="btn outline" onClick={() => rate('wrong')}>It is wrong</button>
               </div>
             )}
+            {rateFailed && <p role="status">Not saved. Check your signal and try again.</p>}
           </section>
         )}
       </div>

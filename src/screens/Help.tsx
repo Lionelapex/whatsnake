@@ -19,12 +19,16 @@ function startCountry() {
   return region && COUNTRIES[region] ? region : 'ZA'
 }
 
+/** 0861555777 reads as 0861 555 777. Short codes stay as they are. */
+const spaced = (phone: string) =>
+  phone.replace(/^\+27(\d{2})(\d{3})(\d{4})$/, '+27 $1 $2 $3').replace(/^\+(\d{3})(\d{4})(\d{4})$/, '+$1 $2 $3').replace(/^(0\d{3})(\d{3})(\d{3})$/, '$1 $2 $3')
+
 function ContactLine({ c, first }: { c: Contact; first?: boolean }) {
   const href = c.phone ? `tel:${c.phone.replace(/[^\d+*#]/g, '')}` : c.url
   return (
     <div className="contact">
       {href && <a className={`btn ${first ? 'white big' : 'outline'}`} href={href} {...(c.phone ? {} : { target: '_blank', rel: 'noreferrer' })}>
-        {c.phone && <Icon name="phone" />}<span>{c.name}{c.phone && <><br /><span className="num">{c.phone}</span></>}</span>
+        {c.phone && <Icon name="phone" />}<span>{c.name}{c.phone && <><br /><span className="num">{spaced(c.phone)}</span></>}</span>
       </a>}
       {c.note && <p className="small">{c.note}</p>}
     </div>
@@ -57,10 +61,10 @@ export function Help({ section }: { section?: string }) {
         </label>
       </div>
       <div className="pad stack roomy">
-        {urgent.length > 1 && <section className="stack"><h2>Other numbers</h2>{urgent.slice(1).map((c) => <ContactLine key={c.name + c.phone} c={c} />)}</section>}
         {!urgent.length && <p>We have no checked number for this country yet. Go straight to the nearest hospital.</p>}
-        <section><h2>Do</h2><List items={safety.bite.do} ordered /></section>
+        <section><h2>While you go</h2><List items={safety.bite.do} ordered /></section>
         <section><h2>Do not</h2><List items={safety.bite.dont} /></section>
+        {urgent.length > 1 && <section className="stack"><h2>Other numbers</h2>{urgent.slice(1).map((c) => <ContactLine key={c.name + c.phone} c={c} />)}</section>}
         <section><h2>Venom in the eyes</h2><List items={safety.spitInEyes} ordered /></section>
         <section ref={remover}><h2>There is a snake, nobody is bitten</h2><List items={safety.seenSnake} ordered /></section>
         <section className="stack"><h2>Find a snake remover</h2>

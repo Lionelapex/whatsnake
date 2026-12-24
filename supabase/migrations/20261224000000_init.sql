@@ -6,6 +6,7 @@
 -- The browser key ("anon" / "publishable") is public, so everything below assumes a hostile caller:
 --   * every table has row level security and the narrowest possible grants;
 --   * scans can only be added through record_scan(), which validates and rate limits;
+--   * the only thing a signed-out caller can change is the feedback on their own recent scan;
 --   * every security definer function has an empty search_path and explicit grants.
 --
 -- Paste the whole file in the Supabase SQL editor and run it once, or use `supabase db push`.
@@ -252,6 +253,35 @@ begin
   return v_id;
 end $$;
 
+-- Feedback on a scan made while signed out. The scan id and device number together act as the key:
+-- both are random and never readable through the API. True if saved. False covers every other case
+-- (no such scan, wrong device, too old, belongs to an account), so the answer reveals nothing.
+create function public.set_anon_feedback(
+  p_id                 uuid,
+  p_anon_device_id     uuid,
+  p_feedback           text,
+  p_suggested_class_id text default null
+)
+returns boolean language plpgsql security definer set search_path = '' as $$
+begin
+  if p_id is null or p_anon_device_id is null
+     or p_feedback is null or p_feedback not in ('right', 'wrong', 'unsure')
+     or p_suggested_class_id !~ '^([0-9]{1,10}|group:[a-z0-9_-]{1,40})$' then
+    raise exception 'invalid_feedback' using errcode = '22023';
+  end if;
+
+  perform private.hit('feedback-device:' || p_anon_device_id, 'hour', 30);
+  perform private.hit('feedback-anon', 'hour', 1000);
+  perform private.hit('feedback-anon', 'day', 5000);
+
+  update public.scans set feedback = p_feedback, suggested_class_id = p_suggested_class_id
+  where id = p_id
+    and user_id is null
+    and anon_device_id = p_anon_device_id
+    and created_at > now() - interval '7 days';
+  return found;
+end $$;
+
 -- Removes the sign-in record; the profile and all scans go with it (on delete cascade).
 create function public.delete_my_account()
 returns void language plpgsql security definer set search_path = '' as $$
@@ -422,6 +452,7 @@ revoke all on function
   public.is_admin(),
   public.touch_last_seen(),
   public.record_scan(jsonb, boolean, text, text, uuid, timestamptz, uuid, text, text),
+  public.set_anon_feedback(uuid, uuid, text, text),
   public.delete_my_account(),
   public.ping(),
   public.admin_overview(),
@@ -433,6 +464,7 @@ from public, anon, authenticated;
 
 grant execute on function
   public.record_scan(jsonb, boolean, text, text, uuid, timestamptz, uuid, text, text),
+  public.set_anon_feedback(uuid, uuid, text, text),
   public.ping()
 to anon, authenticated;
 

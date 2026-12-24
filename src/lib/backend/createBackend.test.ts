@@ -152,7 +152,7 @@ describe('signed out', () => {
     expect(waiting()).toEqual([])
   })
 
-  it('takes feedback while the scan is waiting, and not after it was sent', async () => {
+  it('takes feedback while the scan is waiting, and after it was sent', async () => {
     const b = make()
     online = false
     const result = await b.recordScan(scan)
@@ -161,7 +161,30 @@ describe('signed out', () => {
     online = true
     await b.flushQueue()
     expect(recorded()[0]!.body).toMatchObject({ p_feedback: 'wrong', p_suggested_class_id: '555' })
-    expect(await b.setFeedback(id, 'right')).toMatchObject({ ok: false, reason: 'not_signed_in' })
+    reply = () => json(true)
+    expect(await b.setFeedback(id, 'right')).toEqual({ ok: true, data: null })
+    const call = calls.at(-1)!
+    expect(call.path).toBe('/rest/v1/rpc/set_anon_feedback')
+    expect(call.body).toEqual({
+      p_id: id,
+      p_anon_device_id: recorded()[0]!.body.p_anon_device_id,
+      p_feedback: 'right',
+      p_suggested_class_id: null,
+    })
+    expect(b.loadSupabase).not.toHaveBeenCalled()
+  })
+
+  it('reports feedback that was not saved', async () => {
+    const b = make()
+    expect(await b.setFeedback('x', 'right')).toMatchObject({ ok: false, reason: 'not_found' })
+    expect(calls).toEqual([]) // never scanned here, so nothing to ask
+    await b.recordScan(scan)
+    reply = () => json(false)
+    expect(await b.setFeedback('x', 'right')).toMatchObject({ ok: false, reason: 'not_found' })
+    reply = () => json({ code: 'PT429', message: 'rate_limited' }, 429)
+    expect(await b.setFeedback('x', 'right')).toMatchObject({ ok: false, reason: 'rate_limited' })
+    online = false
+    expect(await b.setFeedback('x', 'right')).toMatchObject({ ok: false, reason: 'offline' })
   })
 
   it('never holds more than 50 waiting scans', async () => {
@@ -234,6 +257,16 @@ describe('signed in', () => {
     expect(waiting().map((x: any) => x.userId)).toEqual(['user-a'])
   })
 
+  it('can still give feedback on a scan made before signing in', async () => {
+    const before = await make().recordScan(scan)
+    const id = before.ok ? before.data.id : ''
+    signIn('user-a')
+    reply = (c) => json(c.path.includes('/scans?') ? [] : true)
+    expect(await make().setFeedback(id, 'wrong')).toMatchObject({ ok: true })
+    expect(calls.at(-1)!.body).toMatchObject({ p_id: id, p_feedback: 'wrong' })
+    expect(calls.at(-1)!.headers.has('authorization')).toBe(false)
+  })
+
   it('shows the saved login while offline', async () => {
     signIn('user-a')
     online = false
@@ -286,6 +319,9 @@ it('calls only functions, arguments and columns that the migration defines', asy
   reply = () => json({ total: 0, users: [] })
   await b.admin.recentUsers()
   await b.deleteAccount()
+  store.setItem('snakeid.deviceId', 'd')
+  await b.setFeedback('x', 'wrong', '1')
+  expect(calls.at(-1)!.path).toContain('set_anon_feedback')
 
   const sql = readFileSync('supabase/migrations/20261224000000_init.sql', 'utf8')
   const rpcs = calls.filter((c) => c.path.includes('/rpc/'))

@@ -8,7 +8,7 @@ import { Scales, TopBar } from '../ui'
 const DAYS = 30
 const PAGE = 20
 const n = (v: number) => v.toLocaleString('en-ZA')
-const share = (v: number | null) => (v === null ? 'None yet' : `${Math.round(v * 100)}%`)
+const share = (v: number | null) => (v === null ? '-' : `${Math.round(v * 100)}%`)
 const date = (d: string) => new Date(d).toLocaleDateString('en-ZA', { day: 'numeric', month: 'short', timeZone: 'Africa/Johannesburg' })
 
 interface All { overview: AdminOverview; days: SignupsDay[]; species: TopSpecies[]; wrong: MostWrong[] }

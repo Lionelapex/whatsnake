@@ -179,8 +179,12 @@ The publishable key is public, so anyone can send made-up signed-out scans. The 
 | Everybody signed out, together | 1,000 | 5,000 |
 | One signed-in person | 120 | 500 |
 
+Feedback on signed-out scans has its own limits: 30 per hour for one device, and 1,000 per hour or 5,000 per day for
+everybody together. It can only be given from the same device, within 7 days of the scan.
+
 Past a limit the app keeps working and sends the scan later. A determined person could still skew the anonymous numbers
-up to the daily limit, so read them as an indication. The limits are in `record_scan` in the migration file.
+up to the daily limit, so read them as an indication. The limits are in `record_scan` and
+`set_anon_feedback` in the migration file.
 
 If the database fills up, this removes signed-out scans older than a year:
 

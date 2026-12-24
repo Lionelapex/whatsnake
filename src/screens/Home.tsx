@@ -22,7 +22,7 @@ export function Home({ app }: { app: AppState }) {
         </header>
         <div className="hero-words">
           <h1>What snake<br />is that?</h1>
-          <p>Stay at least 5 steps back. Zoom in instead of moving closer.</p>
+          <p>Stay at least 5 metres back. Zoom in instead of moving closer.</p>
         </div>
       </div>
       <div className="stack pad">

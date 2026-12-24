@@ -197,6 +197,52 @@ select public.record_scan('[{"id":"100","p":1}]', false, 'camera', 'v1');
 reset role;
 select t.ok(not exists (select 1 from private.rate_limits where bucket = 'old'), 'old counters are swept');
 
+-- ---- feedback while signed out -----------------------------------------------------------
+truncate private.rate_limits;
+insert into public.scans (id, user_id, anon_device_id, created_at, top_class_id, top_probability, results, danger_flag, source, model_version)
+select ('fbfbfbfb-0000-4000-8000-00000000000' || n)::uuid, u::uuid, d::uuid, now() - age::interval, '30851', 0.9, '[]', true, 'camera', 'v1'
+from (values
+  (1, null, 'dddddddd-0000-4000-8000-0000000000f1', '1 hour'),
+  (2, null, 'dddddddd-0000-4000-8000-0000000000f2', '1 hour'),
+  (3, null, 'dddddddd-0000-4000-8000-0000000000f1', '7 days 1 minute'),
+  (4, null, 'dddddddd-0000-4000-8000-0000000000f1', '6 days 23 hours'),
+  (5, '00000000-0000-4000-8000-0000000000bb', null, '1 hour')
+) as x (n, u, d, age);
+create temp table before_feedback as select * from public.scans;
+create function t.fb(n text, device text, fb text default 'wrong', sug text default null) returns boolean language sql as $$
+  select public.set_anon_feedback(('fbfbfbfb-0000-4000-8000-00000000000' || n)::uuid, ('dddddddd-0000-4000-8000-0000000000' || device)::uuid, fb, sug)
+$$;
+select t.visitor();
+select t.is(t.fb('1', 'f1', 'wrong', '555'), true, 'feedback: visitor can mark their own scan');
+select t.is(t.fb('4', 'f1', 'right'), true, 'feedback: still works just inside 7 days');
+select t.is(t.fb('3', 'f1'), false, 'feedback: refused after 7 days');
+select t.is(t.fb('2', 'f1'), false, 'feedback: wrong device answers false');
+select t.is(t.fb('9', 'f1'), false, 'feedback: no such scan answers exactly the same');
+select t.is(t.fb('5', 'f1'), false, 'feedback: a signed-in person''s scan cannot be touched');
+select t.throws($$select t.fb('1', 'f1', null)$$, '22023', 'feedback: null is refused');
+select t.throws($$select t.fb('1', 'f1', 'great')$$, '22023', 'feedback: unknown value is refused');
+select t.throws($$select t.fb('1', 'f1', 'wrong', '<b>')$$, '22023', 'feedback: bad suggestion is refused');
+select t.throws($$select public.set_anon_feedback('fbfbfbfb-0000-4000-8000-000000000005', null, 'wrong')$$, '22023', 'feedback: a device number is required');
+reset role;
+select t.is((select string_agg(right(id::text, 1) || feedback || coalesce(suggested_class_id, ''), ',' order by id) from public.scans
+  where id::text like 'fbfb%' and feedback is not null), '1wrong555,4right', 'feedback: exactly the two allowed scans changed');
+select t.is((select count(*) from public.scans s join before_feedback b using (id)
+  where to_jsonb(s) - 'feedback' - 'suggested_class_id' <> to_jsonb(b) - 'feedback' - 'suggested_class_id'), 0::bigint, 'feedback: no other column changed');
+truncate private.rate_limits;
+select t.visitor();
+select t.fb('9', 'f1') from generate_series(1, 30);
+select t.throws($$select t.fb('1', 'f1')$$, 'PT429', 'feedback: wrong guesses count, try 31 in an hour is refused');
+select t.is(t.fb('2', 'f2'), true, 'feedback: another device is not affected');
+reset role;
+update private.rate_limits set hits = 1000 where bucket = 'feedback-anon/hour';
+select t.visitor();
+select t.throws($$select t.fb('1', 'f3')$$, 'PT429', 'feedback: all visitors together have an hourly ceiling');
+reset role;
+update private.rate_limits set hits = case bucket when 'feedback-anon/day' then 5000 else 0 end;
+select t.visitor();
+select t.throws($$select t.fb('1', 'f3')$$, 'PT429', 'feedback: and a daily ceiling');
+reset role;
+
 -- ---- admin functions ------------------------------------------------------------------
 create temp table admin_calls (call text);
 insert into admin_calls values ('admin_overview()'), ('admin_signups_by_day(7)'), ('admin_top_species()'), ('admin_recent_users()'), ('admin_most_wrong()');
@@ -277,7 +323,7 @@ select t.is((select string_agg(c.relname, ',') from pg_class c where c.relnamesp
 select t.is((select string_agg(p.proname, ',') from pg_proc p where p.pronamespace in ('public'::regnamespace, 'private'::regnamespace)
   and not coalesce(p.proconfig @> array['search_path=""'], false)), null, 'every function has an empty search_path');
 select t.is((select string_agg(p.proname, ',' order by p.proname) from pg_proc p where p.pronamespace in ('public'::regnamespace, 'private'::regnamespace)
-  and has_function_privilege('anon', p.oid, 'execute')), 'ping,record_scan', 'visitors can call ping and record_scan, nothing else');
+  and has_function_privilege('anon', p.oid, 'execute')), 'ping,record_scan,set_anon_feedback', 'visitors can call ping, record_scan and set_anon_feedback, nothing else');
 select t.is((select string_agg(p.proname, ',' order by p.proname) from pg_proc p where p.pronamespace = 'private'::regnamespace
   and has_function_privilege('authenticated', p.oid, 'execute')), null, 'signed-in users cannot call private functions');
 select t.is((select string_agg(distinct table_name || '.' || privilege_type, ',') from information_schema.role_table_grants
