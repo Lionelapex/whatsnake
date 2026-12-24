@@ -9,13 +9,46 @@ WhatSnake is a free, open source web app for Africa. You take a photo of a snake
 >
 > **If someone was bitten, get to a hospital with an emergency unit now**, even if they feel fine. Do not wait for the app or for an answer on this page. The [bite help](https://lionelapex.github.io/whatsnake/#/help) in the app has first aid steps and emergency numbers.
 
-| Start | Result | Snake page |
-|---|---|---|
-| <img src="docs/images/home.webp" width="240" alt="The start screen, with buttons to take or upload a photo"> | <img src="docs/images/result.webp" width="240" alt="A result with a red warning that the snake could be a puff adder"> | <img src="docs/images/snake.webp" width="240" alt="The puff adder page, marked as deadly"> |
+<p align="center">
+  <img src="docs/images/home.webp" width="230" alt="The start screen, with buttons to take or upload a photo">
+  <img src="docs/images/result.webp" width="230" alt="A result with a red warning that the snake could be a puff adder">
+  <img src="docs/images/snake.webp" width="230" alt="The puff adder page, marked as deadly">
+</p>
 
-<sub>Puff adder photos, cropped: result screen by [iNaturalist observer 2408765](https://www.inaturalist.org/photos/58554889), snake page by [YvettevWijk](https://www.inaturalist.org/photos/94742917). Both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).</sub>
+## Table of contents
 
-**On this page:** [What it does](#what-it-does) · [How good it is](#how-good-it-is-right-now) · [Set it up](#set-it-up-on-your-computer) · [Test it](#test-your-copy) · [Change it](#change-something-and-send-it-in) · [Folders](#where-things-are) · [Report a mistake](#report-a-mistake) · [Licences](#credits-and-licences)
+**About the app**
+
+- [What it does](#what-it-does)
+- [A tour in pictures](#a-tour-in-pictures)
+- [How it works, in short](#how-it-works-in-short)
+- [How good it is right now](#how-good-it-is-right-now)
+
+**Run it yourself**
+
+- [Set it up on your computer](#set-it-up-on-your-computer)
+  - [Step 1: Install Git and Node.js](#step-1-install-git-and-nodejs)
+  - [Step 2: Get the code](#step-2-get-the-code)
+  - [Step 3: Install the parts it needs](#step-3-install-the-parts-it-needs)
+  - [Step 4: Start the app](#step-4-start-the-app)
+  - [Step 5: See it at phone size](#step-5-see-it-at-phone-size)
+  - [If something goes wrong](#if-something-goes-wrong)
+- [Test your copy](#test-your-copy)
+- [All the commands](#all-the-commands)
+- [Put your own copy online for free](#put-your-own-copy-online-for-free)
+
+**Take part**
+
+- [Change something and send it in](#change-something-and-send-it-in)
+- [Report a mistake](#report-a-mistake)
+
+**Look inside**
+
+- [Where things are](#where-things-are)
+- [What it is built with](#what-it-is-built-with)
+- [All the guides](#all-the-guides)
+- [Common questions](#common-questions)
+- [Credits and licences](#credits-and-licences)
 
 ## What it does
 
@@ -26,6 +59,49 @@ The model runs on the phone itself. It is a download of about 35 MB, which happe
 If a dangerous snake is a real possibility, the app shows a red warning first, even when a harmless snake has a higher percentage. Bite help is always open, without an account.
 
 The person who runs a copy of the app can connect it to online storage. People are then asked to agree before their first check, and the photos they check are saved to help train the next model. A copy that you run on your own computer has no storage connected, so your photos stay with you.
+
+## A tour in pictures
+
+**1. Frame the snake.** Take a photo or upload one. Then drag and zoom until the snake fills most of the square.
+
+**2. Read the answer.** A red warning comes first when a dangerous snake is a real possibility. Below it you see the best matches with their percentages, and buttons for a snake remover and for bite help.
+
+<p>
+  <img src="docs/images/frame.webp" width="230" alt="The screen where you move and zoom the photo">
+  <img src="docs/images/options.webp" width="230" alt="Puff adder 53%, berg adder 18% and red adder 11%">
+</p>
+
+**3. Look up any snake.** Search by name, or show only the dangerous ones. Each page says what to look for, where the snake lives and what a bite can do.
+
+**4. Get help after a bite.** Choose your country to see who to call. The first aid steps are on the same page. It works without an account and without signal once the app is on your phone.
+
+**5. Find your earlier checks.** The last 20 are kept on your phone.
+
+<p>
+  <img src="docs/images/snakes.webp" width="230" alt="The list of snakes with pictures and danger labels">
+  <img src="docs/images/bite-help.webp" width="230" alt="The bite help page, which starts with: get to a hospital now">
+  <img src="docs/images/my-checks.webp" width="230" alt="The My checks page with one saved check">
+</p>
+
+The photographers are listed under [Credits and licences](#credits-and-licences).
+
+## How it works, in short
+
+```mermaid
+flowchart LR
+    A[Photo] --> B[You frame<br/>the snake]
+    B --> C[The model on your phone<br/>gives percentages]
+    C --> D{Could it be<br/>dangerous?}
+    D -- Yes --> E[Red warning first]
+    D -- No --> F[Best match,<br/>or not sure]
+```
+
+1. You take or upload a photo, and frame the snake in a square.
+2. The model on your phone compares it with 212 kinds: 194 snakes, "a snake not on our list" and 17 other groups.
+3. The app adds up the percentages of all the dangerous snakes. If they come to 6% or more, it shows the red warning first.
+4. You see the best matches, and you can compare them with your photo.
+
+**[docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) explains every step in plain words, with pictures and an example.**
 
 ## How good it is right now
 
@@ -152,6 +228,29 @@ To look at the finished app, run the next command after a build. Then open the a
 npm run preview
 ```
 
+## All the commands
+
+Run these inside the `whatsnake` folder.
+
+| Command | What it does |
+|---|---|
+| `npm ci` | Installs the parts that the app needs |
+| `npm run dev` | Starts the app on your computer |
+| `npx vite --host` | Starts it so that a phone on the same Wi-Fi can open it |
+| `npm run typecheck` | Looks for mistakes in the code without running it |
+| `npm test` | Runs the tests |
+| `npm run build` | Builds the finished app in the folder `dist` |
+| `npm run preview` | Shows the finished app after a build |
+
+## Put your own copy online for free
+
+1. Fork the project, as explained in [CONTRIBUTING.md](CONTRIBUTING.md#1-make-your-own-copy).
+2. In your fork, open **Settings**, then **Pages**, and set **Source** to **GitHub Actions**.
+3. Open the **Actions** tab and allow workflows if GitHub asks.
+4. Choose **Test and publish**, then **Run workflow**. When it is done, the address of your copy is on the **Pages** screen.
+
+Read the licence of the model below first. It does not allow commercial use.
+
 ## Change something and send it in
 
 Everyone is welcome to suggest a change, also if it is your first one ever. You work in your own copy, so you cannot break the real app. In short:
@@ -170,6 +269,17 @@ You can also help without writing code:
 - **Medical reviewers:** please review [data/safety.json](data/safety.json) and check the phone numbers.
 - **Photos:** see [docs/COLLECT-PHOTOS.md](docs/COLLECT-PHOTOS.md). Do not add other people's photos without their permission.
 
+## Report a mistake
+
+You need a free GitHub account for this. [Open a new issue](https://github.com/Lionelapex/whatsnake/issues/new/choose) and pick the form that fits:
+
+- **The app named the wrong snake**, if a photo got the wrong answer.
+- **Wrong information**, if a fact, danger level, first aid step or phone number is wrong. Please add a source.
+- **Something is broken**, if a button or page does not work.
+- **Idea**, if you know how to make the app better.
+
+Issues are public. Leave out your address, phone number and exact location. Never use an issue to ask for help with a bite or with a snake that is in front of you, because nobody may read it in time.
+
 ## Where things are
 
 | Folder or file | What is in it |
@@ -183,33 +293,46 @@ You can also help without writing code:
 | `docs/` | Longer guides |
 | `.github/` | The automatic checks, and the forms for issues and pull requests |
 
-More guides:
+## What it is built with
 
+You do not need to know these to use or run the app.
+
+| Tool | What it does here |
+|---|---|
+| [React](https://react.dev/) | Draws the pages |
+| [TypeScript](https://www.typescriptlang.org/) | The language of the app. It catches many mistakes early |
+| [Vite](https://vite.dev/) | Runs the app while you work on it, and builds the finished version |
+| [ONNX Runtime Web](https://onnxruntime.ai/) | Runs the model inside the browser |
+| [Vitest](https://vitest.dev/) | Runs the tests |
+| [PyTorch](https://pytorch.org/) | Trains the model. Only used in `ml/` |
+| [Supabase](https://supabase.com/) | Optional online storage and sign-in |
+| GitHub Actions and Pages | Test the app and put it online |
+
+## All the guides
+
+- [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md): what happens to a photo, step by step.
+- [CONTRIBUTING.md](CONTRIBUTING.md): how to send in a change, step by step.
 - [docs/TRAINING.md](docs/TRAINING.md): how the model learns, in plain words.
 - [ml/README.md](ml/README.md): how to train it yourself.
 - [docs/SOURCES.md](docs/SOURCES.md): where the snake and safety facts come from, and what nobody has checked yet.
 - [docs/SETUP-SUPABASE.md](docs/SETUP-SUPABASE.md): how to connect photo storage, sign-in and the admin page. This is optional.
 - [docs/GITHUB-RULES.md](docs/GITHUB-RULES.md): how the owner protects the app on GitHub.
 
-## Report a mistake
+## Common questions
 
-You need a free GitHub account for this. [Open a new issue](https://github.com/Lionelapex/whatsnake/issues/new/choose) and pick the form that fits:
+**Is it free?** Yes. The app is free and the code is open.
 
-- **The app named the wrong snake**, if a photo got the wrong answer.
-- **Wrong information**, if a fact, danger level, first aid step or phone number is wrong. Please add a source.
-- **Something is broken**, if a button or page does not work.
-- **Idea**, if you know how to make the app better.
+**Do I need an app store?** No. Open the address in your browser. To add it to your home screen, open the browser menu and choose **Install app** or **Add to Home screen**.
 
-Issues are public. Leave out your address, phone number and exact location. Never use an issue to ask for help with a bite or with a snake that is in front of you, because nobody may read it in time.
+**Does it work without signal?** Yes, after the model has been downloaded once. The bite help also stays on your phone.
 
-## Put your own copy online for free
+**There was no red warning. Is the snake safe?** No. The app misses some dangerous snakes. Keep away from every snake, and call a snake remover.
 
-1. Fork the project, as explained in [CONTRIBUTING.md](CONTRIBUTING.md#1-make-your-own-copy).
-2. In your fork, open **Settings**, then **Pages**, and set **Source** to **GitHub Actions**.
-3. Open the **Actions** tab and allow workflows if GitHub asks.
-4. Choose **Test and publish**, then **Run workflow**. When it is done, the address of your copy is on the **Pages** screen.
+**Why does it warn about harmless snakes?** On purpose. The app warns early, because missing a dangerous snake is worse than a false alarm.
 
-Read the licence of the model below first. It does not allow commercial use.
+**Can it name every snake in Africa?** No. It can name 194, and some dangerous ones are missing.
+
+**Can I break the real app if I change the code?** No. You work in your own copy. The owner decides what goes into the app.
 
 ## Credits and licences
 
@@ -217,3 +340,17 @@ Read the licence of the model below first. It does not allow commercial use.
 - **Model (`public/model/model.onnx`):** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), so not for commercial use. Most of the photos it learned from only allow non-commercial use.
 - **Snake pictures:** CC BY 4.0 or CC0 1.0. Each photographer is credited in the app and in [data/reference-photos.json](data/reference-photos.json), with a link to the original.
 - **Training photos and starting model:** iNaturalist, Open Images and the Birder project. The details are in [ml/README.md](ml/README.md#licences).
+
+**Photos in the pictures on this page.** All are cropped, and come from iNaturalist.
+
+- Puff adder in the check: [observer 2408765](https://www.inaturalist.org/photos/58554889), CC BY 4.0.
+- Puff adder page and comparison: [YvettevWijk](https://www.inaturalist.org/photos/94742917), CC BY 4.0.
+- Berg adder: [Robert Taylor](https://www.inaturalist.org/photos/30313186), CC BY 4.0.
+- Red adder: [Marius Burger](https://www.inaturalist.org/photos/87575085), CC0 1.0.
+- African brown water snake: [Marius Burger](https://www.inaturalist.org/photos/578770754), CC0 1.0.
+- African house snake: [Sara Navarro](https://www.inaturalist.org/photos/643119410), CC BY 4.0.
+- Algerian false smooth snake: [Bastien Le Mort](https://www.inaturalist.org/photos/487122888), CC BY 4.0.
+- Algerian whip snake: [Mourad Harzallah](https://www.inaturalist.org/photos/224194980), CC BY 4.0.
+- Anchieta's cobra: [Pål A. Olsvik](https://www.inaturalist.org/photos/237445766), CC BY 4.0.
+
+The licence texts are at [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
