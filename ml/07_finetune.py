@@ -5,7 +5,7 @@ from common import *; from metrics import basic,fit_T,nll
 import torch.nn as nn,torch.nn.functional as F
 a=argparse.ArgumentParser(); a.add_argument('W');a.add_argument('B');a.add_argument('S',type=int);a.add_argument('E',type=float);a.add_argument('out')
 a.add_argument('--freeze',type=int,default=0);a.add_argument('--lr',type=float,default=1e-4);a.add_argument('--decay',type=float,default=.75);a.add_argument('--bs',type=int,default=48)
-a.add_argument('--teacher');a.add_argument('--head');a.add_argument('--init');a.add_argument('--threads',type=int,default=3);a.add_argument('--device',default='auto',help='auto, cpu, cuda (also what ROCm builds of PyTorch use) or mps');a.add_argument('--workers',type=int,default=1);a.add_argument('--smooth',type=float,default=.05);a.add_argument('--eval-size',type=int);a.add_argument('--smin',type=float,default=.35)
+a.add_argument('--teacher');a.add_argument('--head');a.add_argument('--init');a.add_argument('--threads',type=int,default=3);a.add_argument('--device',default='auto',help='auto, cpu, cuda (also what ROCm builds of PyTorch use) or mps');a.add_argument('--workers',type=int,default=1);a.add_argument('--save',type=int,default=600,help='save a checkpoint every this many steps');a.add_argument('--smooth',type=float,default=.05);a.add_argument('--eval-size',type=int);a.add_argument('--smin',type=float,default=.35)
 class Net(nn.Module):
     def __init__(s,b,n): super().__init__(); s.b=b; s.head=nn.Linear(b.embedding_size,n)
     def forward(s,x): return s.head(s.b.embedding(x))
@@ -73,7 +73,7 @@ if __name__=='__main__':
         with torch.no_grad():
             for p,q in zip(ema.parameters(),net.parameters()): p.lerp_(q,1-dk)
         if step%50==0: print(step,N,round(np.mean(L[-50:]),3),f'{50*a.bs/(time.time()-t):.1f} img/s',flush=True); t=time.time()
-        if step%600==0 or step==N:
+        if step%a.save==0 or step==N:
             torch.save({'net':net.state_dict(),'ema':ema.state_dict(),'opt':o.state_dict(),'step':step,'args':vars(a)},ck+'.t'); os.replace(ck+'.t',ck)
         if step%1200==0 or step==N:
             z,yy=evaluate(ema,f,S2,dev); TT=fit_T(z,yy); m=basic(z/TT,yy); print('VAL',step,'T',round(TT,2),'nll',round(nll(z,yy,TT),4),{k:round(float(v),4) for k,v in m.items()},flush=True); mode(); t=time.time()
