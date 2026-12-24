@@ -91,7 +91,7 @@ All the commands below must run inside this folder. If you open a new terminal l
 
 ### Step 3: Install the parts it needs
 
-The app uses code that other people wrote. This command downloads it into a folder called `node_modules`. It can take a few minutes.
+The app uses code that other people wrote. This command downloads it into a folder called `node_modules`. It can take a few minutes. Lines that start with `npm warn` or `npm notice` are normal.
 
 ```bash
 npm ci
