@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { getLabels } from '../lib/classifier'
 import { getSpecies, isDangerous, photoOf, searchSpecies } from '../lib/data'
 import { BittenLink, Page, TopBar } from '../ui'
+import { LearnLink } from './Learn'
 import { Credit, SpeciesDetails, SpeciesTile } from './SpeciesDetails'
 
 export function Snakes() {
@@ -12,6 +13,7 @@ export function Snakes() {
     <Page at="snakes">
       <div className="pad stack">
         <h1>Snakes</h1>
+        <LearnLink />
         <label className="field">Search by name
           <input type="search" value={query} placeholder="Try mamba or pofadder" onChange={(e) => setQuery(e.target.value)} />
         </label>

@@ -3,6 +3,7 @@ import { APP_NAME, FREE_CHECKS } from '../config'
 import type { AppState } from '../App'
 import { go } from '../router'
 import { Icon, Page } from '../ui'
+import { LearnLink } from './Learn'
 
 const BODY = 'M430 60C300 10 250 120 330 170S400 300 250 290 20 250-30 350'
 
@@ -40,6 +41,7 @@ export function Home({ app }: { app: AppState }) {
               ? `${app.checksLeft} of ${FREE_CHECKS} checks left before you sign in. Works for other animals too.`
               : 'Sign in, free, to keep checking photos.'}
         </p>
+        <LearnLink />
       </div>
     </Page>
   )

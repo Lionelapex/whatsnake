@@ -10,6 +10,7 @@ const PATHS = {
   book: <><path d="M5 4h13v16H7a2 2 0 0 1-2-2z" /><path d="M9 8h5" /></>,
   aid: <path d="M9 4h6v5h5v6h-5v5H9v-5H4V9h5z" />,
   back: <path d="M15 5l-7 7 7 7" />,
+  out: <path d="M9 5H5v14h14v-4M13 4h7v7M20 4l-9 9" />,
   down: <path d="M12 4v15M5 12l7 7 7-7" />,
   close: <path d="M6 6l12 12M18 6L6 18" />,
   torch: <path d="M13 3L6 13h5l-1 8 8-11h-6z" />,

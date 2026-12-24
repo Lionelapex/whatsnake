@@ -10,6 +10,7 @@ import { askForPlace, phonePlace, placeInJpeg, type Place } from './lib/place'
 import { go, useRoute } from './router'
 import { Camera } from './screens/Camera'
 import { Help } from './screens/Help'
+import { Learn } from './screens/Learn'
 import { Home } from './screens/Home'
 import { Me } from './screens/Me'
 import { Result } from './screens/Result'
@@ -166,7 +167,7 @@ export function App() {
     [photo, lastPhoto, signedIn, isAdmin, checksLeft, review, check],
   )
 
-  const open = ['help', 'snakes', 'terms'].includes(page)
+  const open = ['help', 'snakes', 'terms', 'learn'].includes(page)
   if (!agreed && !open) return <Welcome onAgree={() => { agree(); setAgreed(true); askForPlace() }} />
 
   const screen = () => {
@@ -177,6 +178,7 @@ export function App() {
       case 'snakes': return arg ? <SpeciesPage id={arg} /> : <Snakes />
       case 'help': return <Help section={arg} />
       case 'me': return <Me app={app} />
+      case 'learn': return <Learn />
       case 'terms': return <Terms />
       case 'signin': return <SignIn limit={arg === 'limit'} />
       case 'admin': return <Suspense fallback={null}><Admin allowed={isAdmin} /></Suspense>

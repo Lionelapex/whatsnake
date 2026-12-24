@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import safetyJson from '../../data/safety.json'
 import { COUNTRIES, guessCountry } from '../lib/countries'
 import { Icon, Page } from '../ui'
+import { LearnLink } from './Learn'
 
 interface Contact { name: string; phone: string | null; url?: string | null; country: string; kind: 'poison' | 'ambulance' | 'remover'; note?: string | null; source: string; checked: string }
 const safety = safetyJson as unknown as {
@@ -71,6 +72,7 @@ export function Help({ section }: { section?: string }) {
           {removers.map((c) => <ContactLine key={c.name + c.phone} c={c} />)}
           {country && !removers.length && <p>We have no checked remover number for this country yet. Ask in a local snake group.</p>}
         </section>
+        <section className="stack"><h2>Before it happens</h2><p>A first aid course teaches you what to do if someone is bitten.</p><LearnLink /></section>
         <details><summary>Where this advice comes from</summary>
           {checked && <p>These numbers were looked up from the pages below on {checked}. If one does not work, use the next one.</p>}
           <ul>{[...new Set([...safety.sources, ...here.map((c) => c.source)])].map((u) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{u.replace(/^https?:\/\/(www\.)?/, '')}</a></li>)}</ul>
