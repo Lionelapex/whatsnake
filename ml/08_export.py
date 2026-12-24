@@ -28,7 +28,7 @@ def export(net,S,out):
     for n in m.graph.node: del n.metadata_props[:]; n.doc_string=''
     del m.graph.value_info[:]; onnx.checker.check_model(m); onnx.save(m,out); os.remove(tmp); print(out,os.path.getsize(out)/1e6,'MB')
 if __name__=='__main__':
-    W,B,S,ck,out=sys.argv[1:6]; net=ft.Net(backbone(B,W),len(CLASSES))
+    W,B,S,ck,out=sys.argv[1:6]; net=ft.Net(backbone(B,W,size=int(S)),len(CLASSES))
     if ck.startswith('head_'): h=torch.load(f'{W}/{ck}'); net.head.weight.data.copy_(h['weight']); net.head.bias.data.copy_(h['bias'])
     else: net.load_state_dict(torch.load(f'{W}/{ck}.pt')['ema'])
     export(net,int(S),out)

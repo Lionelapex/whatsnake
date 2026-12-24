@@ -12,10 +12,12 @@ def centre(im,s):
 def tens(im):
     x=torch.from_numpy(np.asarray(im).copy()).permute(2,0,1).float()/255
     return (x-torch.tensor(MEAN)[:,None,None])/torch.tensor(STD)[:,None,None]
-def backbone(name,W,weights=True):
+def backbone(name,W,weights=True,size=None):
     """name: a birder model name; its iNat21 checkpoint is expected in W/weights/<name>.pt"""
     import birder
-    n,_=birder.load_pretrained_model(name,dst=f'{W}/weights/{name}.pt',inference=False); n.reset_classifier(0); return n
+    n,_=birder.load_pretrained_model(name,dst=f'{W}/weights/{name}.pt',inference=False); n.reset_classifier(0)
+    if size and size!=n.size[0]: n.adjust_size((size,size))   # train or run at another picture size than the starting model
+    return n
 class Eval(torch.utils.data.Dataset):
     def __init__(s,paths,size): s.p=list(paths); s.s=size
     def __len__(s): return len(s.p)

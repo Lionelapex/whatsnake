@@ -5,7 +5,7 @@ import sys,importlib
 from common import *; from metrics import basic,fit_T,nll
 ft=importlib.import_module('07_finetune'); W,B,S,ck,hd,out=sys.argv[1:7]; S=int(S); torch.set_num_threads(3)
 if __name__=='__main__':
-    f=table(W); net=ft.Net(backbone(B,W),len(CLASSES)); h=torch.load(f'{W}/{hd}')
+    f=table(W); net=ft.Net(backbone(B,W,size=S),len(CLASSES)); h=torch.load(f'{W}/{hd}')
     if 'ema' in h:
         q=h['ema']; k=len(q['head.bias']); e=net.head.state_dict()
         for n in('weight','bias'): e[n][:k]=q['head.'+n]; e[n][k:]=q['head.'+n].mean(0); q['head.'+n]=e[n]

@@ -33,7 +33,7 @@ def evaluate(net,f,S,dev,split='val'):
     return np.concatenate(Z),g.y.to_numpy()
 if __name__=='__main__':
     a=a.parse_args(); torch.set_num_threads(a.threads); torch.manual_seed(1); random.seed(1); W=a.W; f=table(W); tr=f[f.split=='train'].reset_index(drop=True); dev=a.device if a.device!='auto' else 'cuda' if torch.cuda.is_available() else 'mps' if torch.backends.mps.is_available() else 'cpu'; print('device',dev); S2=a.eval_size or a.S
-    net=Net(backbone(a.B,W),len(CLASSES)); 
+    net=Net(backbone(a.B,W,size=a.S),len(CLASSES)); 
     if a.init:   # new classes sit at the end of classes.json: keep the old answers, start the new ones from the average
         q=torch.load(f'{W}/{a.init}.pt',map_location='cpu')['ema']; k=len(q['head.bias']); h=net.head.state_dict()
         for n in('weight','bias'): h[n][:k]=q['head.'+n]; h[n][k:]=q['head.'+n].mean(0); q['head.'+n]=h[n]
