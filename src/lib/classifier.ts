@@ -11,6 +11,9 @@ export interface Labels {
   metrics: Record<string, unknown>
 }
 
+/** This copy of the app was published before its recognition model was added. */
+export class NoModelError extends Error {}
+
 const base = import.meta.env.BASE_URL
 let labelsPromise: Promise<Labels> | null = null
 let worker: Worker | null = null
@@ -21,6 +24,7 @@ const progressListeners = new Set<(share: number) => void>()
 export function getLabels(): Promise<Labels> {
   labelsPromise ??= fetch(`${base}model/labels.json`)
     .then((r) => {
+      if (r.status === 404) throw new NoModelError()
       if (!r.ok) throw new Error('Could not load the species list')
       return r.json() as Promise<Labels>
     })

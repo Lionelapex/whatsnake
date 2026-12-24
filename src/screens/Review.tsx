@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import type { AppState } from '../App'
-import { onModelProgress } from '../lib/classifier'
+import { NoModelError, onModelProgress } from '../lib/classifier'
 import { go } from '../router'
 import { Icon, TopBar } from '../ui'
 
@@ -62,10 +62,12 @@ export function Review({ app }: { app: AppState }) {
     draw(c, Math.min(OUT, Math.max(64, Math.round(Math.min(w, h) / view.z))))
     try {
       await app.check(c)
-    } catch {
+    } catch (e) {
       setBusy(false)
       setProgress(null)
-      setError(navigator.onLine
+      setError(e instanceof NoModelError
+        ? 'The snake checker is still being built, so photos cannot be checked yet. Ask a snake remover, and keep your distance.'
+        : navigator.onLine
         ? 'The photo could not be checked. Try again.'
         : 'You have no signal, and the checker has not been saved on this phone yet. Connect once, then it works without signal.')
     }
