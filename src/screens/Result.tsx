@@ -107,6 +107,8 @@ export function Result({ app, id }: { app: AppState; id: string }) {
           </div>
         )}
 
+        {STILL_LEARNING && <p className="notice"><strong>Test version.</strong> {APP_NAME} is still learning and can be wrong, even about dangerous snakes.</p>}
+
         {(!top || v.certainty === 'unsure') && <a className="btn yellow" href="#/camera"><Icon name="camera" />Try another photo</a>}
 
         {top && (
@@ -145,7 +147,7 @@ export function Result({ app, id }: { app: AppState; id: string }) {
 
         <section className="stack">
           <h2>Get a second opinion</h2>
-          <p>This is a computer's guess from one photo{STILL_LEARNING && `, and ${APP_NAME} is still learning`}. Ask a snake group or a remover to confirm it.</p>
+          <p>This is a computer's guess from one photo. Ask a snake group or a remover to confirm it.</p>
           <button type="button" className="btn outline" onClick={share}><Icon name="share" />Share photo and result</button>
           {shared && <p role="status">{shared}</p>}
         </section>

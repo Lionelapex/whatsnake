@@ -45,7 +45,7 @@ export function Home({ app }: { app: AppState }) {
               ? `${app.checksLeft} of ${FREE_CHECKS} checks left before you sign in. Works for other animals too.`
               : 'Sign in, free, to keep checking photos.'}
         </p>
-        {!noModel && STILL_LEARNING && <p className="notice">{APP_NAME} is still learning, so it can be wrong. We keep training it to get better.</p>}
+        {!noModel && STILL_LEARNING && <p className="notice"><strong>Test version.</strong> {APP_NAME} is still learning and can be wrong, even about dangerous snakes. Never use it to decide if a snake is safe.</p>}
         <LearnLink />
       </div>
     </Page>

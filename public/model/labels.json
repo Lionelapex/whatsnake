@@ -1,0 +1,3530 @@
+{
+ "version": "2026.12.24-2",
+ "created": "2026-12-24",
+ "input": {
+  "size": 256,
+  "mean": [
+   0.5191,
+   0.5306,
+   0.4877
+  ],
+  "std": [
+   0.2316,
+   0.2304,
+   0.2588
+  ],
+  "layout": "NCHW",
+  "color": "RGB",
+  "range": "rgb/255 then (x-mean)/std",
+  "resize": "centre square crop (side = shorter side, no extra margin), then smooth (antialiased) bilinear resize to size x size"
+ },
+ "temperature": 0.98,
+ "usage": "probabilities = softmax(logits / temperature)",
+ "thresholds": {
+  "confident": 0.84,
+  "likely": 0.45,
+  "danger": 0.06
+ },
+ "dangerRule": "red warning when the top class is a deadly/dangerous species OR the summed probability of all deadly+dangerous species >= thresholds.danger",
+ "dangerIds": [
+  "30851",
+  "30358",
+  "30487",
+  "111451",
+  "30820",
+  "30488",
+  "30405",
+  "30863",
+  "95802",
+  "28334",
+  "116525",
+  "32152",
+  "30810",
+  "30652",
+  "797733",
+  "116496",
+  "106446",
+  "30857",
+  "30411",
+  "30822",
+  "30476",
+  "30477",
+  "30853",
+  "30464",
+  "30858",
+  "96895",
+  "116531",
+  "95803",
+  "28338",
+  "30877",
+  "30815",
+  "30479",
+  "30855",
+  "30408",
+  "28333",
+  "31039",
+  "30489",
+  "99688",
+  "95801",
+  "30461",
+  "29449",
+  "797722",
+  "114036",
+  "30882",
+  "99744",
+  "30859",
+  "30481",
+  "27722",
+  "30658",
+  "29871",
+  "1714705",
+  "30407",
+  "31088",
+  "82807",
+  "29450",
+  "30880",
+  "797732",
+  "28780",
+  "30486",
+  "145965",
+  "29455",
+  "99689",
+  "30921",
+  "30861",
+  "1250149",
+  "30823",
+  "94805",
+  "30654",
+  "30883",
+  "95800",
+  "30878",
+  "797731",
+  "35164",
+  "30662",
+  "116505",
+  "30456",
+  "31037",
+  "30819",
+  "31085"
+ ],
+ "classes": [
+  {
+   "id": "30851",
+   "scientificName": "Bitis arietans"
+  },
+  {
+   "id": "30358",
+   "scientificName": "Dispholidus typus"
+  },
+  {
+   "id": "30326",
+   "scientificName": "Duberria lutrix"
+  },
+  {
+   "id": "28948",
+   "scientificName": "Pseudaspis cana"
+  },
+  {
+   "id": "82808",
+   "scientificName": "Crotaphopeltis hotamboeia"
+  },
+  {
+   "id": "539396",
+   "scientificName": "Boaedon capensis"
+  },
+  {
+   "id": "29073",
+   "scientificName": "Philothamnus semivariegatus"
+  },
+  {
+   "id": "28954",
+   "scientificName": "Psammophylax rhombeatus"
+  },
+  {
+   "id": "29536",
+   "scientificName": "Lycodonomorphus rufulus"
+  },
+  {
+   "id": "30487",
+   "scientificName": "Naja nivea"
+  },
+  {
+   "id": "26717",
+   "scientificName": "Dasypeltis scabra"
+  },
+  {
+   "id": "111451",
+   "scientificName": "Python natalensis"
+  },
+  {
+   "id": "30820",
+   "scientificName": "Causus rhombeatus"
+  },
+  {
+   "id": "28963",
+   "scientificName": "Psammophis subtaeniatus"
+  },
+  {
+   "id": "1649495",
+   "scientificName": "Elaiophis inornatus"
+  },
+  {
+   "id": "28985",
+   "scientificName": "Psammophis crucifer"
+  },
+  {
+   "id": "26376",
+   "scientificName": "Aparallactus capensis"
+  },
+  {
+   "id": "30488",
+   "scientificName": "Naja mossambica"
+  },
+  {
+   "id": "797739",
+   "scientificName": "Philothamnus occidentalis"
+  },
+  {
+   "id": "28976",
+   "scientificName": "Psammophis notostictus"
+  },
+  {
+   "id": "30405",
+   "scientificName": "Dendroaspis polylepis"
+  },
+  {
+   "id": "30863",
+   "scientificName": "Bitis atropos"
+  },
+  {
+   "id": "95802",
+   "scientificName": "Bitis caudalis"
+  },
+  {
+   "id": "559131",
+   "scientificName": "Sanzinia madagascariensis"
+  },
+  {
+   "id": "28334",
+   "scientificName": "Thelotornis capensis"
+  },
+  {
+   "id": "29508",
+   "scientificName": "Lycophidion capense"
+  },
+  {
+   "id": "116525",
+   "scientificName": "Homoroselaps lacteus"
+  },
+  {
+   "id": "29084",
+   "scientificName": "Philothamnus hoplogaster"
+  },
+  {
+   "id": "29080",
+   "scientificName": "Philothamnus natalensis"
+  },
+  {
+   "id": "29456",
+   "scientificName": "Madagascarophis colubrinus"
+  },
+  {
+   "id": "56629",
+   "scientificName": "Psammophis mossambicus"
+  },
+  {
+   "id": "28960",
+   "scientificName": "Psammophis brevirostris"
+  },
+  {
+   "id": "32152",
+   "scientificName": "Python sebae"
+  },
+  {
+   "id": "29744",
+   "scientificName": "Leioheterodon madagascariensis"
+  },
+  {
+   "id": "32696",
+   "scientificName": "Afrotyphlops bibronii"
+  },
+  {
+   "id": "30810",
+   "scientificName": "Cerastes cerastes"
+  },
+  {
+   "id": "32735",
+   "scientificName": "Rhinotyphlops lalandei"
+  },
+  {
+   "id": "30652",
+   "scientificName": "Hemachatus haemachatus"
+  },
+  {
+   "id": "797733",
+   "scientificName": "Naja subfulva"
+  },
+  {
+   "id": "116496",
+   "scientificName": "Atractaspis bibronii"
+  },
+  {
+   "id": "28981",
+   "scientificName": "Psammophis leightoni"
+  },
+  {
+   "id": "28964",
+   "scientificName": "Psammophis orientalis"
+  },
+  {
+   "id": "106446",
+   "scientificName": "Naja annulifera"
+  },
+  {
+   "id": "28447",
+   "scientificName": "Telescopus semiannulatus"
+  },
+  {
+   "id": "28966",
+   "scientificName": "Psammophis schokari"
+  },
+  {
+   "id": "29368",
+   "scientificName": "Mimophis mahfalensis"
+  },
+  {
+   "id": "73821",
+   "scientificName": "Hemorrhois hippocrepis"
+  },
+  {
+   "id": "539226",
+   "scientificName": "Afrotyphlops schlegelii"
+  },
+  {
+   "id": "30857",
+   "scientificName": "Bitis peringueyi"
+  },
+  {
+   "id": "30411",
+   "scientificName": "Dendroaspis angusticeps"
+  },
+  {
+   "id": "29764",
+   "scientificName": "Lamprophis aurora"
+  },
+  {
+   "id": "29351",
+   "scientificName": "Natrix maura"
+  },
+  {
+   "id": "30822",
+   "scientificName": "Causus defilippii"
+  },
+  {
+   "id": "32120",
+   "scientificName": "Acrantophis madagascariensis"
+  },
+  {
+   "id": "29074",
+   "scientificName": "Philothamnus punctatus"
+  },
+  {
+   "id": "63995",
+   "scientificName": "Amblyodipsas polylepis"
+  },
+  {
+   "id": "1630796",
+   "scientificName": "Afrotyphlops dinga"
+  },
+  {
+   "id": "30476",
+   "scientificName": "Naja nigricollis"
+  },
+  {
+   "id": "29005",
+   "scientificName": "Prosymna stuhlmanni"
+  },
+  {
+   "id": "30477",
+   "scientificName": "Naja nigricincta"
+  },
+  {
+   "id": "29932",
+   "scientificName": "Hemirhagerrhis nototaenia"
+  },
+  {
+   "id": "30350",
+   "scientificName": "Dromicodryas bernieri"
+  },
+  {
+   "id": "29760",
+   "scientificName": "Boaedon fuliginosus"
+  },
+  {
+   "id": "68430",
+   "scientificName": "Thamnosophis lateralis"
+  },
+  {
+   "id": "30853",
+   "scientificName": "Bitis gabonica"
+  },
+  {
+   "id": "539844",
+   "scientificName": "Indotyphlops braminus"
+  },
+  {
+   "id": "30464",
+   "scientificName": "Aspidelaps lubricus"
+  },
+  {
+   "id": "28955",
+   "scientificName": "Psammophylax tritaeniatus"
+  },
+  {
+   "id": "32121",
+   "scientificName": "Acrantophis dumerili"
+  },
+  {
+   "id": "539766",
+   "scientificName": "Hapsidophrys smaragdina"
+  },
+  {
+   "id": "540186",
+   "scientificName": "Sanzinia volontany"
+  },
+  {
+   "id": "1439531",
+   "scientificName": "Alopecion guttatum"
+  },
+  {
+   "id": "734634",
+   "scientificName": "Mimophis occultus"
+  },
+  {
+   "id": "26730",
+   "scientificName": "Dasypeltis inornata"
+  },
+  {
+   "id": "30858",
+   "scientificName": "Bitis rubida"
+  },
+  {
+   "id": "26539",
+   "scientificName": "Dipsadoboa aulica"
+  },
+  {
+   "id": "96895",
+   "scientificName": "Causus maculatus"
+  },
+  {
+   "id": "116531",
+   "scientificName": "Macrelaps microlepidotus"
+  },
+  {
+   "id": "95803",
+   "scientificName": "Bitis cornuta"
+  },
+  {
+   "id": "28338",
+   "scientificName": "Thelotornis mossambicanus"
+  },
+  {
+   "id": "73858",
+   "scientificName": "Macroprotodon brevis"
+  },
+  {
+   "id": "30877",
+   "scientificName": "Atheris squamigera"
+  },
+  {
+   "id": "28771",
+   "scientificName": "Rhamphiophis rostratus"
+  },
+  {
+   "id": "30815",
+   "scientificName": "Cerastes vipera"
+  },
+  {
+   "id": "30349",
+   "scientificName": "Dromicodryas quadrilineatus"
+  },
+  {
+   "id": "30479",
+   "scientificName": "Naja haje"
+  },
+  {
+   "id": "797682",
+   "scientificName": "Gracililima nyassae"
+  },
+  {
+   "id": "29093",
+   "scientificName": "Philothamnus angolensis"
+  },
+  {
+   "id": "29742",
+   "scientificName": "Leioheterodon modestus"
+  },
+  {
+   "id": "30855",
+   "scientificName": "Bitis nasicornis"
+  },
+  {
+   "id": "30408",
+   "scientificName": "Dendroaspis jamesoni"
+  },
+  {
+   "id": "28333",
+   "scientificName": "Thelotornis usambaricus"
+  },
+  {
+   "id": "30402",
+   "scientificName": "Dipsina multimaculata"
+  },
+  {
+   "id": "26360",
+   "scientificName": "Aparallactus lunulatus"
+  },
+  {
+   "id": "29679",
+   "scientificName": "Amplorhinus multimaculatus"
+  },
+  {
+   "id": "29007",
+   "scientificName": "Prosymna sundevalli"
+  },
+  {
+   "id": "1287676",
+   "scientificName": "Boaedon mentalis"
+  },
+  {
+   "id": "32477",
+   "scientificName": "Leptotyphlops nigricans"
+  },
+  {
+   "id": "31039",
+   "scientificName": "Daboia mauritanica"
+  },
+  {
+   "id": "68426",
+   "scientificName": "Thamnosophis epistibes"
+  },
+  {
+   "id": "30074",
+   "scientificName": "Compsophis laphystius"
+  },
+  {
+   "id": "30489",
+   "scientificName": "Naja melanoleuca"
+  },
+  {
+   "id": "99688",
+   "scientificName": "Echis leucogaster"
+  },
+  {
+   "id": "106359",
+   "scientificName": "Myriopholis longicauda"
+  },
+  {
+   "id": "28993",
+   "scientificName": "Psammophis angolensis"
+  },
+  {
+   "id": "95801",
+   "scientificName": "Bitis armata"
+  },
+  {
+   "id": "30461",
+   "scientificName": "Aspidelaps scutatus"
+  },
+  {
+   "id": "29449",
+   "scientificName": "Malpolon monspessulanus"
+  },
+  {
+   "id": "797722",
+   "scientificName": "Malpolon moilensis"
+  },
+  {
+   "id": "29750",
+   "scientificName": "Langaha madagascariensis"
+  },
+  {
+   "id": "27064",
+   "scientificName": "Hemorrhois algirus"
+  },
+  {
+   "id": "32439",
+   "scientificName": "Leptotyphlops scutifrons"
+  },
+  {
+   "id": "29529",
+   "scientificName": "Lycodryas maculatus"
+  },
+  {
+   "id": "114036",
+   "scientificName": "Thelotornis kirtlandii"
+  },
+  {
+   "id": "30882",
+   "scientificName": "Atheris chlorechis"
+  },
+  {
+   "id": "200408",
+   "scientificName": "Macroprotodon mauritanicus"
+  },
+  {
+   "id": "797700",
+   "scientificName": "Limaformosa capensis"
+  },
+  {
+   "id": "99744",
+   "scientificName": "Elapsoidea boulengeri"
+  },
+  {
+   "id": "68429",
+   "scientificName": "Thamnosophis infrasignatus"
+  },
+  {
+   "id": "30859",
+   "scientificName": "Bitis schneideri"
+  },
+  {
+   "id": "30481",
+   "scientificName": "Naja anchietae"
+  },
+  {
+   "id": "32158",
+   "scientificName": "Python regius"
+  },
+  {
+   "id": "109304",
+   "scientificName": "Philothamnus battersbyi"
+  },
+  {
+   "id": "27722",
+   "scientificName": "Toxicodryas blandingii"
+  },
+  {
+   "id": "30658",
+   "scientificName": "Elapsoidea sundevallii"
+  },
+  {
+   "id": "29492",
+   "scientificName": "Lytorhynchus diadema"
+  },
+  {
+   "id": "29871",
+   "scientificName": "Ithycyphus miniatus"
+  },
+  {
+   "id": "1714705",
+   "scientificName": "Thelotornis oatesi"
+  },
+  {
+   "id": "30407",
+   "scientificName": "Dendroaspis viridis"
+  },
+  {
+   "id": "28986",
+   "scientificName": "Psammophis elegans"
+  },
+  {
+   "id": "116565",
+   "scientificName": "Xenocalamus bicolor"
+  },
+  {
+   "id": "29539",
+   "scientificName": "Lycodonomorphus laevissimus"
+  },
+  {
+   "id": "29359",
+   "scientificName": "Natriciteres olivacea"
+  },
+  {
+   "id": "26726",
+   "scientificName": "Dasypeltis medici"
+  },
+  {
+   "id": "31088",
+   "scientificName": "Echis pyramidum"
+  },
+  {
+   "id": "82807",
+   "scientificName": "Naja ashei"
+  },
+  {
+   "id": "30325",
+   "scientificName": "Duberria variegata"
+  },
+  {
+   "id": "28455",
+   "scientificName": "Telescopus beetzi"
+  },
+  {
+   "id": "29450",
+   "scientificName": "Malpolon insignitus"
+  },
+  {
+   "id": "30880",
+   "scientificName": "Atheris nitschei"
+  },
+  {
+   "id": "797732",
+   "scientificName": "Naja savannula"
+  },
+  {
+   "id": "29743",
+   "scientificName": "Leioheterodon geayi"
+  },
+  {
+   "id": "28780",
+   "scientificName": "Rhamnophis aethiopissa"
+  },
+  {
+   "id": "1719136",
+   "scientificName": "Psammophis trivirgatus"
+  },
+  {
+   "id": "29009",
+   "scientificName": "Prosymna lineata"
+  },
+  {
+   "id": "26888",
+   "scientificName": "Coronella girondica"
+  },
+  {
+   "id": "110765",
+   "scientificName": "Psammophis biseriatus"
+  },
+  {
+   "id": "32208",
+   "scientificName": "Eryx colubrinus"
+  },
+  {
+   "id": "30486",
+   "scientificName": "Naja pallida"
+  },
+  {
+   "id": "28860",
+   "scientificName": "Pythonodipsas carinata"
+  },
+  {
+   "id": "29987",
+   "scientificName": "Grayia smithii"
+  },
+  {
+   "id": "29663",
+   "scientificName": "Liophidium torquatum"
+  },
+  {
+   "id": "28965",
+   "scientificName": "Psammophis sudanensis"
+  },
+  {
+   "id": "145965",
+   "scientificName": "Bitis rhinoceros"
+  },
+  {
+   "id": "32610",
+   "scientificName": "Afrotyphlops lineolatus"
+  },
+  {
+   "id": "539884",
+   "scientificName": "Leptotyphlops merkeri"
+  },
+  {
+   "id": "29455",
+   "scientificName": "Madagascarophis meridionalis"
+  },
+  {
+   "id": "99689",
+   "scientificName": "Echis ocellatus"
+  },
+  {
+   "id": "28635",
+   "scientificName": "Spalerosophis dolichospilus"
+  },
+  {
+   "id": "32123",
+   "scientificName": "Calabaria reinhardtii"
+  },
+  {
+   "id": "1250150",
+   "scientificName": "Toxicodryas adamantea"
+  },
+  {
+   "id": "30921",
+   "scientificName": "Vipera monticola"
+  },
+  {
+   "id": "30861",
+   "scientificName": "Bitis xeropaga"
+  },
+  {
+   "id": "26529",
+   "scientificName": "Dipsadoboa flavida"
+  },
+  {
+   "id": "29089",
+   "scientificName": "Philothamnus dorsalis"
+  },
+  {
+   "id": "28952",
+   "scientificName": "Psammophylax variabilis"
+  },
+  {
+   "id": "109305",
+   "scientificName": "Philothamnus irregularis"
+  },
+  {
+   "id": "27329",
+   "scientificName": "Afronatrix anoscopus"
+  },
+  {
+   "id": "29763",
+   "scientificName": "Lamprophis fuscus"
+  },
+  {
+   "id": "32474",
+   "scientificName": "Namibiana occidentalis"
+  },
+  {
+   "id": "28895",
+   "scientificName": "Pseudoxyrhopus tritaeniatus"
+  },
+  {
+   "id": "29014",
+   "scientificName": "Prosymna janii"
+  },
+  {
+   "id": "28962",
+   "scientificName": "Psammophis trigrammus"
+  },
+  {
+   "id": "64080",
+   "scientificName": "Spalerosophis diadema"
+  },
+  {
+   "id": "1250149",
+   "scientificName": "Toxicodryas vexator"
+  },
+  {
+   "id": "30823",
+   "scientificName": "Causus lichtensteinii"
+  },
+  {
+   "id": "94805",
+   "scientificName": "Atheris hispida"
+  },
+  {
+   "id": "30654",
+   "scientificName": "Elapsoidea loveridgei"
+  },
+  {
+   "id": "30883",
+   "scientificName": "Atheris ceratophora"
+  },
+  {
+   "id": "95800",
+   "scientificName": "Bitis albanica"
+  },
+  {
+   "id": "30878",
+   "scientificName": "Atheris rungweensis"
+  },
+  {
+   "id": "100411",
+   "scientificName": "Eryx jaculus"
+  },
+  {
+   "id": "797731",
+   "scientificName": "Naja guineensis"
+  },
+  {
+   "id": "35164",
+   "scientificName": "Hydrophis platurus"
+  },
+  {
+   "id": "30662",
+   "scientificName": "Elapsoidea semiannulata"
+  },
+  {
+   "id": "116505",
+   "scientificName": "Atractaspis fallax"
+  },
+  {
+   "id": "30456",
+   "scientificName": "Naja annulata"
+  },
+  {
+   "id": "31037",
+   "scientificName": "Montatheris hindii"
+  },
+  {
+   "id": "30819",
+   "scientificName": "Causus resimus"
+  },
+  {
+   "id": "31085",
+   "scientificName": "Echis coloratus"
+  },
+  {
+   "id": "966781",
+   "scientificName": "Natrix astreptophora"
+  },
+  {
+   "id": "109636",
+   "scientificName": "Platyceps saharicus"
+  },
+  {
+   "id": "106360",
+   "scientificName": "Myriopholis macrorhyncha"
+  },
+  {
+   "id": "27072",
+   "scientificName": "Platyceps rhodorachis"
+  },
+  {
+   "id": "group:other-snake",
+   "name": "A snake not on our list (rare local species or escaped pet)"
+  },
+  {
+   "id": "group:crocodile",
+   "name": "Crocodile"
+  },
+  {
+   "id": "group:tortoise-or-turtle",
+   "name": "Tortoise, terrapin or turtle"
+  },
+  {
+   "id": "group:monitor-lizard",
+   "name": "Monitor lizard (leguaan)"
+  },
+  {
+   "id": "group:chameleon",
+   "name": "Chameleon"
+  },
+  {
+   "id": "group:gecko",
+   "name": "Gecko"
+  },
+  {
+   "id": "group:legless-lizard",
+   "name": "Legless lizard or burrowing skink"
+  },
+  {
+   "id": "group:lizard",
+   "name": "Lizard or skink"
+  },
+  {
+   "id": "group:worm",
+   "name": "Worm (earthworm, caecilian or flatworm)"
+  },
+  {
+   "id": "group:frog",
+   "name": "Frog or toad"
+  },
+  {
+   "id": "group:scorpion",
+   "name": "Scorpion"
+  },
+  {
+   "id": "group:spider",
+   "name": "Spider or sun spider"
+  },
+  {
+   "id": "group:centipede-or-millipede",
+   "name": "Centipede or millipede"
+  },
+  {
+   "id": "group:insect",
+   "name": "Insect"
+  },
+  {
+   "id": "group:bird",
+   "name": "Bird"
+  },
+  {
+   "id": "group:mammal",
+   "name": "Mammal"
+  },
+  {
+   "id": "group:fish",
+   "name": "Fish or eel"
+  },
+  {
+   "id": "group:other",
+   "name": "Something else (plant, object, person, other)"
+  }
+ ],
+ "metrics": {
+  "headline": "testAfter2021",
+  "note": "Held-out African photos, no photographer shared with training. testAfter2021 = observed 2022 or later (or Open Images objects), so those photos cannot have been in the iNat2021 pretraining set.",
+  "val": {
+   "photos": 5958,
+   "top1": 0.7056,
+   "top3": 0.8417,
+   "snakeTop1": 0.6232,
+   "snakeTop3": 0.7933,
+   "macroTop1": 0.5957,
+   "macroSnakeTop1": 0.567,
+   "ece": 0.0129,
+   "accuracyWhenTopAtLeast80": 0.94,
+   "shareTopAtLeast80": 0.4953,
+   "accuracyConfident": 0.9503,
+   "shareConfident": 0.456,
+   "accuracyLikely": 0.6531,
+   "shareLikely": 0.3082,
+   "accuracyNotSure": 0.3011,
+   "shareNotSure": 0.2358,
+   "dangerousPhotos": 1471,
+   "dangerousTopIsNotDangerous": 0.1523,
+   "dangerousTopIsHarmlessSnake": 0.1278,
+   "dangerousTopNotDangerousAndConfident": 0.0082,
+   "deadlyTopIsNotDangerous": 0.1573,
+   "dangerousSumBelow5pct": 0.0068,
+   "dangerousMissedByRule": 0.0082,
+   "dangerousMissedByRuleCount": 12,
+   "falseWarningHarmlessSnake": 0.3805,
+   "falseWarningNonSnake": 0.1327,
+   "nonSnakeCalledSnake": 0.0389,
+   "snakeCalledNonSnake": 0.0237
+  },
+  "test": {
+   "photos": 9219,
+   "top1": 0.6987,
+   "top3": 0.8439,
+   "snakeTop1": 0.6209,
+   "snakeTop3": 0.801,
+   "macroTop1": 0.5822,
+   "macroSnakeTop1": 0.5547,
+   "ece": 0.0129,
+   "accuracyWhenTopAtLeast80": 0.9456,
+   "shareTopAtLeast80": 0.4844,
+   "accuracyConfident": 0.9542,
+   "shareConfident": 0.4481,
+   "accuracyLikely": 0.6379,
+   "shareLikely": 0.3178,
+   "accuracyNotSure": 0.2919,
+   "shareNotSure": 0.2341,
+   "dangerousPhotos": 2288,
+   "dangerousTopIsNotDangerous": 0.1565,
+   "dangerousTopIsHarmlessSnake": 0.1302,
+   "dangerousTopNotDangerousAndConfident": 0.007,
+   "deadlyTopIsNotDangerous": 0.1505,
+   "dangerousSumBelow5pct": 0.0074,
+   "dangerousMissedByRule": 0.0109,
+   "dangerousMissedByRuleCount": 25,
+   "falseWarningHarmlessSnake": 0.3891,
+   "falseWarningNonSnake": 0.1527,
+   "nonSnakeCalledSnake": 0.0405,
+   "snakeCalledNonSnake": 0.0209
+  },
+  "testAfter2021": {
+   "photos": 6533,
+   "top1": 0.7011,
+   "top3": 0.8437,
+   "snakeTop1": 0.6175,
+   "snakeTop3": 0.7964,
+   "macroTop1": 0.581,
+   "macroSnakeTop1": 0.552,
+   "ece": 0.0186,
+   "accuracyWhenTopAtLeast80": 0.9522,
+   "shareTopAtLeast80": 0.4806,
+   "accuracyConfident": 0.9587,
+   "shareConfident": 0.445,
+   "accuracyLikely": 0.6458,
+   "shareLikely": 0.3181,
+   "accuracyNotSure": 0.2913,
+   "shareNotSure": 0.237,
+   "dangerousPhotos": 1578,
+   "dangerousTopIsNotDangerous": 0.1603,
+   "dangerousTopIsHarmlessSnake": 0.1375,
+   "dangerousTopNotDangerousAndConfident": 0.0057,
+   "deadlyTopIsNotDangerous": 0.1572,
+   "dangerousSumBelow5pct": 0.0076,
+   "dangerousMissedByRule": 0.012,
+   "dangerousMissedByRuleCount": 19,
+   "falseWarningHarmlessSnake": 0.3831,
+   "falseWarningNonSnake": 0.1522,
+   "nonSnakeCalledSnake": 0.0422,
+   "snakeCalledNonSnake": 0.0189
+  },
+  "testAfter2021SouthernAfrica": {
+   "photos": 4766,
+   "top1": 0.7142,
+   "top3": 0.8529,
+   "snakeTop1": 0.6316,
+   "snakeTop3": 0.8066,
+   "macroTop1": 0.6239,
+   "macroSnakeTop1": 0.576,
+   "ece": 0.0217,
+   "accuracyWhenTopAtLeast80": 0.9576,
+   "shareTopAtLeast80": 0.4849,
+   "accuracyConfident": 0.9622,
+   "shareConfident": 0.4494,
+   "accuracyLikely": 0.6667,
+   "shareLikely": 0.3179,
+   "accuracyNotSure": 0.3003,
+   "shareNotSure": 0.2327,
+   "dangerousPhotos": 1147,
+   "dangerousTopIsNotDangerous": 0.15,
+   "dangerousTopIsHarmlessSnake": 0.129,
+   "dangerousTopNotDangerousAndConfident": 0.0052,
+   "deadlyTopIsNotDangerous": 0.165,
+   "dangerousSumBelow5pct": 0.0061,
+   "dangerousMissedByRule": 0.0105,
+   "dangerousMissedByRuleCount": 12,
+   "falseWarningHarmlessSnake": 0.3681,
+   "falseWarningNonSnake": 0.1419,
+   "nonSnakeCalledSnake": 0.0462,
+   "snakeCalledNonSnake": 0.02
+  },
+  "snakeTop1WeightedByLocalFrequency": 0.6623,
+  "byRegion": {
+   "southern": {
+    "all": {
+     "photos": 4619,
+     "top1": 0.637,
+     "top3": 0.812,
+     "dangerousPhotos": 1670,
+     "dangerousTopIsNotDangerous": 0.15,
+     "dangerousMissedByRule": 0.011
+    },
+    "after2021": {
+     "photos": 3293,
+     "top1": 0.632,
+     "top3": 0.807,
+     "dangerousPhotos": 1147,
+     "dangerousTopIsNotDangerous": 0.15,
+     "dangerousMissedByRule": 0.01
+    }
+   },
+   "east": {
+    "all": {
+     "photos": 355,
+     "top1": 0.423,
+     "top3": 0.673,
+     "dangerousPhotos": 166,
+     "dangerousTopIsNotDangerous": 0.199,
+     "dangerousMissedByRule": 0.012
+    },
+    "after2021": {
+     "photos": 232,
+     "top1": 0.418,
+     "top3": 0.681,
+     "dangerousPhotos": 108,
+     "dangerousTopIsNotDangerous": 0.213,
+     "dangerousMissedByRule": 0.019
+    }
+   },
+   "central": {
+    "all": {
+     "photos": 130,
+     "top1": 0.415,
+     "top3": 0.638,
+     "dangerousPhotos": 66,
+     "dangerousTopIsNotDangerous": 0.227,
+     "dangerousMissedByRule": 0.015
+    },
+    "after2021": {
+     "photos": 92,
+     "top1": 0.38,
+     "top3": 0.598,
+     "dangerousPhotos": 40,
+     "dangerousTopIsNotDangerous": 0.325,
+     "dangerousMissedByRule": 0.025
+    }
+   },
+   "west": {
+    "all": {
+     "photos": 335,
+     "top1": 0.463,
+     "top3": 0.687,
+     "dangerousPhotos": 182,
+     "dangerousTopIsNotDangerous": 0.126,
+     "dangerousMissedByRule": 0.011
+    },
+    "after2021": {
+     "photos": 243,
+     "top1": 0.473,
+     "top3": 0.687,
+     "dangerousPhotos": 137,
+     "dangerousTopIsNotDangerous": 0.124,
+     "dangerousMissedByRule": 0.015
+    }
+   },
+   "north": {
+    "all": {
+     "photos": 440,
+     "top1": 0.67,
+     "top3": 0.855,
+     "dangerousPhotos": 188,
+     "dangerousTopIsNotDangerous": 0.138,
+     "dangerousMissedByRule": 0.005
+    },
+    "after2021": {
+     "photos": 316,
+     "top1": 0.661,
+     "top3": 0.858,
+     "dangerousPhotos": 136,
+     "dangerousTopIsNotDangerous": 0.154,
+     "dangerousMissedByRule": 0.007
+    }
+   },
+   "madagascar": {
+    "all": {
+     "photos": 671,
+     "top1": 0.724,
+     "top3": 0.858,
+     "dangerousPhotos": 16,
+     "dangerousTopIsNotDangerous": 0.688,
+     "dangerousMissedByRule": 0.062
+    },
+    "after2021": {
+     "photos": 415,
+     "top1": 0.745,
+     "top3": 0.855,
+     "dangerousPhotos": 10,
+     "dangerousTopIsNotDangerous": 0.7,
+     "dangerousMissedByRule": 0.1
+    }
+   }
+  },
+  "perClass": {
+   "30851": {
+    "name": "Bitis arietans",
+    "danger": "deadly",
+    "testPhotos": 142,
+    "recall": 0.852,
+    "top3": 0.915,
+    "after2021": 102,
+    "recallAfter2021": 0.843,
+    "precision": 0.818,
+    "missedByRule": 0
+   },
+   "30358": {
+    "name": "Dispholidus typus",
+    "danger": "deadly",
+    "testPhotos": 121,
+    "recall": 0.612,
+    "top3": 0.793,
+    "after2021": 82,
+    "recallAfter2021": 0.549,
+    "precision": 0.667,
+    "missedByRule": 0
+   },
+   "30326": {
+    "name": "Duberria lutrix",
+    "danger": "harmless",
+    "testPhotos": 116,
+    "recall": 0.638,
+    "top3": 0.767,
+    "after2021": 85,
+    "recallAfter2021": 0.682,
+    "precision": 0.779,
+    "missedByRule": null
+   },
+   "28948": {
+    "name": "Pseudaspis cana",
+    "danger": "harmless",
+    "testPhotos": 111,
+    "recall": 0.604,
+    "top3": 0.766,
+    "after2021": 80,
+    "recallAfter2021": 0.6,
+    "precision": 0.677,
+    "missedByRule": null
+   },
+   "82808": {
+    "name": "Crotaphopeltis hotamboeia",
+    "danger": "mild",
+    "testPhotos": 151,
+    "recall": 0.762,
+    "top3": 0.854,
+    "after2021": 116,
+    "recallAfter2021": 0.75,
+    "precision": 0.777,
+    "missedByRule": null
+   },
+   "539396": {
+    "name": "Boaedon capensis",
+    "danger": "harmless",
+    "testPhotos": 144,
+    "recall": 0.667,
+    "top3": 0.868,
+    "after2021": 121,
+    "recallAfter2021": 0.636,
+    "precision": 0.696,
+    "missedByRule": null
+   },
+   "29073": {
+    "name": "Philothamnus semivariegatus",
+    "danger": "harmless",
+    "testPhotos": 161,
+    "recall": 0.752,
+    "top3": 0.894,
+    "after2021": 118,
+    "recallAfter2021": 0.763,
+    "precision": 0.829,
+    "missedByRule": null
+   },
+   "28954": {
+    "name": "Psammophylax rhombeatus",
+    "danger": "mild",
+    "testPhotos": 161,
+    "recall": 0.696,
+    "top3": 0.845,
+    "after2021": 115,
+    "recallAfter2021": 0.696,
+    "precision": 0.789,
+    "missedByRule": null
+   },
+   "29536": {
+    "name": "Lycodonomorphus rufulus",
+    "danger": "harmless",
+    "testPhotos": 145,
+    "recall": 0.462,
+    "top3": 0.724,
+    "after2021": 90,
+    "recallAfter2021": 0.444,
+    "precision": 0.598,
+    "missedByRule": null
+   },
+   "30487": {
+    "name": "Naja nivea",
+    "danger": "deadly",
+    "testPhotos": 124,
+    "recall": 0.645,
+    "top3": 0.831,
+    "after2021": 89,
+    "recallAfter2021": 0.573,
+    "precision": 0.69,
+    "missedByRule": 3
+   },
+   "26717": {
+    "name": "Dasypeltis scabra",
+    "danger": "harmless",
+    "testPhotos": 124,
+    "recall": 0.645,
+    "top3": 0.823,
+    "after2021": 88,
+    "recallAfter2021": 0.648,
+    "precision": 0.792,
+    "missedByRule": null
+   },
+   "111451": {
+    "name": "Python natalensis",
+    "danger": "dangerous",
+    "testPhotos": 149,
+    "recall": 0.644,
+    "top3": 0.886,
+    "after2021": 89,
+    "recallAfter2021": 0.629,
+    "precision": 0.744,
+    "missedByRule": 0
+   },
+   "30820": {
+    "name": "Causus rhombeatus",
+    "danger": "dangerous",
+    "testPhotos": 138,
+    "recall": 0.79,
+    "top3": 0.906,
+    "after2021": 101,
+    "recallAfter2021": 0.782,
+    "precision": 0.82,
+    "missedByRule": 1
+   },
+   "28963": {
+    "name": "Psammophis subtaeniatus",
+    "danger": "mild",
+    "testPhotos": 129,
+    "recall": 0.643,
+    "top3": 0.884,
+    "after2021": 96,
+    "recallAfter2021": 0.615,
+    "precision": 0.68,
+    "missedByRule": null
+   },
+   "1649495": {
+    "name": "Elaiophis inornatus",
+    "danger": "harmless",
+    "testPhotos": 112,
+    "recall": 0.554,
+    "top3": 0.821,
+    "after2021": 77,
+    "recallAfter2021": 0.506,
+    "precision": 0.66,
+    "missedByRule": null
+   },
+   "28985": {
+    "name": "Psammophis crucifer",
+    "danger": "mild",
+    "testPhotos": 112,
+    "recall": 0.652,
+    "top3": 0.804,
+    "after2021": 77,
+    "recallAfter2021": 0.662,
+    "precision": 0.682,
+    "missedByRule": null
+   },
+   "26376": {
+    "name": "Aparallactus capensis",
+    "danger": "mild",
+    "testPhotos": 106,
+    "recall": 0.802,
+    "top3": 0.887,
+    "after2021": 90,
+    "recallAfter2021": 0.822,
+    "precision": 0.802,
+    "missedByRule": null
+   },
+   "30488": {
+    "name": "Naja mossambica",
+    "danger": "deadly",
+    "testPhotos": 102,
+    "recall": 0.608,
+    "top3": 0.735,
+    "after2021": 73,
+    "recallAfter2021": 0.575,
+    "precision": 0.689,
+    "missedByRule": 3
+   },
+   "797739": {
+    "name": "Philothamnus occidentalis",
+    "danger": "harmless",
+    "testPhotos": 104,
+    "recall": 0.654,
+    "top3": 0.856,
+    "after2021": 78,
+    "recallAfter2021": 0.628,
+    "precision": 0.708,
+    "missedByRule": null
+   },
+   "28976": {
+    "name": "Psammophis notostictus",
+    "danger": "mild",
+    "testPhotos": 100,
+    "recall": 0.64,
+    "top3": 0.84,
+    "after2021": 65,
+    "recallAfter2021": 0.6,
+    "precision": 0.711,
+    "missedByRule": null
+   },
+   "30405": {
+    "name": "Dendroaspis polylepis",
+    "danger": "deadly",
+    "testPhotos": 92,
+    "recall": 0.62,
+    "top3": 0.717,
+    "after2021": 58,
+    "recallAfter2021": 0.638,
+    "precision": 0.663,
+    "missedByRule": 0
+   },
+   "30863": {
+    "name": "Bitis atropos",
+    "danger": "dangerous",
+    "testPhotos": 93,
+    "recall": 0.72,
+    "top3": 0.935,
+    "after2021": 56,
+    "recallAfter2021": 0.696,
+    "precision": 0.684,
+    "missedByRule": 1
+   },
+   "95802": {
+    "name": "Bitis caudalis",
+    "danger": "dangerous",
+    "testPhotos": 90,
+    "recall": 0.7,
+    "top3": 0.878,
+    "after2021": 62,
+    "recallAfter2021": 0.726,
+    "precision": 0.75,
+    "missedByRule": 0
+   },
+   "559131": {
+    "name": "Sanzinia madagascariensis",
+    "danger": "harmless",
+    "testPhotos": 84,
+    "recall": 0.917,
+    "top3": 0.964,
+    "after2021": 40,
+    "recallAfter2021": 0.875,
+    "precision": 0.837,
+    "missedByRule": null
+   },
+   "28334": {
+    "name": "Thelotornis capensis",
+    "danger": "deadly",
+    "testPhotos": 77,
+    "recall": 0.675,
+    "top3": 0.844,
+    "after2021": 49,
+    "recallAfter2021": 0.694,
+    "precision": 0.642,
+    "missedByRule": 2
+   },
+   "29508": {
+    "name": "Lycophidion capense",
+    "danger": "harmless",
+    "testPhotos": 79,
+    "recall": 0.823,
+    "top3": 0.861,
+    "after2021": 67,
+    "recallAfter2021": 0.821,
+    "precision": 0.644,
+    "missedByRule": null
+   },
+   "116525": {
+    "name": "Homoroselaps lacteus",
+    "danger": "dangerous",
+    "testPhotos": 76,
+    "recall": 0.974,
+    "top3": 0.987,
+    "after2021": 57,
+    "recallAfter2021": 0.965,
+    "precision": 0.961,
+    "missedByRule": 0
+   },
+   "29084": {
+    "name": "Philothamnus hoplogaster",
+    "danger": "harmless",
+    "testPhotos": 73,
+    "recall": 0.562,
+    "top3": 0.767,
+    "after2021": 54,
+    "recallAfter2021": 0.593,
+    "precision": 0.532,
+    "missedByRule": null
+   },
+   "29080": {
+    "name": "Philothamnus natalensis",
+    "danger": "harmless",
+    "testPhotos": 59,
+    "recall": 0.407,
+    "top3": 0.712,
+    "after2021": 43,
+    "recallAfter2021": 0.395,
+    "precision": 0.5,
+    "missedByRule": null
+   },
+   "29456": {
+    "name": "Madagascarophis colubrinus",
+    "danger": "mild",
+    "testPhotos": 78,
+    "recall": 0.782,
+    "top3": 0.91,
+    "after2021": 56,
+    "recallAfter2021": 0.768,
+    "precision": 0.762,
+    "missedByRule": null
+   },
+   "56629": {
+    "name": "Psammophis mossambicus",
+    "danger": "mild",
+    "testPhotos": 58,
+    "recall": 0.517,
+    "top3": 0.707,
+    "after2021": 35,
+    "recallAfter2021": 0.429,
+    "precision": 0.39,
+    "missedByRule": null
+   },
+   "28960": {
+    "name": "Psammophis brevirostris",
+    "danger": "mild",
+    "testPhotos": 69,
+    "recall": 0.304,
+    "top3": 0.478,
+    "after2021": 57,
+    "recallAfter2021": 0.263,
+    "precision": 0.467,
+    "missedByRule": null
+   },
+   "32152": {
+    "name": "Python sebae",
+    "danger": "dangerous",
+    "testPhotos": 69,
+    "recall": 0.435,
+    "top3": 0.681,
+    "after2021": 46,
+    "recallAfter2021": 0.478,
+    "precision": 0.5,
+    "missedByRule": 2
+   },
+   "29744": {
+    "name": "Leioheterodon madagascariensis",
+    "danger": "mild",
+    "testPhotos": 68,
+    "recall": 0.971,
+    "top3": 1.0,
+    "after2021": 48,
+    "recallAfter2021": 0.958,
+    "precision": 0.857,
+    "missedByRule": null
+   },
+   "32696": {
+    "name": "Afrotyphlops bibronii",
+    "danger": "harmless",
+    "testPhotos": 63,
+    "recall": 0.587,
+    "top3": 0.794,
+    "after2021": 49,
+    "recallAfter2021": 0.633,
+    "precision": 0.712,
+    "missedByRule": null
+   },
+   "30810": {
+    "name": "Cerastes cerastes",
+    "danger": "deadly",
+    "testPhotos": 63,
+    "recall": 0.841,
+    "top3": 0.937,
+    "after2021": 50,
+    "recallAfter2021": 0.8,
+    "precision": 0.768,
+    "missedByRule": 0
+   },
+   "32735": {
+    "name": "Rhinotyphlops lalandei",
+    "danger": "harmless",
+    "testPhotos": 63,
+    "recall": 0.746,
+    "top3": 0.841,
+    "after2021": 48,
+    "recallAfter2021": 0.729,
+    "precision": 0.839,
+    "missedByRule": null
+   },
+   "30652": {
+    "name": "Hemachatus haemachatus",
+    "danger": "deadly",
+    "testPhotos": 55,
+    "recall": 0.618,
+    "top3": 0.764,
+    "after2021": 41,
+    "recallAfter2021": 0.659,
+    "precision": 0.596,
+    "missedByRule": 2
+   },
+   "797733": {
+    "name": "Naja subfulva",
+    "danger": "deadly",
+    "testPhotos": 33,
+    "recall": 0.576,
+    "top3": 0.818,
+    "after2021": 19,
+    "recallAfter2021": 0.579,
+    "precision": 0.5,
+    "missedByRule": 1
+   },
+   "116496": {
+    "name": "Atractaspis bibronii",
+    "danger": "dangerous",
+    "testPhotos": 46,
+    "recall": 0.5,
+    "top3": 0.783,
+    "after2021": 32,
+    "recallAfter2021": 0.531,
+    "precision": 0.434,
+    "missedByRule": 3
+   },
+   "28981": {
+    "name": "Psammophis leightoni",
+    "danger": "mild",
+    "testPhotos": 49,
+    "recall": 0.612,
+    "top3": 0.796,
+    "after2021": 32,
+    "recallAfter2021": 0.594,
+    "precision": 0.638,
+    "missedByRule": null
+   },
+   "28964": {
+    "name": "Psammophis orientalis",
+    "danger": "mild",
+    "testPhotos": 14,
+    "recall": 0.5,
+    "top3": 0.857,
+    "after2021": 11,
+    "recallAfter2021": 0.455,
+    "precision": 0.152,
+    "missedByRule": null
+   },
+   "106446": {
+    "name": "Naja annulifera",
+    "danger": "deadly",
+    "testPhotos": 48,
+    "recall": 0.25,
+    "top3": 0.688,
+    "after2021": 28,
+    "recallAfter2021": 0.214,
+    "precision": 0.375,
+    "missedByRule": 0
+   },
+   "28447": {
+    "name": "Telescopus semiannulatus",
+    "danger": "mild",
+    "testPhotos": 40,
+    "recall": 0.975,
+    "top3": 0.975,
+    "after2021": 32,
+    "recallAfter2021": 0.969,
+    "precision": 0.83,
+    "missedByRule": null
+   },
+   "28966": {
+    "name": "Psammophis schokari",
+    "danger": "mild",
+    "testPhotos": 59,
+    "recall": 0.712,
+    "top3": 0.864,
+    "after2021": 53,
+    "recallAfter2021": 0.698,
+    "precision": 0.656,
+    "missedByRule": null
+   },
+   "29368": {
+    "name": "Mimophis mahfalensis",
+    "danger": "mild",
+    "testPhotos": 49,
+    "recall": 0.612,
+    "top3": 0.776,
+    "after2021": 22,
+    "recallAfter2021": 0.545,
+    "precision": 0.638,
+    "missedByRule": null
+   },
+   "73821": {
+    "name": "Hemorrhois hippocrepis",
+    "danger": "unknown",
+    "testPhotos": 55,
+    "recall": 0.655,
+    "top3": 0.873,
+    "after2021": 36,
+    "recallAfter2021": 0.667,
+    "precision": 0.643,
+    "missedByRule": null
+   },
+   "539226": {
+    "name": "Afrotyphlops schlegelii",
+    "danger": "harmless",
+    "testPhotos": 43,
+    "recall": 0.581,
+    "top3": 0.721,
+    "after2021": 29,
+    "recallAfter2021": 0.552,
+    "precision": 0.61,
+    "missedByRule": null
+   },
+   "30857": {
+    "name": "Bitis peringueyi",
+    "danger": "dangerous",
+    "testPhotos": 43,
+    "recall": 0.907,
+    "top3": 0.953,
+    "after2021": 30,
+    "recallAfter2021": 0.867,
+    "precision": 0.722,
+    "missedByRule": 0
+   },
+   "30411": {
+    "name": "Dendroaspis angusticeps",
+    "danger": "deadly",
+    "testPhotos": 25,
+    "recall": 0.64,
+    "top3": 0.92,
+    "after2021": 15,
+    "recallAfter2021": 0.667,
+    "precision": 0.571,
+    "missedByRule": 0
+   },
+   "29764": {
+    "name": "Lamprophis aurora",
+    "danger": "harmless",
+    "testPhotos": 41,
+    "recall": 0.854,
+    "top3": 1.0,
+    "after2021": 29,
+    "recallAfter2021": 0.793,
+    "precision": 0.946,
+    "missedByRule": null
+   },
+   "29351": {
+    "name": "Natrix maura",
+    "danger": "harmless",
+    "testPhotos": 40,
+    "recall": 0.775,
+    "top3": 0.85,
+    "after2021": 20,
+    "recallAfter2021": 0.75,
+    "precision": 0.484,
+    "missedByRule": null
+   },
+   "30822": {
+    "name": "Causus defilippii",
+    "danger": "dangerous",
+    "testPhotos": 32,
+    "recall": 0.656,
+    "top3": 0.812,
+    "after2021": 26,
+    "recallAfter2021": 0.615,
+    "precision": 0.6,
+    "missedByRule": 1
+   },
+   "32120": {
+    "name": "Acrantophis madagascariensis",
+    "danger": "harmless",
+    "testPhotos": 37,
+    "recall": 0.919,
+    "top3": 0.919,
+    "after2021": 30,
+    "recallAfter2021": 0.9,
+    "precision": 0.85,
+    "missedByRule": null
+   },
+   "29074": {
+    "name": "Philothamnus punctatus",
+    "danger": "harmless",
+    "testPhotos": 23,
+    "recall": 0.478,
+    "top3": 0.826,
+    "after2021": 13,
+    "recallAfter2021": 0.462,
+    "precision": 0.407,
+    "missedByRule": null
+   },
+   "63995": {
+    "name": "Amblyodipsas polylepis",
+    "danger": "mild",
+    "testPhotos": 32,
+    "recall": 0.5,
+    "top3": 0.812,
+    "after2021": 17,
+    "recallAfter2021": 0.471,
+    "precision": 0.41,
+    "missedByRule": null
+   },
+   "1630796": {
+    "name": "Afrotyphlops dinga",
+    "danger": "harmless",
+    "testPhotos": 28,
+    "recall": 0.643,
+    "top3": 0.821,
+    "after2021": 13,
+    "recallAfter2021": 0.769,
+    "precision": 0.429,
+    "missedByRule": null
+   },
+   "30476": {
+    "name": "Naja nigricollis",
+    "danger": "deadly",
+    "testPhotos": 11,
+    "recall": 0.273,
+    "top3": 0.364,
+    "after2021": 8,
+    "recallAfter2021": 0.25,
+    "precision": 0.103,
+    "missedByRule": 0
+   },
+   "29005": {
+    "name": "Prosymna stuhlmanni",
+    "danger": "harmless",
+    "testPhotos": 27,
+    "recall": 0.778,
+    "top3": 0.815,
+    "after2021": 26,
+    "recallAfter2021": 0.769,
+    "precision": 0.7,
+    "missedByRule": null
+   },
+   "30477": {
+    "name": "Naja nigricincta",
+    "danger": "deadly",
+    "testPhotos": 31,
+    "recall": 0.645,
+    "top3": 0.774,
+    "after2021": 24,
+    "recallAfter2021": 0.667,
+    "precision": 0.556,
+    "missedByRule": 0
+   },
+   "29932": {
+    "name": "Hemirhagerrhis nototaenia",
+    "danger": "mild",
+    "testPhotos": 33,
+    "recall": 0.697,
+    "top3": 0.788,
+    "after2021": 26,
+    "recallAfter2021": 0.692,
+    "precision": 0.742,
+    "missedByRule": null
+   },
+   "30350": {
+    "name": "Dromicodryas bernieri",
+    "danger": "unknown",
+    "testPhotos": 32,
+    "recall": 0.625,
+    "top3": 0.875,
+    "after2021": 18,
+    "recallAfter2021": 0.778,
+    "precision": 0.488,
+    "missedByRule": null
+   },
+   "29760": {
+    "name": "Boaedon fuliginosus",
+    "danger": "harmless",
+    "testPhotos": 27,
+    "recall": 0.222,
+    "top3": 0.667,
+    "after2021": 21,
+    "recallAfter2021": 0.286,
+    "precision": 0.146,
+    "missedByRule": null
+   },
+   "68430": {
+    "name": "Thamnosophis lateralis",
+    "danger": "unknown",
+    "testPhotos": 30,
+    "recall": 0.8,
+    "top3": 0.8,
+    "after2021": 18,
+    "recallAfter2021": 0.778,
+    "precision": 0.727,
+    "missedByRule": null
+   },
+   "30853": {
+    "name": "Bitis gabonica",
+    "danger": "deadly",
+    "testPhotos": 11,
+    "recall": 1.0,
+    "top3": 1.0,
+    "after2021": 3,
+    "recallAfter2021": 1.0,
+    "precision": 0.44,
+    "missedByRule": 0
+   },
+   "539844": {
+    "name": "Indotyphlops braminus",
+    "danger": "harmless",
+    "testPhotos": 29,
+    "recall": 0.793,
+    "top3": 0.966,
+    "after2021": 18,
+    "recallAfter2021": 0.889,
+    "precision": 0.333,
+    "missedByRule": null
+   },
+   "30464": {
+    "name": "Aspidelaps lubricus",
+    "danger": "deadly",
+    "testPhotos": 27,
+    "recall": 0.63,
+    "top3": 0.815,
+    "after2021": 21,
+    "recallAfter2021": 0.524,
+    "precision": 0.944,
+    "missedByRule": 0
+   },
+   "28955": {
+    "name": "Psammophylax tritaeniatus",
+    "danger": "mild",
+    "testPhotos": 26,
+    "recall": 0.615,
+    "top3": 0.731,
+    "after2021": 19,
+    "recallAfter2021": 0.632,
+    "precision": 0.727,
+    "missedByRule": null
+   },
+   "32121": {
+    "name": "Acrantophis dumerili",
+    "danger": "harmless",
+    "testPhotos": 25,
+    "recall": 0.8,
+    "top3": 0.96,
+    "after2021": 18,
+    "recallAfter2021": 0.944,
+    "precision": 0.8,
+    "missedByRule": null
+   },
+   "539766": {
+    "name": "Hapsidophrys smaragdina",
+    "danger": "mild",
+    "testPhotos": 25,
+    "recall": 0.68,
+    "top3": 0.88,
+    "after2021": 22,
+    "recallAfter2021": 0.636,
+    "precision": 0.531,
+    "missedByRule": null
+   },
+   "540186": {
+    "name": "Sanzinia volontany",
+    "danger": "harmless",
+    "testPhotos": 24,
+    "recall": 0.542,
+    "top3": 0.75,
+    "after2021": 17,
+    "recallAfter2021": 0.529,
+    "precision": 0.722,
+    "missedByRule": null
+   },
+   "1439531": {
+    "name": "Alopecion guttatum",
+    "danger": "harmless",
+    "testPhotos": 24,
+    "recall": 0.667,
+    "top3": 0.833,
+    "after2021": 17,
+    "recallAfter2021": 0.647,
+    "precision": 0.696,
+    "missedByRule": null
+   },
+   "734634": {
+    "name": "Mimophis occultus",
+    "danger": "unknown",
+    "testPhotos": 24,
+    "recall": 0.833,
+    "top3": 0.875,
+    "after2021": 18,
+    "recallAfter2021": 0.833,
+    "precision": 0.571,
+    "missedByRule": null
+   },
+   "26730": {
+    "name": "Dasypeltis inornata",
+    "danger": "harmless",
+    "testPhotos": 24,
+    "recall": 0.458,
+    "top3": 0.708,
+    "after2021": 17,
+    "recallAfter2021": 0.353,
+    "precision": 0.688,
+    "missedByRule": null
+   },
+   "30858": {
+    "name": "Bitis rubida",
+    "danger": "dangerous",
+    "testPhotos": 23,
+    "recall": 0.522,
+    "top3": 0.87,
+    "after2021": 18,
+    "recallAfter2021": 0.556,
+    "precision": 0.4,
+    "missedByRule": 0
+   },
+   "26539": {
+    "name": "Dipsadoboa aulica",
+    "danger": "mild",
+    "testPhotos": 21,
+    "recall": 0.714,
+    "top3": 0.81,
+    "after2021": 15,
+    "recallAfter2021": 0.8,
+    "precision": 0.75,
+    "missedByRule": null
+   },
+   "96895": {
+    "name": "Causus maculatus",
+    "danger": "dangerous",
+    "testPhotos": 28,
+    "recall": 0.75,
+    "top3": 0.964,
+    "after2021": 23,
+    "recallAfter2021": 0.739,
+    "precision": 0.677,
+    "missedByRule": 0
+   },
+   "116531": {
+    "name": "Macrelaps microlepidotus",
+    "danger": "dangerous",
+    "testPhotos": 22,
+    "recall": 0.682,
+    "top3": 0.818,
+    "after2021": 17,
+    "recallAfter2021": 0.647,
+    "precision": 0.455,
+    "missedByRule": 0
+   },
+   "95803": {
+    "name": "Bitis cornuta",
+    "danger": "dangerous",
+    "testPhotos": 22,
+    "recall": 0.364,
+    "top3": 0.727,
+    "after2021": 16,
+    "recallAfter2021": 0.375,
+    "precision": 0.421,
+    "missedByRule": 0
+   },
+   "28338": {
+    "name": "Thelotornis mossambicanus",
+    "danger": "deadly",
+    "testPhotos": 15,
+    "recall": 0.467,
+    "top3": 0.667,
+    "after2021": 11,
+    "recallAfter2021": 0.545,
+    "precision": 0.318,
+    "missedByRule": 0
+   },
+   "73858": {
+    "name": "Macroprotodon brevis",
+    "danger": "mild",
+    "testPhotos": 27,
+    "recall": 0.556,
+    "top3": 0.741,
+    "after2021": 20,
+    "recallAfter2021": 0.55,
+    "precision": 0.385,
+    "missedByRule": null
+   },
+   "30877": {
+    "name": "Atheris squamigera",
+    "danger": "deadly",
+    "testPhotos": 21,
+    "recall": 0.714,
+    "top3": 0.905,
+    "after2021": 12,
+    "recallAfter2021": 0.75,
+    "precision": 0.714,
+    "missedByRule": 0
+   },
+   "28771": {
+    "name": "Rhamphiophis rostratus",
+    "danger": "mild",
+    "testPhotos": 12,
+    "recall": 0.667,
+    "top3": 0.667,
+    "after2021": 8,
+    "recallAfter2021": 0.5,
+    "precision": 0.444,
+    "missedByRule": null
+   },
+   "30815": {
+    "name": "Cerastes vipera",
+    "danger": "deadly",
+    "testPhotos": 21,
+    "recall": 0.714,
+    "top3": 0.857,
+    "after2021": 12,
+    "recallAfter2021": 0.667,
+    "precision": 0.789,
+    "missedByRule": 0
+   },
+   "30349": {
+    "name": "Dromicodryas quadrilineatus",
+    "danger": "unknown",
+    "testPhotos": 20,
+    "recall": 0.8,
+    "top3": 0.95,
+    "after2021": 13,
+    "recallAfter2021": 0.769,
+    "precision": 0.762,
+    "missedByRule": null
+   },
+   "30479": {
+    "name": "Naja haje",
+    "danger": "deadly",
+    "testPhotos": 20,
+    "recall": 0.45,
+    "top3": 0.7,
+    "after2021": 12,
+    "recallAfter2021": 0.583,
+    "precision": 0.409,
+    "missedByRule": 0
+   },
+   "797682": {
+    "name": "Gracililima nyassae",
+    "danger": "harmless",
+    "testPhotos": 17,
+    "recall": 0.529,
+    "top3": 0.882,
+    "after2021": 10,
+    "recallAfter2021": 0.6,
+    "precision": 0.5,
+    "missedByRule": null
+   },
+   "29093": {
+    "name": "Philothamnus angolensis",
+    "danger": "harmless",
+    "testPhotos": 13,
+    "recall": 0.615,
+    "top3": 0.846,
+    "after2021": 10,
+    "recallAfter2021": 0.8,
+    "precision": 0.308,
+    "missedByRule": null
+   },
+   "29742": {
+    "name": "Leioheterodon modestus",
+    "danger": "mild",
+    "testPhotos": 18,
+    "recall": 0.722,
+    "top3": 0.944,
+    "after2021": 12,
+    "recallAfter2021": 0.833,
+    "precision": 0.565,
+    "missedByRule": null
+   },
+   "30855": {
+    "name": "Bitis nasicornis",
+    "danger": "deadly",
+    "testPhotos": 18,
+    "recall": 0.889,
+    "top3": 0.944,
+    "after2021": 7,
+    "recallAfter2021": 0.857,
+    "precision": 0.941,
+    "missedByRule": 0
+   },
+   "30408": {
+    "name": "Dendroaspis jamesoni",
+    "danger": "deadly",
+    "testPhotos": 18,
+    "recall": 0.389,
+    "top3": 0.833,
+    "after2021": 11,
+    "recallAfter2021": 0.455,
+    "precision": 0.412,
+    "missedByRule": 0
+   },
+   "28333": {
+    "name": "Thelotornis usambaricus",
+    "danger": "deadly",
+    "testPhotos": 9,
+    "recall": 0.222,
+    "top3": 0.444,
+    "after2021": 7,
+    "recallAfter2021": 0.286,
+    "precision": 0.154,
+    "missedByRule": 0
+   },
+   "30402": {
+    "name": "Dipsina multimaculata",
+    "danger": "mild",
+    "testPhotos": 17,
+    "recall": 0.647,
+    "top3": 0.941,
+    "after2021": 15,
+    "recallAfter2021": 0.6,
+    "precision": 0.579,
+    "missedByRule": null
+   },
+   "26360": {
+    "name": "Aparallactus lunulatus",
+    "danger": "mild",
+    "testPhotos": 14,
+    "recall": 0.357,
+    "top3": 0.5,
+    "after2021": 11,
+    "recallAfter2021": 0.273,
+    "precision": 0.5,
+    "missedByRule": null
+   },
+   "29679": {
+    "name": "Amplorhinus multimaculatus",
+    "danger": "mild",
+    "testPhotos": 18,
+    "recall": 0.5,
+    "top3": 0.556,
+    "after2021": 14,
+    "recallAfter2021": 0.5,
+    "precision": 0.474,
+    "missedByRule": null
+   },
+   "29007": {
+    "name": "Prosymna sundevalli",
+    "danger": "harmless",
+    "testPhotos": 17,
+    "recall": 0.765,
+    "top3": 0.824,
+    "after2021": 15,
+    "recallAfter2021": 0.733,
+    "precision": 0.591,
+    "missedByRule": null
+   },
+   "1287676": {
+    "name": "Boaedon mentalis",
+    "danger": "harmless",
+    "testPhotos": 17,
+    "recall": 0.824,
+    "top3": 0.882,
+    "after2021": 14,
+    "recallAfter2021": 0.857,
+    "precision": 0.519,
+    "missedByRule": null
+   },
+   "32477": {
+    "name": "Leptotyphlops nigricans",
+    "danger": "harmless",
+    "testPhotos": 17,
+    "recall": 0.471,
+    "top3": 0.647,
+    "after2021": 14,
+    "recallAfter2021": 0.5,
+    "precision": 0.5,
+    "missedByRule": null
+   },
+   "31039": {
+    "name": "Daboia mauritanica",
+    "danger": "deadly",
+    "testPhotos": 17,
+    "recall": 0.588,
+    "top3": 0.882,
+    "after2021": 10,
+    "recallAfter2021": 0.6,
+    "precision": 0.833,
+    "missedByRule": 0
+   },
+   "68426": {
+    "name": "Thamnosophis epistibes",
+    "danger": "unknown",
+    "testPhotos": 19,
+    "recall": 0.895,
+    "top3": 0.947,
+    "after2021": 11,
+    "recallAfter2021": 1.0,
+    "precision": 0.85,
+    "missedByRule": null
+   },
+   "30074": {
+    "name": "Compsophis laphystius",
+    "danger": "unknown",
+    "testPhotos": 16,
+    "recall": 0.562,
+    "top3": 0.75,
+    "after2021": 11,
+    "recallAfter2021": 0.545,
+    "precision": 0.818,
+    "missedByRule": null
+   },
+   "30489": {
+    "name": "Naja melanoleuca",
+    "danger": "deadly",
+    "testPhotos": 15,
+    "recall": 0.6,
+    "top3": 0.867,
+    "after2021": 14,
+    "recallAfter2021": 0.643,
+    "precision": 0.474,
+    "missedByRule": 0
+   },
+   "99688": {
+    "name": "Echis leucogaster",
+    "danger": "deadly",
+    "testPhotos": 15,
+    "recall": 0.867,
+    "top3": 0.933,
+    "after2021": 10,
+    "recallAfter2021": 0.9,
+    "precision": 0.929,
+    "missedByRule": 0
+   },
+   "106359": {
+    "name": "Myriopholis longicauda",
+    "danger": "harmless",
+    "testPhotos": 15,
+    "recall": 0.333,
+    "top3": 0.667,
+    "after2021": 10,
+    "recallAfter2021": 0.4,
+    "precision": 0.333,
+    "missedByRule": null
+   },
+   "28993": {
+    "name": "Psammophis angolensis",
+    "danger": "mild",
+    "testPhotos": 11,
+    "recall": 0.909,
+    "top3": 0.909,
+    "after2021": 8,
+    "recallAfter2021": 0.875,
+    "precision": 0.588,
+    "missedByRule": null
+   },
+   "95801": {
+    "name": "Bitis armata",
+    "danger": "dangerous",
+    "testPhotos": 14,
+    "recall": 0.714,
+    "top3": 0.929,
+    "after2021": 10,
+    "recallAfter2021": 0.6,
+    "precision": 0.588,
+    "missedByRule": 0
+   },
+   "30461": {
+    "name": "Aspidelaps scutatus",
+    "danger": "deadly",
+    "testPhotos": 14,
+    "recall": 0.5,
+    "top3": 0.643,
+    "after2021": 9,
+    "recallAfter2021": 0.556,
+    "precision": 0.538,
+    "missedByRule": 1
+   },
+   "29449": {
+    "name": "Malpolon monspessulanus",
+    "danger": "dangerous",
+    "testPhotos": 12,
+    "recall": 0.083,
+    "top3": 0.833,
+    "after2021": 8,
+    "recallAfter2021": 0.125,
+    "precision": 0.026,
+    "missedByRule": 1
+   },
+   "797722": {
+    "name": "Malpolon moilensis",
+    "danger": "dangerous",
+    "testPhotos": 19,
+    "recall": 0.947,
+    "top3": 1.0,
+    "after2021": 17,
+    "recallAfter2021": 0.941,
+    "precision": 0.75,
+    "missedByRule": 0
+   },
+   "29750": {
+    "name": "Langaha madagascariensis",
+    "danger": "mild",
+    "testPhotos": 13,
+    "recall": 0.769,
+    "top3": 0.923,
+    "after2021": 9,
+    "recallAfter2021": 0.889,
+    "precision": 0.769,
+    "missedByRule": null
+   },
+   "27064": {
+    "name": "Hemorrhois algirus",
+    "danger": "unknown",
+    "testPhotos": 13,
+    "recall": 0.231,
+    "top3": 0.692,
+    "after2021": 9,
+    "recallAfter2021": 0.222,
+    "precision": 0.333,
+    "missedByRule": null
+   },
+   "32439": {
+    "name": "Leptotyphlops scutifrons",
+    "danger": "harmless",
+    "testPhotos": 13,
+    "recall": 0.154,
+    "top3": 0.538,
+    "after2021": 9,
+    "recallAfter2021": 0.222,
+    "precision": 0.667,
+    "missedByRule": null
+   },
+   "29529": {
+    "name": "Lycodryas maculatus",
+    "danger": "unknown",
+    "testPhotos": 12,
+    "recall": 0.75,
+    "top3": 0.917,
+    "after2021": 9,
+    "recallAfter2021": 0.778,
+    "precision": 0.562,
+    "missedByRule": null
+   },
+   "114036": {
+    "name": "Thelotornis kirtlandii",
+    "danger": "deadly",
+    "testPhotos": 16,
+    "recall": 0.438,
+    "top3": 0.562,
+    "after2021": 13,
+    "recallAfter2021": 0.462,
+    "precision": 0.583,
+    "missedByRule": 0
+   },
+   "30882": {
+    "name": "Atheris chlorechis",
+    "danger": "deadly",
+    "testPhotos": 14,
+    "recall": 0.857,
+    "top3": 0.929,
+    "after2021": 8,
+    "recallAfter2021": 0.875,
+    "precision": 0.706,
+    "missedByRule": 0
+   },
+   "200408": {
+    "name": "Macroprotodon mauritanicus",
+    "danger": "mild",
+    "testPhotos": 13,
+    "recall": 0.538,
+    "top3": 0.769,
+    "after2021": 10,
+    "recallAfter2021": 0.6,
+    "precision": 0.28,
+    "missedByRule": null
+   },
+   "797700": {
+    "name": "Limaformosa capensis",
+    "danger": "harmless",
+    "testPhotos": 11,
+    "recall": 0.636,
+    "top3": 0.818,
+    "after2021": 8,
+    "recallAfter2021": 0.75,
+    "precision": 0.7,
+    "missedByRule": null
+   },
+   "99744": {
+    "name": "Elapsoidea boulengeri",
+    "danger": "dangerous",
+    "testPhotos": 12,
+    "recall": 0.5,
+    "top3": 0.667,
+    "after2021": 12,
+    "recallAfter2021": 0.5,
+    "precision": 0.353,
+    "missedByRule": 0
+   },
+   "68429": {
+    "name": "Thamnosophis infrasignatus",
+    "danger": "unknown",
+    "testPhotos": 12,
+    "recall": 0.75,
+    "top3": 0.917,
+    "after2021": 5,
+    "recallAfter2021": 0.6,
+    "precision": 0.75,
+    "missedByRule": null
+   },
+   "30859": {
+    "name": "Bitis schneideri",
+    "danger": "dangerous",
+    "testPhotos": 12,
+    "recall": 0.417,
+    "top3": 0.917,
+    "after2021": 11,
+    "recallAfter2021": 0.455,
+    "precision": 1.0,
+    "missedByRule": 0
+   },
+   "30481": {
+    "name": "Naja anchietae",
+    "danger": "deadly",
+    "testPhotos": 12,
+    "recall": 0.417,
+    "top3": 0.583,
+    "after2021": 9,
+    "recallAfter2021": 0.444,
+    "precision": 0.357,
+    "missedByRule": 0
+   },
+   "32158": {
+    "name": "Python regius",
+    "danger": "harmless",
+    "testPhotos": 10,
+    "recall": 0.9,
+    "top3": 0.9,
+    "after2021": 5,
+    "recallAfter2021": 1.0,
+    "precision": 0.409,
+    "missedByRule": null
+   },
+   "109304": {
+    "name": "Philothamnus battersbyi",
+    "danger": "harmless",
+    "testPhotos": 11,
+    "recall": 0.182,
+    "top3": 0.273,
+    "after2021": 7,
+    "recallAfter2021": 0.143,
+    "precision": 0.222,
+    "missedByRule": null
+   },
+   "27722": {
+    "name": "Toxicodryas blandingii",
+    "danger": "deadly",
+    "testPhotos": 14,
+    "recall": 0.357,
+    "top3": 0.786,
+    "after2021": 12,
+    "recallAfter2021": 0.333,
+    "precision": 0.625,
+    "missedByRule": 1
+   },
+   "30658": {
+    "name": "Elapsoidea sundevallii",
+    "danger": "dangerous",
+    "testPhotos": 10,
+    "recall": 0.1,
+    "top3": 0.3,
+    "after2021": 9,
+    "recallAfter2021": 0.111,
+    "precision": 0.167,
+    "missedByRule": 0
+   },
+   "29492": {
+    "name": "Lytorhynchus diadema",
+    "danger": "harmless",
+    "testPhotos": 10,
+    "recall": 0.9,
+    "top3": 0.9,
+    "after2021": 7,
+    "recallAfter2021": 0.857,
+    "precision": 0.562,
+    "missedByRule": null
+   },
+   "29871": {
+    "name": "Ithycyphus miniatus",
+    "danger": "dangerous",
+    "testPhotos": 10,
+    "recall": 0.4,
+    "top3": 0.6,
+    "after2021": 6,
+    "recallAfter2021": 0.333,
+    "precision": 0.5,
+    "missedByRule": 0
+   },
+   "1714705": {
+    "name": "Thelotornis oatesi",
+    "danger": "deadly",
+    "testPhotos": 11,
+    "recall": 0.0,
+    "top3": 0.727,
+    "after2021": 7,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": 0
+   },
+   "30407": {
+    "name": "Dendroaspis viridis",
+    "danger": "deadly",
+    "testPhotos": 10,
+    "recall": 0.3,
+    "top3": 0.7,
+    "after2021": 8,
+    "recallAfter2021": 0.375,
+    "precision": 0.231,
+    "missedByRule": 0
+   },
+   "28986": {
+    "name": "Psammophis elegans",
+    "danger": "mild",
+    "testPhotos": 11,
+    "recall": 0.545,
+    "top3": 0.727,
+    "after2021": 5,
+    "recallAfter2021": 0.8,
+    "precision": 0.462,
+    "missedByRule": null
+   },
+   "116565": {
+    "name": "Xenocalamus bicolor",
+    "danger": "mild",
+    "testPhotos": 11,
+    "recall": 0.545,
+    "top3": 0.636,
+    "after2021": 6,
+    "recallAfter2021": 0.5,
+    "precision": 0.667,
+    "missedByRule": null
+   },
+   "29539": {
+    "name": "Lycodonomorphus laevissimus",
+    "danger": "harmless",
+    "testPhotos": 9,
+    "recall": 0.111,
+    "top3": 0.222,
+    "after2021": 6,
+    "recallAfter2021": 0.0,
+    "precision": 0.25,
+    "missedByRule": null
+   },
+   "29359": {
+    "name": "Natriciteres olivacea",
+    "danger": "harmless",
+    "testPhotos": 4,
+    "recall": 0.5,
+    "top3": 0.75,
+    "after2021": 3,
+    "recallAfter2021": 0.667,
+    "precision": 0.167,
+    "missedByRule": null
+   },
+   "26726": {
+    "name": "Dasypeltis medici",
+    "danger": "harmless",
+    "testPhotos": 6,
+    "recall": 0.333,
+    "top3": 0.833,
+    "after2021": 3,
+    "recallAfter2021": 0.333,
+    "precision": 0.333,
+    "missedByRule": null
+   },
+   "31088": {
+    "name": "Echis pyramidum",
+    "danger": "deadly",
+    "testPhotos": 9,
+    "recall": 0.222,
+    "top3": 0.556,
+    "after2021": 6,
+    "recallAfter2021": 0.333,
+    "precision": 0.4,
+    "missedByRule": 0
+   },
+   "82807": {
+    "name": "Naja ashei",
+    "danger": "deadly",
+    "testPhotos": 9,
+    "recall": 0.222,
+    "top3": 0.444,
+    "after2021": 7,
+    "recallAfter2021": 0.286,
+    "precision": 0.222,
+    "missedByRule": 0
+   },
+   "30325": {
+    "name": "Duberria variegata",
+    "danger": "harmless",
+    "testPhotos": 9,
+    "recall": 0.333,
+    "top3": 0.556,
+    "after2021": 4,
+    "recallAfter2021": 0.5,
+    "precision": 0.5,
+    "missedByRule": null
+   },
+   "28455": {
+    "name": "Telescopus beetzi",
+    "danger": "mild",
+    "testPhotos": 8,
+    "recall": 0.5,
+    "top3": 0.875,
+    "after2021": 4,
+    "recallAfter2021": 0.5,
+    "precision": 0.8,
+    "missedByRule": null
+   },
+   "29450": {
+    "name": "Malpolon insignitus",
+    "danger": "dangerous",
+    "testPhotos": 8,
+    "recall": 0.25,
+    "top3": 0.875,
+    "after2021": 5,
+    "recallAfter2021": 0.2,
+    "precision": 0.074,
+    "missedByRule": 0
+   },
+   "30880": {
+    "name": "Atheris nitschei",
+    "danger": "deadly",
+    "testPhotos": 8,
+    "recall": 0.875,
+    "top3": 0.875,
+    "after2021": 5,
+    "recallAfter2021": 1.0,
+    "precision": 0.875,
+    "missedByRule": 0
+   },
+   "797732": {
+    "name": "Naja savannula",
+    "danger": "deadly",
+    "testPhotos": 9,
+    "recall": 0.111,
+    "top3": 0.667,
+    "after2021": 6,
+    "recallAfter2021": 0.0,
+    "precision": 0.2,
+    "missedByRule": 0
+   },
+   "29743": {
+    "name": "Leioheterodon geayi",
+    "danger": "unknown",
+    "testPhotos": 8,
+    "recall": 0.375,
+    "top3": 0.625,
+    "after2021": 6,
+    "recallAfter2021": 0.5,
+    "precision": 1.0,
+    "missedByRule": null
+   },
+   "28780": {
+    "name": "Rhamnophis aethiopissa",
+    "danger": "dangerous",
+    "testPhotos": 8,
+    "recall": 0.875,
+    "top3": 1.0,
+    "after2021": 7,
+    "recallAfter2021": 0.857,
+    "precision": 0.583,
+    "missedByRule": 0
+   },
+   "1719136": {
+    "name": "Psammophis trivirgatus",
+    "danger": "mild",
+    "testPhotos": 8,
+    "recall": 0.625,
+    "top3": 0.625,
+    "after2021": 4,
+    "recallAfter2021": 0.5,
+    "precision": 0.714,
+    "missedByRule": null
+   },
+   "29009": {
+    "name": "Prosymna lineata",
+    "danger": "harmless",
+    "testPhotos": 10,
+    "recall": 0.7,
+    "top3": 0.9,
+    "after2021": 6,
+    "recallAfter2021": 0.833,
+    "precision": 0.778,
+    "missedByRule": null
+   },
+   "26888": {
+    "name": "Coronella girondica",
+    "danger": "harmless",
+    "testPhotos": 8,
+    "recall": 0.875,
+    "top3": 1.0,
+    "after2021": 5,
+    "recallAfter2021": 0.8,
+    "precision": 0.28,
+    "missedByRule": null
+   },
+   "110765": {
+    "name": "Psammophis biseriatus",
+    "danger": "mild",
+    "testPhotos": 7,
+    "recall": 0.429,
+    "top3": 0.714,
+    "after2021": 6,
+    "recallAfter2021": 0.5,
+    "precision": 0.6,
+    "missedByRule": null
+   },
+   "32208": {
+    "name": "Eryx colubrinus",
+    "danger": "harmless",
+    "testPhotos": 7,
+    "recall": 0.571,
+    "top3": 0.714,
+    "after2021": 5,
+    "recallAfter2021": 0.6,
+    "precision": 0.571,
+    "missedByRule": null
+   },
+   "30486": {
+    "name": "Naja pallida",
+    "danger": "deadly",
+    "testPhotos": 7,
+    "recall": 0.714,
+    "top3": 0.857,
+    "after2021": 5,
+    "recallAfter2021": 0.6,
+    "precision": 0.385,
+    "missedByRule": 0
+   },
+   "28860": {
+    "name": "Pythonodipsas carinata",
+    "danger": "mild",
+    "testPhotos": 12,
+    "recall": 0.5,
+    "top3": 0.667,
+    "after2021": 10,
+    "recallAfter2021": 0.5,
+    "precision": 0.667,
+    "missedByRule": null
+   },
+   "29987": {
+    "name": "Grayia smithii",
+    "danger": "unknown",
+    "testPhotos": 7,
+    "recall": 0.143,
+    "top3": 0.429,
+    "after2021": 4,
+    "recallAfter2021": 0.25,
+    "precision": 0.143,
+    "missedByRule": null
+   },
+   "29663": {
+    "name": "Liophidium torquatum",
+    "danger": "unknown",
+    "testPhotos": 7,
+    "recall": 0.571,
+    "top3": 0.857,
+    "after2021": 5,
+    "recallAfter2021": 0.6,
+    "precision": 0.5,
+    "missedByRule": null
+   },
+   "28965": {
+    "name": "Psammophis sudanensis",
+    "danger": "mild",
+    "testPhotos": 6,
+    "recall": 0.167,
+    "top3": 0.333,
+    "after2021": 3,
+    "recallAfter2021": 0.0,
+    "precision": 0.25,
+    "missedByRule": null
+   },
+   "145965": {
+    "name": "Bitis rhinoceros",
+    "danger": "deadly",
+    "testPhotos": 6,
+    "recall": 0.0,
+    "top3": 0.667,
+    "after2021": 3,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": 0
+   },
+   "32610": {
+    "name": "Afrotyphlops lineolatus",
+    "danger": "harmless",
+    "testPhotos": 6,
+    "recall": 0.0,
+    "top3": 0.333,
+    "after2021": 5,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": null
+   },
+   "539884": {
+    "name": "Leptotyphlops merkeri",
+    "danger": "harmless",
+    "testPhotos": 8,
+    "recall": 0.0,
+    "top3": 0.375,
+    "after2021": 6,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": null
+   },
+   "29455": {
+    "name": "Madagascarophis meridionalis",
+    "danger": "dangerous",
+    "testPhotos": 6,
+    "recall": 0.0,
+    "top3": 0.5,
+    "after2021": 4,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": 1
+   },
+   "99689": {
+    "name": "Echis ocellatus",
+    "danger": "deadly",
+    "testPhotos": 6,
+    "recall": 0.333,
+    "top3": 0.333,
+    "after2021": 6,
+    "recallAfter2021": 0.333,
+    "precision": 0.4,
+    "missedByRule": 0
+   },
+   "28635": {
+    "name": "Spalerosophis dolichospilus",
+    "danger": "unknown",
+    "testPhotos": 6,
+    "recall": 0.667,
+    "top3": 0.833,
+    "after2021": 5,
+    "recallAfter2021": 0.6,
+    "precision": 0.8,
+    "missedByRule": null
+   },
+   "32123": {
+    "name": "Calabaria reinhardtii",
+    "danger": "harmless",
+    "testPhotos": 6,
+    "recall": 0.5,
+    "top3": 0.667,
+    "after2021": 5,
+    "recallAfter2021": 0.6,
+    "precision": 0.6,
+    "missedByRule": null
+   },
+   "1250150": {
+    "name": "Toxicodryas adamantea",
+    "danger": "unknown",
+    "testPhotos": 4,
+    "recall": 0.75,
+    "top3": 1.0,
+    "after2021": 2,
+    "recallAfter2021": 0.5,
+    "precision": 0.6,
+    "missedByRule": null
+   },
+   "30921": {
+    "name": "Vipera monticola",
+    "danger": "dangerous",
+    "testPhotos": 6,
+    "recall": 0.333,
+    "top3": 1.0,
+    "after2021": 6,
+    "recallAfter2021": 0.333,
+    "precision": 0.667,
+    "missedByRule": 0
+   },
+   "30861": {
+    "name": "Bitis xeropaga",
+    "danger": "dangerous",
+    "testPhotos": 6,
+    "recall": 0.167,
+    "top3": 0.167,
+    "after2021": 5,
+    "recallAfter2021": 0.2,
+    "precision": 0.143,
+    "missedByRule": 0
+   },
+   "26529": {
+    "name": "Dipsadoboa flavida",
+    "danger": "mild",
+    "testPhotos": 1,
+    "recall": 1.0,
+    "top3": 1.0,
+    "after2021": 1,
+    "recallAfter2021": 1.0,
+    "precision": 0.333,
+    "missedByRule": null
+   },
+   "29089": {
+    "name": "Philothamnus dorsalis",
+    "danger": "harmless",
+    "testPhotos": 4,
+    "recall": 0.25,
+    "top3": 0.5,
+    "after2021": 4,
+    "recallAfter2021": 0.25,
+    "precision": 1.0,
+    "missedByRule": null
+   },
+   "28952": {
+    "name": "Psammophylax variabilis",
+    "danger": "mild",
+    "testPhotos": 3,
+    "recall": 0.0,
+    "top3": 0.667,
+    "after2021": 1,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": null
+   },
+   "109305": {
+    "name": "Philothamnus irregularis",
+    "danger": "harmless",
+    "testPhotos": 6,
+    "recall": 0.5,
+    "top3": 1.0,
+    "after2021": 5,
+    "recallAfter2021": 0.6,
+    "precision": 0.6,
+    "missedByRule": null
+   },
+   "27329": {
+    "name": "Afronatrix anoscopus",
+    "danger": "harmless",
+    "testPhotos": 5,
+    "recall": 0.0,
+    "top3": 0.2,
+    "after2021": 3,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": null
+   },
+   "29763": {
+    "name": "Lamprophis fuscus",
+    "danger": "harmless",
+    "testPhotos": 2,
+    "recall": 0.5,
+    "top3": 0.5,
+    "after2021": 2,
+    "recallAfter2021": 0.5,
+    "precision": 0.2,
+    "missedByRule": null
+   },
+   "32474": {
+    "name": "Namibiana occidentalis",
+    "danger": "harmless",
+    "testPhotos": 5,
+    "recall": 0.6,
+    "top3": 1.0,
+    "after2021": 3,
+    "recallAfter2021": 0.333,
+    "precision": 0.75,
+    "missedByRule": null
+   },
+   "28895": {
+    "name": "Pseudoxyrhopus tritaeniatus",
+    "danger": "unknown",
+    "testPhotos": 5,
+    "recall": 1.0,
+    "top3": 1.0,
+    "after2021": 2,
+    "recallAfter2021": 1.0,
+    "precision": 1.0,
+    "missedByRule": null
+   },
+   "29014": {
+    "name": "Prosymna janii",
+    "danger": "harmless",
+    "testPhotos": 7,
+    "recall": 1.0,
+    "top3": 1.0,
+    "after2021": 4,
+    "recallAfter2021": 1.0,
+    "precision": 0.778,
+    "missedByRule": null
+   },
+   "28962": {
+    "name": "Psammophis trigrammus",
+    "danger": "mild",
+    "testPhotos": 6,
+    "recall": 0.333,
+    "top3": 0.5,
+    "after2021": 1,
+    "recallAfter2021": 0.0,
+    "precision": 0.4,
+    "missedByRule": null
+   },
+   "64080": {
+    "name": "Spalerosophis diadema",
+    "danger": "mild",
+    "testPhotos": 5,
+    "recall": 0.8,
+    "top3": 1.0,
+    "after2021": 2,
+    "recallAfter2021": 0.5,
+    "precision": 0.2,
+    "missedByRule": null
+   },
+   "1250149": {
+    "name": "Toxicodryas vexator",
+    "danger": "deadly",
+    "testPhotos": 5,
+    "recall": 0.0,
+    "top3": 0.0,
+    "after2021": 4,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": 0
+   },
+   "30823": {
+    "name": "Causus lichtensteinii",
+    "danger": "dangerous",
+    "testPhotos": 5,
+    "recall": 0.6,
+    "top3": 0.8,
+    "after2021": 3,
+    "recallAfter2021": 0.667,
+    "precision": 0.75,
+    "missedByRule": 0
+   },
+   "94805": {
+    "name": "Atheris hispida",
+    "danger": "deadly",
+    "testPhotos": 5,
+    "recall": 0.6,
+    "top3": 0.8,
+    "after2021": 3,
+    "recallAfter2021": 0.667,
+    "precision": 1.0,
+    "missedByRule": 0
+   },
+   "30654": {
+    "name": "Elapsoidea loveridgei",
+    "danger": "dangerous",
+    "testPhotos": 5,
+    "recall": 0.0,
+    "top3": 0.4,
+    "after2021": 3,
+    "recallAfter2021": 0.0,
+    "precision": null,
+    "missedByRule": 0
+   },
+   "30883": {
+    "name": "Atheris ceratophora",
+    "danger": "deadly",
+    "testPhotos": 6,
+    "recall": 0.167,
+    "top3": 0.5,
+    "after2021": 4,
+    "recallAfter2021": 0.25,
+    "precision": 0.5,
+    "missedByRule": 0
+   },
+   "95800": {
+    "name": "Bitis albanica",
+    "danger": "dangerous",
+    "testPhotos": 2,
+    "recall": 0.0,
+    "top3": 0.0,
+    "after2021": 0,
+    "recallAfter2021": null,
+    "precision": null,
+    "missedByRule": 0
+   },
+   "30878": {
+    "name": "Atheris rungweensis",
+    "danger": "deadly",
+    "testPhotos": 4,
+    "recall": 0.5,
+    "top3": 1.0,
+    "after2021": 3,
+    "recallAfter2021": 0.667,
+    "precision": 1.0,
+    "missedByRule": 0
+   },
+   "100411": {
+    "name": "Eryx jaculus",
+    "danger": "harmless",
+    "testPhotos": 1,
+    "recall": 1.0,
+    "top3": 1.0,
+    "after2021": 1,
+    "recallAfter2021": 1.0,
+    "precision": 0.091,
+    "missedByRule": null
+   },
+   "797731": {
+    "name": "Naja guineensis",
+    "danger": "deadly",
+    "testPhotos": 5,
+    "recall": 0.2,
+    "top3": 0.6,
+    "after2021": 5,
+    "recallAfter2021": 0.2,
+    "precision": 0.5,
+    "missedByRule": 0
+   },
+   "35164": {
+    "name": "Hydrophis platurus",
+    "danger": "deadly",
+    "testPhotos": 3,
+    "recall": 1.0,
+    "top3": 1.0,
+    "after2021": 0,
+    "recallAfter2021": null,
+    "precision": 0.273,
+    "missedByRule": 0
+   },
+   "30662": {
+    "name": "Elapsoidea semiannulata",
+    "danger": "dangerous",
+    "testPhotos": 3,
+    "recall": 0.667,
+    "top3": 1.0,
+    "after2021": 1,
+    "recallAfter2021": 1.0,
+    "precision": 0.333,
+    "missedByRule": 0
+   },
+   "116505": {
+    "name": "Atractaspis fallax",
+    "danger": "deadly",
+    "testPhotos": 3,
+    "recall": 0.0,
+    "top3": 0.0,
+    "after2021": 2,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": 1
+   },
+   "30456": {
+    "name": "Naja annulata",
+    "danger": "deadly",
+    "testPhotos": 4,
+    "recall": 0.5,
+    "top3": 0.75,
+    "after2021": 1,
+    "recallAfter2021": 0.0,
+    "precision": 0.667,
+    "missedByRule": 0
+   },
+   "31037": {
+    "name": "Montatheris hindii",
+    "danger": "deadly",
+    "testPhotos": 3,
+    "recall": 0.0,
+    "top3": 0.333,
+    "after2021": 3,
+    "recallAfter2021": 0.0,
+    "precision": null,
+    "missedByRule": 0
+   },
+   "30819": {
+    "name": "Causus resimus",
+    "danger": "dangerous",
+    "testPhotos": 3,
+    "recall": 0.0,
+    "top3": 0.0,
+    "after2021": 1,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": 1
+   },
+   "31085": {
+    "name": "Echis coloratus",
+    "danger": "deadly",
+    "testPhotos": 2,
+    "recall": 1.0,
+    "top3": 1.0,
+    "after2021": 0,
+    "recallAfter2021": null,
+    "precision": 0.222,
+    "missedByRule": 0
+   },
+   "966781": {
+    "name": "Natrix astreptophora",
+    "danger": "harmless",
+    "testPhotos": 1,
+    "recall": 1.0,
+    "top3": 1.0,
+    "after2021": 1,
+    "recallAfter2021": 1.0,
+    "precision": 0.036,
+    "missedByRule": null
+   },
+   "109636": {
+    "name": "Platyceps saharicus",
+    "danger": "unknown",
+    "testPhotos": 1,
+    "recall": 0.0,
+    "top3": 0.0,
+    "after2021": 1,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": null
+   },
+   "106360": {
+    "name": "Myriopholis macrorhyncha",
+    "danger": "harmless",
+    "testPhotos": 1,
+    "recall": 1.0,
+    "top3": 1.0,
+    "after2021": 0,
+    "recallAfter2021": null,
+    "precision": 0.111,
+    "missedByRule": null
+   },
+   "27072": {
+    "name": "Platyceps rhodorachis",
+    "danger": "mild",
+    "testPhotos": 1,
+    "recall": 0.0,
+    "top3": 1.0,
+    "after2021": 1,
+    "recallAfter2021": 0.0,
+    "precision": 0.0,
+    "missedByRule": null
+   },
+   "group:other-snake": {
+    "name": "A snake not on our list (rare local species or escaped pet)",
+    "danger": "group",
+    "testPhotos": 405,
+    "recall": 0.264,
+    "top3": 0.541,
+    "after2021": 269,
+    "recallAfter2021": 0.242,
+    "precision": 0.525,
+    "missedByRule": null
+   },
+   "group:crocodile": {
+    "name": "Crocodile",
+    "danger": "group",
+    "testPhotos": 123,
+    "recall": 0.967,
+    "top3": 0.984,
+    "after2021": 78,
+    "recallAfter2021": 0.974,
+    "precision": 0.881,
+    "missedByRule": null
+   },
+   "group:tortoise-or-turtle": {
+    "name": "Tortoise, terrapin or turtle",
+    "danger": "group",
+    "testPhotos": 138,
+    "recall": 0.978,
+    "top3": 1.0,
+    "after2021": 76,
+    "recallAfter2021": 1.0,
+    "precision": 0.931,
+    "missedByRule": null
+   },
+   "group:monitor-lizard": {
+    "name": "Monitor lizard (leguaan)",
+    "danger": "group",
+    "testPhotos": 122,
+    "recall": 0.91,
+    "top3": 0.967,
+    "after2021": 94,
+    "recallAfter2021": 0.926,
+    "precision": 0.847,
+    "missedByRule": null
+   },
+   "group:chameleon": {
+    "name": "Chameleon",
+    "danger": "group",
+    "testPhotos": 125,
+    "recall": 0.92,
+    "top3": 0.952,
+    "after2021": 83,
+    "recallAfter2021": 0.904,
+    "precision": 0.95,
+    "missedByRule": null
+   },
+   "group:gecko": {
+    "name": "Gecko",
+    "danger": "group",
+    "testPhotos": 124,
+    "recall": 0.903,
+    "top3": 0.944,
+    "after2021": 97,
+    "recallAfter2021": 0.918,
+    "precision": 0.966,
+    "missedByRule": null
+   },
+   "group:legless-lizard": {
+    "name": "Legless lizard or burrowing skink",
+    "danger": "group",
+    "testPhotos": 133,
+    "recall": 0.692,
+    "top3": 0.835,
+    "after2021": 84,
+    "recallAfter2021": 0.69,
+    "precision": 0.767,
+    "missedByRule": null
+   },
+   "group:lizard": {
+    "name": "Lizard or skink",
+    "danger": "group",
+    "testPhotos": 123,
+    "recall": 0.829,
+    "top3": 0.943,
+    "after2021": 93,
+    "recallAfter2021": 0.817,
+    "precision": 0.864,
+    "missedByRule": null
+   },
+   "group:worm": {
+    "name": "Worm (earthworm, caecilian or flatworm)",
+    "danger": "group",
+    "testPhotos": 124,
+    "recall": 0.766,
+    "top3": 0.871,
+    "after2021": 83,
+    "recallAfter2021": 0.807,
+    "precision": 0.736,
+    "missedByRule": null
+   },
+   "group:frog": {
+    "name": "Frog or toad",
+    "danger": "group",
+    "testPhotos": 124,
+    "recall": 0.944,
+    "top3": 0.968,
+    "after2021": 72,
+    "recallAfter2021": 0.972,
+    "precision": 0.936,
+    "missedByRule": null
+   },
+   "group:scorpion": {
+    "name": "Scorpion",
+    "danger": "group",
+    "testPhotos": 133,
+    "recall": 0.97,
+    "top3": 0.985,
+    "after2021": 91,
+    "recallAfter2021": 0.978,
+    "precision": 0.942,
+    "missedByRule": null
+   },
+   "group:spider": {
+    "name": "Spider or sun spider",
+    "danger": "group",
+    "testPhotos": 146,
+    "recall": 0.904,
+    "top3": 0.959,
+    "after2021": 108,
+    "recallAfter2021": 0.917,
+    "precision": 0.971,
+    "missedByRule": null
+   },
+   "group:centipede-or-millipede": {
+    "name": "Centipede or millipede",
+    "danger": "group",
+    "testPhotos": 128,
+    "recall": 0.906,
+    "top3": 0.953,
+    "after2021": 109,
+    "recallAfter2021": 0.908,
+    "precision": 0.943,
+    "missedByRule": null
+   },
+   "group:insect": {
+    "name": "Insect",
+    "danger": "group",
+    "testPhotos": 124,
+    "recall": 0.935,
+    "top3": 0.984,
+    "after2021": 84,
+    "recallAfter2021": 0.929,
+    "precision": 0.899,
+    "missedByRule": null
+   },
+   "group:bird": {
+    "name": "Bird",
+    "danger": "group",
+    "testPhotos": 125,
+    "recall": 0.92,
+    "top3": 0.968,
+    "after2021": 83,
+    "recallAfter2021": 0.928,
+    "precision": 0.757,
+    "missedByRule": null
+   },
+   "group:mammal": {
+    "name": "Mammal",
+    "danger": "group",
+    "testPhotos": 123,
+    "recall": 0.886,
+    "top3": 0.951,
+    "after2021": 77,
+    "recallAfter2021": 0.909,
+    "precision": 0.865,
+    "missedByRule": null
+   },
+   "group:fish": {
+    "name": "Fish or eel",
+    "danger": "group",
+    "testPhotos": 128,
+    "recall": 0.898,
+    "top3": 0.969,
+    "after2021": 76,
+    "recallAfter2021": 0.908,
+    "precision": 0.906,
+    "missedByRule": null
+   },
+   "group:other": {
+    "name": "Something else (plant, object, person, other)",
+    "danger": "group",
+    "testPhotos": 524,
+    "recall": 0.918,
+    "top3": 0.968,
+    "after2021": 484,
+    "recallAfter2021": 0.924,
+    "precision": 0.904,
+    "missedByRule": null
+   }
+  }
+ },
+ "licence": "weights CC BY-NC 4.0; see ml/README.md"
+}
