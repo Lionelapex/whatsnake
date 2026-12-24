@@ -51,9 +51,20 @@ export function SpeciesTile({ s }: { s: Species }) {
   )
 }
 
+const LICENSE_PAGE: Record<string, string> = {
+  'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/',
+  'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',
+}
+
+/** Who took the picture, with a link to the original. Goes right under the picture. */
 export function Credit({ id }: { id: string }) {
   const p = photoOf(id)
-  return p ? <a className="credit" href={p.sourceUrl} target="_blank" rel="noreferrer">Photo: {p.credit}, {p.license}</a> : null
+  if (!p) return null
+  const site = /inaturalist\.org/.test(p.sourceUrl) ? 'iNaturalist' : new URL(p.sourceUrl).hostname.replace(/^www\./, '')
+  return (
+    <p className="credit">Photo by <strong>{p.credit}</strong>. <a href={p.sourceUrl} target="_blank" rel="noreferrer">See the original on {site}</a>. Licence:{' '}
+      {LICENSE_PAGE[p.license] ? <a href={LICENSE_PAGE[p.license]} target="_blank" rel="noreferrer">{p.license}</a> : p.license}</p>
+  )
 }
 
 /** Everything known about one snake. Used on its own page and under a result. */

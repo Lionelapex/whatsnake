@@ -39,11 +39,11 @@ export function SpeciesPage({ id }: { id: string }) {
       <TopBar title="Snakes" />
       {photo && <img className="result-photo big" src={photo.src} alt={s.commonName} />}
       <SpeciesHead s={s} />
+      <Credit id={id} />
       <div className="pad stack roomy">
         {unseen && <p className="notice">A photo check cannot recognise this snake yet. It may show the name of a similar snake.</p>}
         <SpeciesDetails s={s} />
         {isDangerous(s.danger) && <BittenLink />}
-        <Credit id={id} />
       </div>
     </Page>
   )
