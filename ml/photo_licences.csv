@@ -7,9 +7,9 @@ test,CC-BY-ND,73
 test,CC-BY-SA,122
 test,CC0,249
 test,https://creativecommons.org/licenses/by/2.0/,399
-train,CC-BY,3482
-train,CC-BY-NC,28836
-train,CC0,918
+train,CC-BY,5000
+train,CC-BY-NC,47087
+train,CC0,1200
 train,https://creativecommons.org/licenses/by/2.0/,1308
 unseen,CC-BY,21
 unseen,CC-BY-NC,150

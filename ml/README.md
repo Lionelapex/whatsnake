@@ -6,11 +6,14 @@ Test results, thresholds and weak spots are in [REPORT.md](REPORT.md).
 
 ## Train it again
 
+`photos.csv.gz` is the list for round 2, which has 54,595 training photos. The model in the app is still from round 1, which used
+34,544 of them. The validation and test photos are the same in both rounds, so the scores can be compared.
+
     python -m venv .venv && . .venv/bin/activate          # Windows: .venv\Scripts\activate
     pip install -r requirements.txt
     python run_all.py --workdir ~/whatsnake-ml --device auto --batch 48 --epochs 5
 
-This downloads the photos in `photos.csv.gz` (about 5 GB) and the starting weights (170 MB), trains, exports to
+This downloads the photos in `photos.csv.gz` (about 7 GB) and the starting weights (170 MB), trains, exports to
 `public/model/` and evaluates. Run the same command again after an interruption: finished steps are skipped and training
 resumes from its last checkpoint (every 600 steps). To train again from the start, use another `--name`.
 
@@ -45,6 +48,7 @@ published model was trained on 3 CPU cores.
 | Choose classes and photos, split by photographer | `02_select.py`, `region.py`, `danger.py` |
 | Everyday objects and people from Open Images | `02b_openimages.py` |
 | Download, drop near-duplicates and unsuitable licences | `03_download.py`, `04_clean.py`, `14_photo_list.py` |
+| Add more training photos later, leaving the test photos alone | `17_more_photos.py` |
 | Compare backbones with a linear head | `05_embed.py`, `06_probe.py` |
 | Fine-tune | `07_finetune.py` |
 | Blend with the starting model | `15_interpolate.py` |
