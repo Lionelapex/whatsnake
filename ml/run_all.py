@@ -10,7 +10,7 @@ import argparse,os,subprocess,sys,urllib.request,datetime
 H=os.path.dirname(os.path.abspath(__file__))
 p=argparse.ArgumentParser(formatter_class=argparse.RawDescriptionHelpFormatter,description=__doc__)
 p.add_argument('--workdir',required=True,help='scratch folder, about 10 GB'); p.add_argument('--device',default='auto'); p.add_argument('--batch',type=int,default=48); p.add_argument('--epochs',type=float,default=5)
-p.add_argument('--backbone',default='hieradet_d_small_dino-v2-inat21-256px'); p.add_argument('--size',type=int,default=256); p.add_argument('--lr',type=float,default=1e-4); p.add_argument('--freeze',type=int,default=0)
+p.add_argument('--backbone',default='hieradet_d_small_dino-v2-inat21-256px'); p.add_argument('--size',type=int,default=256); p.add_argument('--lr',type=float,default=1e-4); p.add_argument('--freeze',type=int,default=0); p.add_argument('--init',help='name of a checkpoint in WORKDIR to start from, without .pt'); p.add_argument('--extra',nargs=2,metavar=('LIST.csv','PHOTOS.zip'),help='more training photos from a ZIP, see 18_add_folder.py')
 p.add_argument('--refresh-data',action='store_true'); p.add_argument('--threads',type=int,default=max(1,(os.cpu_count() or 2)-1)); p.add_argument('--workers',type=int,default=4); p.add_argument('--name',default='final'); p.add_argument('--out',default=os.path.join(H,'..','public','model'))
 a=p.parse_args(); W=os.path.abspath(os.path.expanduser(a.workdir)); py=sys.executable
 for d in('meta','img','dl','weights'): os.makedirs(f'{W}/{d}',exist_ok=True)
@@ -30,7 +30,8 @@ elif not ex('meta/clean.parquet'):   # the exact committed photo list: same phot
     import pandas as pd
     run(py,f'{H}/03_download.py',W,f'{H}/photos.csv.gz'); d=pd.read_csv(f'{H}/photos.csv.gz',dtype=str,keep_default_na=False)
     n=len(d); d=d[[ex(f'img/{x}.jpg') for x in d.photo]].reset_index(drop=True); print(f'{len(d)} of {n} photos available'); d.to_parquet(f'{W}/meta/clean.parquet')
+if a.extra: run(py,f'{H}/18_add_folder.py',W,*map(os.path.abspath,a.extra))
 b=a.backbone; repo=b.removesuffix('-256px').removesuffix('-224px'); get(f'https://huggingface.co/birder-project/{repo}/resolve/main/{b}.pt',f'{W}/weights/{b}.pt')
-run(py,f'{H}/07_finetune.py',W,b,a.size,a.epochs,'ft_'+a.name,'--device',a.device,'--bs',a.batch,'--lr',a.lr,'--freeze',a.freeze,'--threads',a.threads,'--workers',a.workers)
+run(py,f'{H}/07_finetune.py',W,b,a.size,a.epochs,'ft_'+a.name,'--device',a.device,'--bs',a.batch,'--lr',a.lr,'--freeze',a.freeze,'--threads',a.threads,'--workers',a.workers,*(['--init',a.init] if a.init else []))
 os.makedirs(a.out,exist_ok=True); m=os.path.join(a.out,'model.onnx')
 run(py,f'{H}/08_export.py',W,b,a.size,'ft_'+a.name,m); run(py,f'{H}/09_evaluate.py',W,m,a.size,datetime.datetime.now().strftime('%Y.%m.%d-%H%M'),'ship_'+a.name)

@@ -2352,5 +2352,30 @@
   "id": "group:other",
   "name": "Something else (plant, object, person, other)",
   "photosAvailable": 237363
+ },
+ {
+  "id": "116499",
+  "scientificName": "Atractaspis congica",
+  "note": "added in round 2, very few photos"
+ },
+ {
+  "id": "116502",
+  "scientificName": "Atractaspis duerdeni",
+  "note": "added in round 2, very few photos"
+ },
+ {
+  "id": "31007",
+  "scientificName": "Proatheris superciliaris",
+  "note": "added in round 2, very few photos"
+ },
+ {
+  "id": "73701",
+  "scientificName": "Bitis inornata",
+  "note": "added in round 2, very few photos"
+ },
+ {
+  "id": "94806",
+  "scientificName": "Atheris mabuensis",
+  "note": "added in round 2, very few photos"
  }
 ]

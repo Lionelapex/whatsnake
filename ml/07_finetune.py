@@ -34,7 +34,10 @@ def evaluate(net,f,S,dev,split='val'):
 if __name__=='__main__':
     a=a.parse_args(); torch.set_num_threads(a.threads); torch.manual_seed(1); random.seed(1); W=a.W; f=table(W); tr=f[f.split=='train'].reset_index(drop=True); dev=a.device if a.device!='auto' else 'cuda' if torch.cuda.is_available() else 'mps' if torch.backends.mps.is_available() else 'cpu'; print('device',dev); S2=a.eval_size or a.S
     net=Net(backbone(a.B,W),len(CLASSES)); 
-    if a.init: net.load_state_dict(torch.load(f'{W}/{a.init}.pt')['ema'])
+    if a.init:   # new classes sit at the end of classes.json: keep the old answers, start the new ones from the average
+        q=torch.load(f'{W}/{a.init}.pt',map_location='cpu')['ema']; k=len(q['head.bias']); h=net.head.state_dict()
+        for n in('weight','bias'): h[n][:k]=q['head.'+n]; h[n][k:]=q['head.'+n].mean(0); q['head.'+n]=h[n]
+        net.load_state_dict(q); print('start from',a.init,k,'classes, now',len(CLASSES))
     if a.head: h=torch.load(f'{W}/{a.head}'); net.head.weight.data.copy_(h['weight']/h['T']); net.head.bias.data.copy_(h['bias']/h['T'])
     G=layers(net.b); print('groups',len(G))
     opt=[]

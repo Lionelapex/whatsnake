@@ -6,6 +6,8 @@ Test results, thresholds and weak spots are in [REPORT.md](REPORT.md).
 
 ## Train it again
 
+Round 2 has five more snakes, so `classes.json` now lists 217 classes. The model in the app still has 212.
+
 `photos.csv.gz` is the list for round 2, which has 54,595 training photos. The model in the app is still from round 1, which used
 34,544 of them. The validation and test photos are the same in both rounds, so the scores can be compared.
 
@@ -19,6 +21,7 @@ resumes from its last checkpoint (every 600 steps). To train again from the star
 
 - `--device auto` uses a GPU when PyTorch sees one, otherwise the CPU. Mixed precision is on for both.
 - Out of GPU memory: lower `--batch`.
+- `--init NAME` starts from an earlier result, `NAME.pt` in the work folder. `--extra LIST.csv PHOTOS.zip` adds your own photos.
 - `--refresh-data` picks new photos from the current iNaturalist tables. It streams 35 GB, needs bash, curl, zcat, awk and
   mawk, and can change `classes.json`. Photographers in `observer_splits.csv.gz` stay in the same split.
 
@@ -49,6 +52,7 @@ published model was trained on 3 CPU cores.
 | Everyday objects and people from Open Images | `02b_openimages.py` |
 | Download, drop near-duplicates and unsuitable licences | `03_download.py`, `04_clean.py`, `14_photo_list.py` |
 | Add more training photos later, leaving the test photos alone | `17_more_photos.py` |
+| Add training photos from a ZIP and a list | `18_add_folder.py` |
 | Compare backbones with a linear head | `05_embed.py`, `06_probe.py` |
 | Fine-tune | `07_finetune.py` |
 | Blend with the starting model | `15_interpolate.py` |
@@ -75,4 +79,5 @@ published model was trained on 3 CPU cores.
   Apache-2.0, trained by its authors on iNaturalist 2021.
 - **Photos:** iNaturalist open data and Open Images V7. Every photo with its licence, photographer id and page is listed in
   `photos.csv.gz`; counts are in `photo_licences.csv`. Training used 28,836 CC BY-NC, 4,790 CC BY and 918 CC0 photos.
-  No-derivatives and share-alike photos are used for testing only.
+  In this list, no-derivatives and share-alike photos are used for testing only. Round 2 also trains on 114 photos from
+  other sources, some with other or unstated licences. They are not in this repository and are not shown in the app.
