@@ -1,8 +1,12 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import * as backend from './lib/backend'
+import { SIGN_IN_ON } from './config'
 import { classify, warmUp } from './lib/classifier'
+import { agree, agreement } from './lib/consent'
 import { dangerOf, isDangerous, isSnake } from './lib/data'
+import { NO_ANIMAL } from './lib/decide'
 import { addCheck, updateCheck } from './lib/history'
+import { askForPlace, phonePlace, placeInJpeg, type Place } from './lib/place'
 import { go, useRoute } from './router'
 import { Camera } from './screens/Camera'
 import { Help } from './screens/Help'
@@ -11,13 +15,14 @@ import { Me } from './screens/Me'
 import { Result } from './screens/Result'
 import { Review } from './screens/Review'
 import { SignIn } from './screens/SignIn'
+import { Terms, Welcome } from './screens/Sharing'
 import { Snakes, SpeciesPage } from './screens/Snakes'
 
 const Admin = lazy(() => import('./screens/Admin'))
 
 type Source = 'camera' | 'upload'
 export interface AppState {
-  photo: { canvas: HTMLCanvasElement; source: Source } | null
+  photo: { canvas: HTMLCanvasElement; source: Source; place?: Place } | null
   lastPhoto: { id: string; url: string } | null
   signedIn: boolean
   canSignIn: boolean
@@ -28,6 +33,7 @@ export interface AppState {
   check(square: HTMLCanvasElement): Promise<void>
 }
 
+const canSignIn = backend.isConfigured && SIGN_IN_ON
 const PENDING = 'pending-photo'
 const MAX_SIDE = 2400
 
@@ -48,7 +54,7 @@ async function toCanvas(image: File | Blob): Promise<HTMLCanvasElement> {
   }
 }
 
-function shrink(src: HTMLCanvasElement, max: number, quality: number): string {
+function resize(src: HTMLCanvasElement, max: number): HTMLCanvasElement {
   const scale = Math.min(1, max / Math.max(src.width, src.height))
   const c = document.createElement('canvas')
   c.width = Math.round(src.width * scale)
@@ -56,8 +62,11 @@ function shrink(src: HTMLCanvasElement, max: number, quality: number): string {
   const g = c.getContext('2d')!
   g.imageSmoothingQuality = 'high'
   g.drawImage(src, 0, 0, c.width, c.height)
-  return c.toDataURL('image/jpeg', quality)
+  return c
 }
+const shrink = (src: HTMLCanvasElement, max: number, quality: number) => resize(src, max).toDataURL('image/jpeg', quality)
+/** Drawn again from pixels, so the file carries no location or camera details. */
+const toJpeg = (src: HTMLCanvasElement) => new Promise<Blob | null>((done) => resize(src, 1024).toBlob(done, 'image/jpeg', 0.85))
 
 export function App() {
   const [page, arg] = useRoute()
@@ -67,13 +76,14 @@ export function App() {
   const [isAdmin, setIsAdmin] = useState(false)
   const [used, setUsed] = useState(() => backend.freeScansUsed())
   const [badFile, setBadFile] = useState(false)
-  const { allowed, remaining: checksLeft } = backend.scanAllowance({ used, signedIn, signInAvailable: backend.isConfigured })
+  const [agreed, setAgreed] = useState(() => !backend.isConfigured || !!agreement())
+  const { allowed, remaining: checksLeft } = backend.scanAllowance({ used, signedIn, signInAvailable: canSignIn })
   const locked = !allowed
   const lockedRef = useRef(locked)
   lockedRef.current = locked
 
   useEffect(() => {
-    if (!backend.isConfigured) return
+    if (!canSignIn) return
     return backend.onAuthChange(async (user) => {
       setSignedIn(!!user)
       setIsAdmin(user ? await backend.isAdmin() : false)
@@ -112,7 +122,9 @@ export function App() {
       } catch { /* no room: they can pick the photo again after signing in */ }
       return go('signin/limit')
     }
-    setPhoto({ canvas, source })
+    // The place inside the file is where the photo was taken, which may not be where the person is now.
+    const place = image instanceof File ? placeInJpeg(await image.slice(0, 256 * 1024).arrayBuffer()) : undefined
+    setPhoto({ canvas, source, place })
     go('review')
   }, [])
 
@@ -126,17 +138,36 @@ export function App() {
     const keep = [...new Set([...best.slice(0, 8), ...risk.filter((g) => g.p >= 0.01)])]
     addCheck({ id, at: Date.now(), thumb: shrink(square, 200, 0.75), guesses: keep })
     setLastPhoto({ id, url: shrink(square, 1024, 0.88) })
-    if (backend.isConfigured && !signedIn) setUsed(backend.countFreeScan())
-    void backend
-      .recordScan({ results: best.slice(0, 5), dangerFlag: riskShare >= labels.thresholds.danger, source: photo?.source ?? 'upload', modelVersion: labels.version })
-      .then((r) => { if (r.ok) updateCheck(id, { scanId: r.data.id }) })
+    if (canSignIn && !signedIn) setUsed(backend.countFreeScan())
+    const source = photo?.source ?? 'upload'
+    const results = best.slice(0, 5)
+    const terms = agreement()
+    const recorded = !terms ? undefined : backend
+      .recordScan({ results, dangerFlag: riskShare >= labels.thresholds.danger, source, modelVersion: labels.version })
+      .then((r) => {
+        if (r.ok) updateCheck(id, { scanId: r.data.id })
+        return r.ok ? r.data.id : undefined
+      })
+      .catch(() => undefined)
+    // Never a picture without an animal in it: that is most likely a mistake.
+    if (backend.isConfigured && terms && best[0].id !== NO_ANIMAL)
+      void Promise.all([recorded, toJpeg(square), photo?.place ?? (source === 'camera' ? phonePlace() : undefined)])
+        .then(async ([scanId, image, place]) => {
+          if (!image) return
+          const r = await backend.sharePhoto({ image, scanId, results, source, modelVersion: labels.version, consentVersion: terms.version, consentedAt: terms.at, place })
+          if (r.ok) updateCheck(id, { shared: r.data.status })
+        })
+        .catch(() => {}) // sharing must never get in the way of a result
     go(`result/${id}`)
   }, [photo, signedIn])
 
   const app: AppState = useMemo(
-    () => ({ photo, lastPhoto, signedIn, isAdmin, checksLeft, canSignIn: backend.isConfigured, review, check }),
+    () => ({ photo, lastPhoto, signedIn, isAdmin, checksLeft, canSignIn, review, check }),
     [photo, lastPhoto, signedIn, isAdmin, checksLeft, review, check],
   )
+
+  const open = ['help', 'snakes', 'terms'].includes(page)
+  if (!agreed && !open) return <Welcome onAgree={() => { agree(); setAgreed(true); askForPlace() }} />
 
   const screen = () => {
     switch (page) {
@@ -146,6 +177,7 @@ export function App() {
       case 'snakes': return arg ? <SpeciesPage id={arg} /> : <Snakes />
       case 'help': return <Help section={arg} />
       case 'me': return <Me app={app} />
+      case 'terms': return <Terms />
       case 'signin': return <SignIn limit={arg === 'limit'} />
       case 'admin': return <Suspense fallback={null}><Admin allowed={isAdmin} /></Suspense>
       default: return <Home app={app} />

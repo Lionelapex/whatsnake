@@ -8,6 +8,8 @@ export interface Check {
   guesses: Guess[]
   scanId?: string
   feedback?: 'right' | 'wrong'
+  /** Set when the person chose to share this photo. */
+  shared?: 'sent' | 'queued'
 }
 
 const KEY = 'checks.v1'

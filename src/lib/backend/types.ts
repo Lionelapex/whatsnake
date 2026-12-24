@@ -6,6 +6,8 @@ export type FailReason =
   | 'not_signed_in'
   | 'offline'
   | 'rate_limited'
+  /** No room for more shared photos. */
+  | 'full'
   /** Signed in, but not allowed (for example not an admin). */
   | 'forbidden'
   /** The server refused the data. */
@@ -53,6 +55,42 @@ export type ScanRecord = {
 
 /** "queued": saved on this device, sent when there is a connection. */
 export type RecordedScan = { id: string; status: 'sent' | 'queued' }
+
+export type SharePhotoInput = {
+  /** JPEG, already redrawn on a canvas so it carries no location or camera data. At most 600 KB. */
+  image: Blob
+  scanId?: string
+  results: ScanResult[]
+  source: ScanSource
+  modelVersion: string
+  /** Which wording the person agreed to, and when (ISO). */
+  consentVersion: string
+  consentedAt: string
+  /** Left out if it makes no sense (0,0 or out of range); that never stops the photo. */
+  place?: Place
+}
+/** Where the animal was seen, rounded to 2 decimals (about 1 km). */
+export type Place = { lat: number; lon: number; from: 'photo' | 'phone' }
+/** `sightings`: confirmed photos in a wide area around the place asked about. */
+export type SpeciesNear = { classId: string; sightings: number }
+export type SharedPhoto = { id: string; status: 'sent' | 'queued' }
+
+/** A shared photo waiting for an admin's decision. */
+export type PendingPhoto = {
+  id: string
+  createdAt: string
+  /** Give this to `admin.photoUrl` to show the image. */
+  storagePath: string
+  results: ScanResult[]
+  source: ScanSource
+  modelVersion: string
+  /** What the person said about the result, if anything. */
+  feedback: Feedback | null
+  suggestedClassId: string | null
+  /** For admins only: never show this to other people. */
+  place: Place | null
+}
+export type PendingPhotosPage = { total: number; photos: PendingPhoto[] }
 
 /** Days are South African. "7d" is today and the 6 days before. Shares are 0 to 1, null with nothing to divide by. */
 export type AdminOverview = {

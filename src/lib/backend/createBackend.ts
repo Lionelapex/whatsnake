@@ -1,4 +1,6 @@
 import type { Session, SupabaseClient } from '@supabase/supabase-js'
+import { createPhotoSharing, PHOTO_BUCKET } from './photos'
+import type { PhotoStore } from './photoStore'
 import { createQueue, type QueuedScan } from './queue'
 import type { KeyValueStore } from './storage'
 import type {
@@ -9,18 +11,22 @@ import type {
   Feedback,
   MostWrong,
   NewScan,
+  PendingPhotosPage,
   RecentUsersPage,
   RecordedScan,
   Result,
   ScanRecord,
   ScanResult,
   SignupsDay,
+  SpeciesNear,
   TopSpecies,
 } from './types'
 
 const AUTH_KEY = 'snakeid.auth'
 const DEVICE_KEY = 'snakeid.deviceId'
 const TIMEOUT_MS = 15_000
+/** 600 KB takes a while on a weak signal. */
+const UPLOAD_TIMEOUT_MS = 90_000
 const MAX_TRIES = 20
 const SCAN_COLUMNS =
   'id, created_at, top_class_id, top_probability, results, danger_flag, source, model_version, feedback, suggested_class_id'
@@ -30,6 +36,7 @@ export type BackendDeps = {
   /** The public browser key: "publishable", or the older "anon". */
   anonKey: string | undefined
   store: KeyValueStore
+  photoStore: PhotoStore
   /** Loads supabase-js. Only called for people who are, or are about to be, signed in. */
   loadSupabase: () => Promise<Pick<typeof import('@supabase/supabase-js'), 'createClient'>>
   fetch: typeof fetch
@@ -45,12 +52,15 @@ type ApiError = { message?: string; code?: string }
 function toFailure(error: ApiError, status: number): Failure {
   const message = error.message || `HTTP ${status}`
   if (message.includes('not_signed_in') || status === 401) return fail('not_signed_in', message)
+  if (status === 507 || error.code === 'PT507') return fail('full', message)
   if (status === 429 || error.code === 'PT429') return fail('rate_limited', message)
   if (status === 403 || error.code === '42501') return fail('forbidden', message)
   if (['22023', '23514', '22P02'].includes(error.code ?? '')) return fail('invalid', message)
   if (status === 0) return fail('offline', message)
   return fail('unknown', message)
 }
+
+const cleanVersion = (version: string) => version.replace(/[^A-Za-z0-9._+-]+/g, '-').slice(0, 40) || 'unknown'
 
 function uuid(): string {
   if (typeof crypto.randomUUID === 'function') return crypto.randomUUID()
@@ -86,9 +96,9 @@ export function createBackend(deps: BackendDeps) {
   const queue = createQueue(store)
   const listeners = new Set<(session: BackendSession | null) => void>()
 
-  const timedFetch: typeof fetch = async (input, init) => {
+  const timedFetch = async (input: RequestInfo | URL, init?: RequestInit, timeout = TIMEOUT_MS): Promise<Response> => {
     const abort = new AbortController()
-    const timer = setTimeout(() => abort.abort(), TIMEOUT_MS)
+    const timer = setTimeout(() => abort.abort(), timeout)
     init?.signal?.addEventListener('abort', () => abort.abort())
     try {
       return await deps.fetch(input, { ...init, signal: abort.signal })
@@ -105,7 +115,7 @@ export function createBackend(deps: BackendDeps) {
     clientPromise ??= deps.loadSupabase().then(({ createClient }) => {
       const created = createClient(url, anonKey, {
         auth: { storageKey: AUTH_KEY, storage: store, flowType: 'pkce', detectSessionInUrl: true },
-        global: { fetch: timedFetch },
+        global: { fetch: (input, init) => timedFetch(input, init) },
       })
       created.auth.onAuthStateChange((event, session) => {
         // supabase-js holds a lock during this callback, so do the work after it returns.
@@ -118,6 +128,7 @@ export function createBackend(deps: BackendDeps) {
               void created.rpc('touch_last_seen').then(undefined, () => {})
             }
             void flushQueue()
+            void photos.flushPhotos()
           }
         }, 0)
       })
@@ -229,14 +240,17 @@ export function createBackend(deps: BackendDeps) {
     return ok(null)
   }
 
-  /** Deletes the account and all its scans on the server, for good. */
+  /** Deletes the account and all its scans on the server, for good, and withdraws the photos shared with it. */
   async function deleteAccount(): Promise<Result<null>> {
     const userId = storedSession()?.userId
-    const result = await asUser((c) => c.rpc('delete_my_account'), () => null)
+    const result = await asUser((c) => c.rpc('delete_my_account'), (data) => data ?? [])
     if (!result.ok) return result
-    if (userId) queue.removeUser(userId)
+    if (userId) {
+      queue.removeUser(userId)
+      await photos.accountDeleted(userId, result.data)
+    }
     await signOut()
-    return result
+    return ok(null)
   }
 
   // ---- scans ----
@@ -282,6 +296,66 @@ export function createBackend(deps: BackendDeps) {
     }
   }
 
+  /** File storage, with the public key only: the server's rules look at the path, not at who is asking. */
+  async function callStorage(method: 'POST' | 'DELETE', path: string, image?: ArrayBuffer): Promise<Result<null>> {
+    if (!deps.isOnline()) return fail('offline')
+    try {
+      const response = await timedFetch(
+        `${url}/storage/v1/object/${PHOTO_BUCKET}/${encodeURIComponent(path)}`,
+        {
+          method,
+          // Same headers as supabase-js sends when nobody is signed in.
+          headers: {
+            apikey: anonKey,
+            Authorization: `Bearer ${anonKey}`,
+            ...(image && { 'Content-Type': 'image/jpeg', 'x-upsert': 'false' }),
+          },
+          body: image ?? null,
+        },
+        image ? UPLOAD_TIMEOUT_MS : TIMEOUT_MS,
+      )
+      if (response.ok) return ok(null)
+      // Storage often answers 400 with the real status in the body.
+      const body = (await response.json().catch(() => null)) as { statusCode?: string; message?: string } | null
+      const status = Number(body?.statusCode) || response.status
+      if (status === 404) return fail('not_found', body?.message)
+      if (status === 413 || status === 415) return fail('invalid', body?.message)
+      return fail('unknown', body?.message ?? `HTTP ${status}`)
+    } catch (e) {
+      return fail('offline', String(e))
+    }
+  }
+
+  const photos = createPhotoSharing({
+    isConfigured,
+    store,
+    photoStore: deps.photoStore,
+    isOnline: deps.isOnline,
+    myUserId: () => storedSession()?.userId ?? null,
+    deviceId,
+    existingDeviceId: () => store.getItem(DEVICE_KEY),
+    uuid,
+    cleanResults,
+    cleanVersion,
+    rpc: (name, args, signedIn) => (signedIn ? asUser((c) => c.rpc(name, args), (data) => data) : callSignedOut(name, args)),
+    storage: callStorage,
+  })
+
+  /**
+   * Which species were confirmed around a place, most seen first. Works signed out. A species only shows once
+   * 3 different people's devices saw it there. The radius (1 to 300 km) works in steps of about 28 km.
+   */
+  async function speciesNear(lat: number, lon: number, radiusKm = 50): Promise<Result<SpeciesNear[]>> {
+    if (!isConfigured) return fail('not_configured')
+    if (!(Math.abs(lat) <= 90 && Math.abs(lon) <= 180)) return fail('invalid', 'place')
+    // The server uses the same coarse grid, so there is no need to send it the person's position.
+    const coarse = (x: number) => Math.round(x * 4) / 4 || 0
+    const result = await callSignedOut('species_near', { p_lat: coarse(lat), p_lon: coarse(lon), p_radius_km: radiusKm })
+    if (!result.ok) return result
+    const rows = result.data as { class_id: string; sightings: number }[]
+    return ok(rows.map((r) => ({ classId: r.class_id, sightings: r.sightings })))
+  }
+
   let flushing: Promise<void> | null = null
   /** Sends waiting scans. Safe to call at any time; runs by itself when the connection returns. */
   function flushQueue(): Promise<void> {
@@ -323,7 +397,7 @@ export function createBackend(deps: BackendDeps) {
       results,
       dangerFlag: scan.dangerFlag,
       source: scan.source,
-      modelVersion: scan.modelVersion.replace(/[^A-Za-z0-9._+-]+/g, '-').slice(0, 40) || 'unknown',
+      modelVersion: cleanVersion(scan.modelVersion),
       feedback: null,
       suggestedClassId: null,
       tries: 0,
@@ -467,6 +541,43 @@ export function createBackend(deps: BackendDeps) {
             topSuggestedClassId: r.top_suggested_class_id,
           })),
       ),
+    /** Shared photos waiting for a decision, oldest first, at most 100 a page. */
+    pendingPhotos: (options: { limit?: number; offset?: number } = {}): Promise<Result<PendingPhotosPage>> =>
+      asUser(
+        (c) => c.rpc('admin_pending_photos', { p_limit: options.limit ?? 25, p_offset: options.offset ?? 0 }),
+        (d) => ({
+          total: d.total,
+          photos: d.photos.map((p: any) => ({
+            id: p.id,
+            createdAt: p.created_at,
+            storagePath: p.storage_path,
+            results: p.results,
+            source: p.source,
+            modelVersion: p.model_version,
+            feedback: p.feedback,
+            suggestedClassId: p.suggested_class_id,
+            place: p.place_from ? { lat: p.lat, lon: p.lon, from: p.place_from } : null,
+          })),
+        }),
+      ),
+    /** Confirm the photo as this class, or reject it with null. "not_found" if it was withdrawn. */
+    reviewPhoto: async (id: string, confirmedClassId: string | null): Promise<Result<null>> => {
+      const result = await asUser(
+        (c) => c.rpc('admin_review_photo', { p_id: id, p_class_id: confirmedClassId }),
+        (data) => data === true,
+      )
+      if (!result.ok) return result
+      return result.data ? ok(null) : fail('not_found')
+    },
+    /** An address that shows the image for 10 minutes. */
+    photoUrl: (storagePath: string): Promise<Result<string>> =>
+      asUser(
+        async (c) => {
+          const { data, error } = await c.storage.from(PHOTO_BUCKET).createSignedUrl(storagePath, 600)
+          return { data, error, status: error ? 403 : 200 }
+        },
+        (data) => data.signedUrl,
+      ),
   }
   /* eslint-enable @typescript-eslint/no-explicit-any */
 
@@ -482,6 +593,11 @@ export function createBackend(deps: BackendDeps) {
     listMyScans,
     deleteScan,
     setFeedback,
+    sharePhoto: photos.sharePhoto,
+    sharedPhotoCount: photos.sharedPhotoCount,
+    withdrawMyPhotos: photos.withdrawMyPhotos,
+    flushPhotos: photos.flushPhotos,
+    speciesNear,
     isAdmin,
     admin,
   }

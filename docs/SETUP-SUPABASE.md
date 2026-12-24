@@ -1,12 +1,15 @@
-# Set up sign-in and the admin page
+# Set up photo sharing, sign-in and the admin page
 
-The app identifies snakes without any of this. You need it for Google sign-in, scan history and your admin numbers.
+The app identifies snakes without any of this. There are two parts, and the second is optional:
 
-It uses Supabase's free plan and a free Google sign-in client. No code is involved. Menu names were checked against
+- **Photo sharing and scan numbers:** steps 1, 2, 3 and 7. No Google account setup needed.
+- **Google sign-in, scan history and the admin page:** all steps. You need this to review shared photos as an admin.
+
+It uses Supabase's free plan and, for the second part, a free Google sign-in client. No code is involved. Menu names were checked against
 published guides in December 2026, not by clicking through a live account, and both companies move things around. If a
 name differs, look for the closest match.
 
-Keep a note open while you work. You will collect four things:
+Keep a note open while you work. You will collect these (the Google ones only for sign-in):
 
 | What | Looks like | Secret? |
 |---|---|---|
@@ -31,6 +34,7 @@ Below it is called **your app address**.
 2. Open [`supabase/migrations/20261224000000_init.sql`](../supabase/migrations/20261224000000_init.sql), copy the **whole** file and paste it in.
 3. Click **Run**. If Supabase warns that the query is destructive, that is because it removes default permissions. Confirm.
 4. You should see **Success. No rows returned**.
+5. Open **Storage** in the left menu. There should be a bucket called `photo-contributions`, and it must not say **Public**.
 
 Run it once only. "Already exists" the second time means it was already done; nothing is damaged.
 
@@ -44,6 +48,8 @@ Run it once only. "Already exists" the second time means it was already done; no
 Never use a key called **secret** or **service_role** in the app. Those skip every protection.
 
 ## 4. Create the Google sign-in client
+
+Only for sign-in. For photo sharing alone, go to step 7.
 
 1. In Supabase, open **Authentication**, then **Sign In / Providers**, then **Google**. Copy the **Callback URL** shown
    there. It looks like `https://abcdefgh.supabase.co/auth/v1/callback`. Leave this tab open.
@@ -81,17 +87,21 @@ People can only be sent back to addresses in this list, so do not add any you do
 
 ## 7. Give the app its settings
 
-The app needs two values when it is built:
+The app needs these values when it is built:
 
 ```
 VITE_SUPABASE_URL=https://abcdefgh.supabase.co
 VITE_SUPABASE_ANON_KEY=sb_publishable_...
+VITE_GOOGLE_SIGN_IN=on
 ```
 
+Leave out the last line until steps 4 to 6 are done. Without it the app hides sign-in and has no limit on checks.
+
+
 - **On your own computer:** put them in a file called `.env.local` in the main folder.
-- **On a host such as Netlify, Vercel or Cloudflare Pages:** add both under environment variables, then deploy again.
+- **On a host such as Netlify, Vercel or Cloudflare Pages:** add them under environment variables, then deploy again.
 - **On GitHub Pages:** in the repository open **Settings**, **Secrets and variables**, **Actions**, **Variables**, and add
-  both. The deploy workflow has to pass them to its build step.
+  them. The deploy workflow has to pass them to its build step.
 
 They are built into the site, so a change only shows after a new build.
 
@@ -115,8 +125,57 @@ admin; the app itself cannot do it.
 ## 9. Check that it works
 
 - In a private window, scan while signed out. The admin total goes up by one, under anonymous.
+- In Supabase, open **Storage**, `photo-contributions`: the shared photo is there. Remove your shared photos in the app
+  and look again: it should be gone. **Do this test before you invite anybody.** If the file is still there, removing
+  photos only works through the clean-up in step 10, so run that often and tell us.
 - Sign in, scan again, and check that the scan is in your history.
 - Sign in with a second Google account. It must not see your history or the admin page.
+
+## 10. Shared photos: review, clean up, export
+
+**Review.** Every photo waits until an admin confirms which animal it is. Only confirmed photos are used for training or counted
+on the map.
+
+**The secret key.** The two scripts below need it. In Supabase open **Project Settings**, **API Keys**, and copy a
+**secret** key (`sb_secret_...`). It can read and delete everything, so keep it in your password manager. Never put it in
+a file in this folder, in a setting that starts with `VITE_`, or in a chat.
+
+In a terminal in the main folder, after `npm install` (Mac or Linux):
+
+```
+export SUPABASE_URL=https://abcdefgh.supabase.co
+read -rs SUPABASE_SECRET_KEY && export SUPABASE_SECRET_KEY
+```
+
+After the second line paste the key and press Enter. Nothing appears on the screen, and that is right.
+
+**Clean up, once a week.** When people remove their photos, the app deletes the files straight away. If that fails, for
+example because the connection dropped, this deletes the files that were left behind:
+
+```
+node supabase/scripts/purge-photos.mjs --dry-run
+node supabase/scripts/purge-photos.mjs
+```
+
+The first line only shows what would go. Add `--rejected` to also delete photos you rejected.
+
+**Export for training.** This saves the confirmed photos and a list, `photos.csv`, in `ml/contributed`:
+
+```
+node supabase/scripts/export-photos.mjs
+```
+
+Run it again before every training run. It also deletes photos from that folder that were removed by their owners since
+the last time. If you copied the folder elsewhere, delete the old copy. The list contains places, so do not publish it.
+
+**Space.** The free plan has 1 GB for files. The app stops accepting photos at 700 MB. To change that, run this in the
+SQL Editor (the number is in bytes):
+
+```sql
+update private.photo_settings set max_total_bytes = 500000000;
+```
+
+To make room, export the photos first and keep the export safe. There is no script yet that deletes photos after exporting.
 
 ## What is stored
 
@@ -124,12 +183,22 @@ admin; the app itself cannot do it.
 |---|---|
 | In our tables | Display name, date joined, last seen; per scan the possible species with percentages, date, camera or upload, and feedback |
 | By Supabase's sign-in | What Google sends: email address, name and profile picture link. Supabase needs it to recognise people |
-| Never | Photos, location |
+| Shared photos | The photo, the app's guess, the date, which terms were agreed to and when, and the place rounded to about 1 km if there is one. Linked to the account, or to the phone's random number when signed out |
+| Never | Photos that were not shared, exact locations |
 | Signed-out scans | Linked to a random number made on the phone, never to a name, also not after signing in |
 
-**Delete my account** in the app removes the sign-in record, the profile and all that person's scans at once.
+**Places** are only visible to admins. Everybody else can ask which species were confirmed in an area, and gets counts
+without a position. Sightings are first moved to the middle of a square of up to 28 km, and a species only shows once 3 different
+devices or accounts reported it there.
+
+**Removing shared photos** takes effect in two steps. At once: the photo is no longer reviewed, exported or counted, and its
+place and its link to the person are blanked. Normally within seconds, at the latest at the next clean-up (step 10): the image file is
+deleted. Copies you exported earlier go when you run the export again. A model that was already trained keeps what it learned.
+
+**Delete my account** in the app removes the sign-in record, the profile and all that person's scans at once, and removes the
+photos shared with that account in the same two steps. Photos shared while signed out are not part of the account: remove those first with
+the remove button.
 Supabase and Google keep technical logs of their own for a limited time, as described in their privacy policies.
-Your own privacy page should name both, since South Africa's POPIA expects you to say who handles the data and where.
 
 ## When the free project pauses
 
@@ -182,6 +251,9 @@ The publishable key is public, so anyone can send made-up signed-out scans. The 
 Feedback on signed-out scans has its own limits: 30 per hour for one device, and 1,000 per hour or 5,000 per day for
 everybody together. It can only be given from the same device, within 7 days of the scan.
 
+Shared photos: 10 per hour and 30 per day for one signed-out device, 20 and 60 for one signed-in person, and 200 and
+1,000 for everybody together.
+
 Past a limit the app keeps working and sends the scan later. A determined person could still skew the anonymous numbers
 up to the daily limit, so read them as an indication. The limits are in `record_scan` and
 `set_anon_feedback` in the migration file.
@@ -195,4 +267,5 @@ delete from public.scans where user_id is null and created_at < now() - interval
 ## For developers
 
 `bash supabase/tests/run.sh` tests the tables, permissions and numbers on a temporary local PostgreSQL
-(`sudo apt install postgresql`). It never touches your Supabase project.
+(`sudo apt install postgresql`). `node --test supabase/tests/scripts.test.mjs` tests the two photo scripts against a
+stand-in server. Neither touches your Supabase project.

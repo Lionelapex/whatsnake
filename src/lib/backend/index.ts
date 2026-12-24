@@ -1,5 +1,6 @@
 /// <reference types="vite/client" />
 import { createBackend } from './createBackend'
+import { indexedDbPhotoStore } from './photoStore'
 import { safeStorage } from './storage'
 
 /**
@@ -10,6 +11,7 @@ const backend = createBackend({
   url: import.meta.env.VITE_SUPABASE_URL,
   anonKey: import.meta.env.VITE_SUPABASE_ANON_KEY,
   store: safeStorage(),
+  photoStore: indexedDbPhotoStore(),
   loadSupabase: () => import('@supabase/supabase-js'),
   fetch: (input, init) => fetch(input, init),
   isOnline: () => navigator.onLine,
@@ -17,8 +19,12 @@ const backend = createBackend({
 })
 
 if (backend.isConfigured && typeof window !== 'undefined') {
-  window.addEventListener('online', () => void backend.flushQueue())
-  void backend.flushQueue()
+  const sendWaiting = () => {
+    void backend.flushQueue()
+    void backend.flushPhotos()
+  }
+  window.addEventListener('online', sendWaiting)
+  sendWaiting()
 }
 
 export const {
@@ -33,6 +39,11 @@ export const {
   listMyScans,
   deleteScan,
   setFeedback,
+  sharePhoto,
+  sharedPhotoCount,
+  withdrawMyPhotos,
+  flushPhotos,
+  speciesNear,
   isAdmin,
   admin,
 } = backend

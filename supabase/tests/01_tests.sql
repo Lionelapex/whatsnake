@@ -63,7 +63,8 @@ select t.is((select char_length(display_name) from public.profiles where id::tex
 select t.is((select display_name from public.profiles where id::text like '%dd'), null::text, 'sign-up works without a name');
 select t.ok(not exists (select 1 from public.profiles where is_admin), 'nobody is admin by default, whatever the sign-up data says');
 select t.ok(not exists (select 1 from information_schema.columns where table_schema = 'public'
-  and column_name ~ 'email|photo|image|lat|lon|location|address'), 'no column for email, photo or location');
+  and (table_name, column_name) not in (('photo_contributions', 'lat'), ('photo_contributions', 'lon'))
+  and column_name ~ 'email|image|^lat|^lon|location|address'), 'no column for email or address; a place only on shared photos');
 
 -- The documented first-admin statement (docs/SETUP-SUPABASE.md).
 set role migrator;
@@ -298,6 +299,256 @@ select t.is((select array_agg(k order by k) from jsonb_object_keys(public.admin_
   array['display_name','joined_at','last_seen_at','scan_count'], 'recent users: nothing beyond the four agreed fields');
 select t.is((select count(*) from public.scans), 0::bigint, 'even the admin cannot read other people''s scans, only totals');
 
+-- ---- shared photos ------------------------------------------------------------------------
+reset role;
+select t.is((select row(public, file_size_limit, allowed_mime_types)::text from storage.buckets where id = 'photo-contributions'),
+  '(f,614400,{image/jpeg})', 'photos: bucket is private, JPEG only, 600 KB');
+
+-- What the Storage service runs, as the caller, for each kind of request.
+create function t.start(n text, device text, res jsonb default '[{"id":"30851","p":0.9}]', consent timestamptz default now(), version text default 'c1')
+returns text language sql as $$
+  select public.start_photo_upload(('f0000000-0000-4000-8000-0000000000' || n)::uuid, ('dddddddd-0000-4000-8000-0000000000' || device)::uuid,
+    null, res, 'camera', 'v1', version, consent) ->> 'path'
+$$;
+create function t.upload(p_path text) returns void language sql as $$
+  insert into storage.objects (bucket_id, name, metadata) values ('photo-contributions', p_path, '{"size":100000}')
+$$;
+create function t.upsert(p_path text) returns void language sql as $$
+  insert into storage.objects (bucket_id, name) values ('photo-contributions', p_path)
+  on conflict (bucket_id, name) do update set metadata = '{"size":1}'
+$$;
+create function t.del(p_path text, p_operation text default 'storage.object.delete') returns bigint language plpgsql as $$
+declare n bigint;
+begin
+  perform set_config('storage.operation', p_operation, true), set_config('storage.allow_delete_query', 'true', true);
+  with d as (delete from storage.objects where bucket_id = 'photo-contributions' and name = p_path returning *) select count(*) into n from d;
+  perform set_config('storage.operation', '', true), set_config('storage.allow_delete_query', 'false', true);
+  return n;
+end $$;
+create temp table paths (k text primary key, path text);
+grant all on paths to anon, authenticated;
+grant execute on all functions in schema t to anon, authenticated;
+
+truncate private.rate_limits;
+select t.visitor();
+select t.throws($$select t.upload('made-up.jpg')$$, '42501', 'photos: upload without a row fails');
+insert into paths values ('a1', t.start('a1', 'a1'));
+select t.throws($$select t.upload((select path || 'x' from paths where k = 'a1'))$$, '42501', 'photos: upload to any other path fails');
+select t.throws($$insert into storage.objects (bucket_id, name) values ('other', (select path from paths where k = 'a1'))$$, '42501', 'photos: upload to another bucket fails');
+select t.throws($$select t.upsert((select path from paths where k = 'a1'))$$, '42501', 'photos: upload in overwrite mode is refused even for a fresh path');
+select t.is(t.start('a1', 'a1'), (select path from paths where k = 'a1'), 'photos: a retry gets the same path');
+select t.upload(path) from paths where k = 'a1';
+select t.ok(true, 'photos: upload to the path handed out works');
+select t.throws($$select t.upload((select path from paths where k = 'a1'))$$, '42501', 'photos: second upload to the same path fails');
+select t.throws($$select t.upsert((select path from paths where k = 'a1'))$$, '42501', 'photos: overwriting fails');
+select t.is(public.start_photo_upload('f0000000-0000-4000-8000-0000000000a1', 'dddddddd-0000-4000-8000-0000000000a1', null,
+  '[{"id":"1","p":1}]', 'camera', 'v1', 'c1', now()) -> 'uploaded', 'true'::jsonb, 'photos: a retry after arrival says "uploaded"');
+select t.throws($$select t.start('a1', 'b1')$$, '22023', 'photos: another device cannot take over the row');
+select t.is((select count(*) from storage.objects), 0::bigint, 'photos: visitor sees no files, not even their own');
+select t.is(t.rows($$update storage.objects set metadata = '{}'$$), 0::bigint, 'photos: visitor cannot change files');
+select t.is(t.del((select path from paths where k = 'a1')), 0::bigint, 'photos: visitor cannot delete a photo that is not withdrawn');
+select t.throws($$select * from public.photo_contributions$$, '42501', 'photos: visitor cannot read the table');
+select t.throws($$select private.photo_upload_allowed('x')$$, '42501', 'photos: policy helpers cannot be called directly');
+insert into paths values ('a2', t.start('a2', 'a1'));
+reset role;
+update public.photo_contributions set upload_expires_at = now() - interval '1 second' where id::text like '%a2';
+select t.visitor();
+select t.throws($$select t.upload((select path from paths where k = 'a2'))$$, '42501', 'photos: expired row refuses the upload');
+select t.is(t.start('a2', 'a1'), (select path from paths where k = 'a2'), 'photos: an expired row can be started again');
+select t.upload(path) from paths where k = 'a2';
+
+select t.throws($$select t.start('e1', 'a1', '[{"id":"<b>","p":1}]')$$, '22023', 'photos: bad results refused');
+select t.throws($$select t.start('e1', 'a1', consent => null)$$, '22023', 'photos: refused without a consent time');
+select t.throws($$select t.start('e1', 'a1', version => null)$$, '22023', 'photos: refused without a consent version');
+select t.throws($$select t.start('e1', null)$$, '42501', 'photos: visitor must send a device number');
+select t.start('a3', 'b1', consent => now() + interval '1 year');
+reset role;
+select t.ok((select consented_at <= now() from public.photo_contributions where id::text like '%a3'), 'photos: a consent time in the future is stored as now');
+
+-- Signed in: the row belongs to the account; the file is still sent with the public key.
+select t.login('bb');
+insert into paths select 'b1', public.start_photo_upload('f0000000-0000-4000-8000-0000000000b1', null, null, '[{"id":"100","p":1}]', 'upload', 'v1', 'c1', now()) ->> 'path';
+insert into paths select 'b2', public.start_photo_upload('f0000000-0000-4000-8000-0000000000b2', null, null, '[{"id":"100","p":1}]', 'upload', 'v1', 'c1', now()) ->> 'path';
+select t.visitor();
+select t.upload(path) from paths where k in ('b1', 'b2');
+select t.login('ee');
+select t.is((select count(*) from storage.objects), 0::bigint, 'photos: signed-in people cannot see files');
+select t.throws($$select * from public.photo_contributions$$, '42501', 'photos: signed-in people cannot read the table');
+select t.throws($$select public.admin_pending_photos()$$, '42501', 'photos: listing is for admins');
+select t.throws($$select public.admin_review_photo('f0000000-0000-4000-8000-0000000000a1', '1')$$, '42501', 'photos: reviewing is for admins');
+select t.visitor();
+select t.throws($$select public.admin_pending_photos()$$, '42501', 'photos: visitor cannot list');
+
+-- Review.
+select t.login('cc');
+select t.is((select count(*) from storage.objects), 4::bigint, 'photos: admin can open the four files');
+select t.is(public.admin_pending_photos() -> 'total', '4'::jsonb, 'photos: list leaves out rows whose image never arrived');
+select t.is(jsonb_array_length(public.admin_pending_photos(3, 3) -> 'photos'), 1, 'photos: list is paged');
+select t.is((select string_agg(k, ',' order by k) from jsonb_object_keys(public.admin_pending_photos() -> 'photos' -> 0) k),
+  'created_at,feedback,id,lat,lon,model_version,place_from,results,source,storage_path,suggested_class_id', 'photos: list shows no person or device');
+select t.is(public.admin_review_photo('f0000000-0000-4000-8000-0000000000a1', '30851'), true, 'photos: admin confirms');
+select t.is(public.admin_review_photo('f0000000-0000-4000-8000-0000000000a2', null), true, 'photos: admin rejects');
+select t.is(public.admin_review_photo('f0000000-0000-4000-8000-0000000000b1', '100'), true, 'photos: admin confirms another');
+select t.is(public.admin_review_photo('f0000000-0000-4000-8000-0000000000a3', '100'), false, 'photos: nothing to review without an image');
+select t.throws($$select public.admin_review_photo('f0000000-0000-4000-8000-0000000000a1', 'cobra!')$$, '22023', 'photos: class id is checked');
+select t.is(public.admin_pending_photos() -> 'total', '1'::jsonb, 'photos: reviewed ones leave the list');
+
+-- Withdraw.
+select t.visitor();
+select t.is(public.withdraw_photos('dddddddd-0000-4000-8000-0000000000ff', array['f0000000-0000-4000-8000-0000000000ff']::uuid[]), '[]'::jsonb, 'photos: withdrawing with wrong numbers does nothing');
+select t.is((select string_agg(e ->> 'path', ',' order by e ->> 'id') from jsonb_array_elements(public.withdraw_photos('dddddddd-0000-4000-8000-0000000000a1')) e),
+  (select string_agg(path, ',' order by k) from paths where k in ('a1', 'a2')), 'photos: withdrawing by device returns its two files, confirmed or not');
+select t.is((select count(*) from storage.objects), 0::bigint, 'photos: withdrawn files are not visible either');
+select set_config('storage.operation', 'storage.object.list', false);
+select t.is((select count(*) from storage.objects), 0::bigint, 'photos: nor when listing');
+select set_config('storage.operation', '', false);
+select t.is(t.del((select path from paths where k = 'a1')), 1::bigint, 'photos: the app can delete a withdrawn file');
+select t.is(t.del((select path from paths where k = 'a2'), 'storage.object.get_authenticated'), 0::bigint, 'photos: only within a delete request');
+select t.is(t.del((select path from paths where k = 'b1')), 0::bigint, 'photos: someone else''s file stays');
+select t.throws($$select t.upload((select path from paths where k = 'a1'))$$, '42501', 'photos: nothing can be uploaded to a withdrawn row');
+select t.throws($$select t.start('a1', 'a1')$$, '22023', 'photos: a withdrawn row cannot be started again');
+select t.login('cc');
+select t.is(public.admin_review_photo('f0000000-0000-4000-8000-0000000000a1', '1'), false, 'photos: admin cannot bring back a withdrawn photo');
+select t.is((select count(*) from storage.objects where name = (select path from paths where k = 'a2')), 0::bigint, 'photos: admin cannot open a withdrawn photo that is not deleted yet');
+reset role;
+select t.is((select count(*) from public.photo_contributions where status = 'withdrawn' and num_nonnulls(user_id, anon_device_id, scan_id, confirmed_class_id, reviewed_by) = 0 and results = '[]'),
+  2::bigint, 'photos: a withdrawn row keeps no owner, scan or result');
+select t.visitor();
+select t.is(jsonb_array_length(public.withdraw_photos(null, array['f0000000-0000-4000-8000-0000000000b2']::uuid[])), 1, 'photos: signed out, the device can withdraw by the id it remembers');
+
+-- Deleting an account, in the app and in the dashboard.
+select t.login('bb');
+select t.is((select e ->> 'path' from jsonb_array_elements(public.delete_my_account()) e), (select path from paths where k = 'b1'), 'photos: deleting the account returns the files to delete');
+reset role;
+select t.is((select status from public.photo_contributions where id::text like '%b1'), 'withdrawn', 'photos: and withdraws them');
+select t.login('ff');
+select public.start_photo_upload('f0000000-0000-4000-8000-0000000000c1', null, null, '[{"id":"100","p":1}]', 'upload', 'v1', 'c1', now());
+reset role;
+set role supabase_auth_admin;
+delete from auth.users where id::text like '%ff';
+reset role;
+select t.is((select status from public.photo_contributions where id::text like '%c1'), 'withdrawn', 'photos: also when the account is deleted from the dashboard');
+
+-- Caps.
+truncate private.rate_limits;
+select t.visitor();
+select t.start('d' || n, 'd1') from generate_series(0, 9) n;
+select t.throws($$select t.start('da', 'd1')$$, 'PT429', 'photos: device cap, photo 11 in an hour');
+select t.start('da', 'd2');
+select t.ok(true, 'photos: another device is not affected');
+reset role;
+update private.rate_limits set hits = 200 where bucket = 'photo-all/hour';
+select t.visitor();
+select t.throws($$select t.start('db', 'd3')$$, 'PT429', 'photos: hourly cap for everybody');
+reset role;
+update private.rate_limits set hits = case bucket when 'photo-all/day' then 1000 else 0 end;
+select t.visitor();
+select t.throws($$select t.start('db', 'd3')$$, 'PT429', 'photos: daily cap for everybody');
+reset role;
+truncate private.rate_limits;
+-- 3 files of 100 KB are left (a2, b1, b2: withdrawn, not deleted), and 11 uploads + a3 are under way.
+update private.photo_settings set max_total_bytes = 300000 + 12 * 614400 + 614400 - 1;
+select t.visitor();
+select t.throws($$select t.start('db', 'd3')$$, 'PT507', 'photos: storage cap counts files and uploads under way, and answers "full"');
+reset role;
+update private.photo_settings set max_total_bytes = max_total_bytes + 1;
+select t.visitor();
+select t.ok(t.start('db', 'd3') is not null, 'photos: one byte more and it fits');
+select t.throws($$select t.start('dc', 'd3')$$, 'PT507', 'photos: and then it is full again');
+reset role;
+-- ---- places ---------------------------------------------------------------------------------
+update private.photo_settings set max_total_bytes = 700000000;
+truncate private.rate_limits;
+delete from public.photo_contributions;
+create function t.place(n text, p_lat numeric, p_lon numeric, p_from text) returns void language sql as $$
+  select public.start_photo_upload(('f0000000-0000-4000-8000-0000000000' || n)::uuid, gen_random_uuid(), null,
+    '[{"id":"1","p":1}]', 'camera', 'v1', 'c1', now(), p_lat, p_lon, p_from)
+$$;
+select t.visitor();
+select t.place('01', -15.416667, 28.283333, 'photo'); -- Lusaka
+select t.place('02', 30.044, 31.236, 'phone');        -- Cairo
+select t.place('03', 0.3476, 32.5825, 'phone');       -- Kampala, almost on the equator
+select t.place('04', 5.6, 0, 'phone');                -- near Accra, on the 0 meridian
+select t.place('11', 0, 0, 'photo');
+select t.place('12', 0.004, -0.004, 'photo');
+select t.place('13', 91, 20, 'photo');
+select t.place('14', -20, 180.01, 'photo');
+select t.place('15', 'NaN', 20, 'photo');
+select t.place('16', -20, null, 'photo');
+select t.place('17', -20, 20, 'gps');
+select t.place('18', -20, 20, null);
+select t.place('19', 1e30, -1e30, 'photo');
+reset role;
+select t.is((select string_agg(concat_ws(' ', lat, lon, place_from), ', ' order by id) from public.photo_contributions where id::text ~ '0[1-4]$'),
+  '-15.42 28.28 photo, 30.04 31.24 phone, 0.35 32.58 phone, 5.60 0.00 phone', 'place: rounded to 2 decimals by the server, anywhere in Africa');
+select t.is((select count(*) from public.photo_contributions where id::text ~ '1[1-9]$' and num_nonnulls(lat, lon, place_from) = 0), 9::bigint,
+  'place: 0,0, out of range, NaN or half a place is left out, and the photo still goes through');
+select t.throws($$update public.photo_contributions set lon = null where id::text ~ '01$'$$, '23514', 'place: all three columns or none');
+
+-- Confirmed sightings. Species 10: 4 devices around Lusaka, one of them the "home" we protect. 20: one device, 5 times.
+-- 30: only 2 devices. 40: 3 devices, but not confirmed. 50: 3 accounts or devices in Cape Town.
+delete from public.photo_contributions;
+create function t.sighting(p_class text, p_device text, p_lat numeric, p_lon numeric, p_status text default 'confirmed') returns void language sql as $$
+  insert into public.photo_contributions (id, anon_device_id, storage_path, upload_expires_at, results, source, model_version, consent_version,
+    consented_at, status, confirmed_class_id, lat, lon, place_from)
+  values (gen_random_uuid(), ('dddddddd-0000-4000-8000-0000000000' || p_device)::uuid, gen_random_uuid() || '.jpg', now(), '[]', 'camera', 'v1', 'c1',
+    now(), p_status, case when p_status = 'confirmed' then p_class end, p_lat, p_lon, 'phone')
+$$;
+select t.sighting('10', '01', -15.42, 28.28), t.sighting('10', '02', -15.50, 28.20), t.sighting('10', '03', -15.30, 28.40), t.sighting('10', '04', -15.10, 28.90);
+select t.sighting('20', '05', -15.42, 28.28) from generate_series(1, 5);
+select t.sighting('30', '01', -15.42, 28.28), t.sighting('30', '02', -15.42, 28.28);
+select t.sighting('40', d, -15.42, 28.28, 'pending') from unnest(array['01', '02', '03']) d;
+select t.sighting('50', d, -33.92, 18.42) from unnest(array['01', '02', '03']) d;
+
+select t.visitor();
+select t.is((select string_agg(class_id || '=' || sightings, ' ') from public.species_near(-15.4, 28.3, 100)), '10=4', 'near: counts confirmed sightings only, and only species seen by 3 different devices');
+select t.is((select string_agg(class_id || '=' || sightings, ' ') from public.species_near(-33.9, 18.4)), '50=3', 'near: works elsewhere, 50 km by default');
+select t.is((select count(*) from public.species_near(30, 31)), 0::bigint, 'near: nothing seen gives an empty answer');
+select t.is((select count(*) from public.species_near(-24, 23, 1e9)), 0::bigint, 'near: the radius is capped at 300 km');
+select t.throws($$select * from public.species_near(-95, 28)$$, '22023', 'near: an impossible place is refused');
+select t.throws($$select * from public.species_near(null, 28)$$, '22023', 'near: a missing place is refused');
+reset role;
+select t.is((select string_agg(a, ',') from (select unnest(proargnames[pronargs + 1:]) a from pg_proc where proname = 'species_near') x), 'class_id,sightings', 'near: never returns a coordinate');
+
+-- The attack: ask from every point on a fine grid, with many radii, and compare all answers.
+-- If moving the home inside its square changes no answer at all, no number of questions can tell where in it the home is.
+create function t.sweep() returns text language sql as $$
+  select md5(string_agg(concat_ws(':', a.n, b.n, r, s.class_id, s.sightings), '|' order by a.n, b.n, r, s.class_id))
+  from generate_series(-12, 12) a (n), generate_series(-12, 12) b (n),
+       unnest(array[1, 5, 13.7, 27, 27.8, 28.5, 39, 41, 55.55, 56, 83, 111]) r,
+       lateral public.species_near(-15.42 + a.n * 0.06, 28.28 + b.n * 0.06, r) s
+$$;
+grant execute on function t.sweep() to anon;
+create function t.sweep_with_home(p_lat numeric, p_lon numeric) returns text language plpgsql as $$
+declare v text;
+begin
+  update public.photo_contributions set lat = p_lat, lon = p_lon where anon_device_id::text ~ '04$';
+  set local role anon;
+  v := t.sweep();
+  reset role;
+  return v;
+end $$;
+create temp table swept as
+  select k, t.sweep_with_home(la, lo) as answers from (values
+    (1, -15.10, 28.90), (2, -14.90, 28.90), (3, -15.10, 29.10), (4, -14.88, 29.12), (5, -15.00, 29.00), -- one square
+    (6, -15.13, 28.90)) as x (k, la, lo);                                                                 -- the next one
+select t.is((select count(distinct answers) from swept where k <= 5), 1::bigint, 'near: attack, 7500 questions give the same answers wherever in its 28 km square a home is');
+select t.ok((select answers from swept where k = 6) <> (select answers from swept where k = 1), 'near: (the attack does notice a move to the next square, so the test can fail)');
+select t.sweep_with_home(-15.10, 28.90);
+
+-- Withdrawing.
+select t.visitor();
+select public.withdraw_photos('dddddddd-0000-4000-8000-000000000003');
+select t.is((select string_agg(class_id || '=' || sightings, ' ') from public.species_near(-15.4, 28.3, 100)), '10=3', 'near: a withdrawn sighting stops counting at once');
+select public.withdraw_photos('dddddddd-0000-4000-8000-000000000002');
+select t.is((select count(*) from public.species_near(-15.4, 28.3, 100)), 0::bigint, 'near: below 3 devices the species disappears');
+reset role;
+select t.ok((select count(*) > 0 and count(lat) + count(lon) + count(place_from) = 0 from public.photo_contributions where status = 'withdrawn'), 'place: withdrawing blanks it');
+
+-- 'bb' and 'ff' are gone now; put the numbers back for the checks below.
+insert into auth.users (id, raw_user_meta_data) values ('00000000-0000-4000-8000-0000000000bb', null), ('00000000-0000-4000-8000-0000000000ff', null);
+update public.profiles set last_seen_at = now() - interval '2 days' where id::text ~ '(bb|ff)$';
+
 -- ---- last seen ------------------------------------------------------------------------
 select t.login('ee');
 select public.touch_last_seen();
@@ -308,14 +559,14 @@ select t.is((select count(*) from public.profiles where last_seen_at > now() - i
 -- ---- delete account ----------------------------------------------------------------------
 insert into auth.identities (user_id) values ('00000000-0000-4000-8000-0000000000aa');
 select t.login('aa');
-select public.delete_my_account();
+select t.is(public.delete_my_account(), '[]'::jsonb, 'delete_my_account: nothing to clean up without photos');
 select t.is(public.is_admin(), false, 'an old token of a deleted account is harmless');
 select t.throws($$select public.record_scan('[{"id":"1","p":1}]', false, 'camera', 'v1')$$, '42501', 'and cannot add scans');
 reset role;
 select t.is((select count(*) from auth.users) || ' ' || (select count(*) from public.profiles) || ' ' ||
   (select count(*) from public.scans where user_id::text like '%aa') || ' ' || (select count(*) from auth.identities) || ' ' ||
   (select count(*) from private.rate_limits where bucket like '%aa/%'), '5 5 0 0 0', 'delete_my_account removes login, profile, scans and counters');
-select t.is((select count(*) from public.scans), 6::bigint, 'everyone else''s scans are still there');
+select t.is((select count(*) from public.scans), 5::bigint, 'everyone else''s scans are still there');
 
 -- ---- catalogue checks: catch mistakes in later migrations too ----------------------------------
 select t.is((select string_agg(c.relname, ',') from pg_class c where c.relnamespace in ('public'::regnamespace, 'private'::regnamespace)
@@ -323,8 +574,9 @@ select t.is((select string_agg(c.relname, ',') from pg_class c where c.relnamesp
 select t.is((select string_agg(p.proname, ',') from pg_proc p where p.pronamespace in ('public'::regnamespace, 'private'::regnamespace)
   and not coalesce(p.proconfig @> array['search_path=""'], false)), null, 'every function has an empty search_path');
 select t.is((select string_agg(p.proname, ',' order by p.proname) from pg_proc p where p.pronamespace in ('public'::regnamespace, 'private'::regnamespace)
-  and has_function_privilege('anon', p.oid, 'execute')), 'ping,record_scan,set_anon_feedback', 'visitors can call ping, record_scan and set_anon_feedback, nothing else');
+  and has_function_privilege('anon', p.oid, 'execute')), 'photo_is_withdrawn,photo_upload_allowed,ping,record_scan,set_anon_feedback,species_near,start_photo_upload,withdraw_photos', 'visitors can call these functions and nothing else');
 select t.is((select string_agg(p.proname, ',' order by p.proname) from pg_proc p where p.pronamespace = 'private'::regnamespace
-  and has_function_privilege('authenticated', p.oid, 'execute')), null, 'signed-in users cannot call private functions');
+  and has_function_privilege('authenticated', p.oid, 'execute')), 'photo_admin_can_read', 'signed-in users cannot call private functions, except inside a policy');
+select t.ok(not has_schema_privilege('anon', 'private', 'usage') and not has_schema_privilege('authenticated', 'private', 'usage'), 'the private schema is closed');
 select t.is((select string_agg(distinct table_name || '.' || privilege_type, ',') from information_schema.role_table_grants
   where grantee = 'anon' and table_schema in ('public', 'private')), null, 'visitors have no table grants');

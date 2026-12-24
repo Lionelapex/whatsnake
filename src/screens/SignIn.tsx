@@ -21,7 +21,7 @@ export function SignIn({ limit }: { limit: boolean }) {
           if (!r.ok) setError('Google sign-in did not open. Check your signal and try again.')
         }}>Continue with Google</button>
         {error && <p className="notice" role="alert">{error}</p>}
-        <p className="small">Google shares your name and email address with this app. We also save when you joined and which species you checked. Your photos stay on your phone.</p>
+        <p className="small">Google shares your name and email address with this app. We also save when you joined and which species you checked.</p>
         <div className="stack push">
           <p><strong>Emergency? You never need to sign in for this.</strong></p>
           <BittenLink />

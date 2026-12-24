@@ -10,7 +10,7 @@ not know every dangerous snake. Measured accuracy, including how often it misses
 
 ## How it works
 
-- The recognition model runs on the phone. Photos are not uploaded, and a check costs nothing to run.
+- The recognition model runs on the phone. A check costs nothing to run, and it works without signal. When photo storage is connected, people agree to the terms first, and the photos they check are saved to train the next model.
 - If dangerous snakes hold a meaningful share of the result, that warning comes first, even when a harmless snake ranks
   higher. The rule is in `src/lib/decide.ts` and has tests.
 - Three checks without an account, then Google sign-in. Bite help is never behind sign-in.

@@ -19,6 +19,8 @@ export function Me({ app }: { app: AppState }) {
   const [checks, setChecks] = useState(listChecks)
   const [labels, setLabels] = useState<Labels | null>(null)
   const [message, setMessage] = useState('')
+  const [sharedCount, setSharedCount] = useState(backend.sharedPhotoCount)
+  const [shareNote, setShareNote] = useState('')
   useEffect(() => { getLabels().then(setLabels).catch(() => {}) }, [])
   const installed = matchMedia('(display-mode: standalone)').matches
   const isIos = /iPhone|iPad/.test(navigator.userAgent)
@@ -54,10 +56,24 @@ export function Me({ app }: { app: AppState }) {
           </section>
         )}
 
-        <section className="stack">
+        {backend.isConfigured && (
+          <section className="stack">
+            <h2>Photos you sent</h2>
+            <p>{sharedCount ? `You sent ${sharedCount === 1 ? '1 photo' : `${sharedCount} photos`} to help ${APP_NAME} learn. Thank you.` : `Photos you check help ${APP_NAME} learn.`}</p>
+            {sharedCount > 0 && <button type="button" className="link red" onClick={async () => {
+              if (!confirm('Remove every photo you sent from this phone?')) return
+              const r = await backend.withdrawMyPhotos()
+              setSharedCount(backend.sharedPhotoCount())
+              setShareNote(r.ok ? 'Done. We no longer use those photos, and the picture files will be deleted soon.' : 'Your photos were not removed. Check your signal and try again.')
+            }}>Remove photos I sent</button>}
+            {shareNote && <p role="status">{shareNote}</p>}
+            <a className="link" href="#/terms">Read the terms</a>
+          </section>
+        )}
+
+        {app.canSignIn && <section className="stack">
           <h2>Account</h2>
-          {!app.canSignIn && <p>Sign-in is not set up on this copy of the app. Everything else works.</p>}
-          {app.canSignIn && !app.signedIn && <a className="btn dark" href="#/signin">Sign in</a>}
+          {!app.signedIn && <a className="btn dark" href="#/signin">Sign in</a>}
           {app.signedIn && (
             <>
               {app.isAdmin && <a className="btn outline" href="#/admin">See who is using the app</a>}
@@ -72,11 +88,11 @@ export function Me({ app }: { app: AppState }) {
             </>
           )}
           {message && <p role="status">{message}</p>}
-        </section>
+        </section>}
 
         <section className="stack">
           <h2>How it works, and how often it is wrong</h2>
-          <p>Your phone compares the photo with {labels ? labels.classes.length : 'many'} kinds of snakes and other animals. The photo is not sent anywhere.</p>
+          <p>Your phone compares the photo with {labels ? labels.classes.length : 'many'} kinds of snakes and other animals. {backend.isConfigured ? 'A copy is then sent to us to help the app learn.' : 'The photo is not sent anywhere.'}</p>
           {top1 && top3 && <p>On test photos it had never seen, the first answer was right {top1} of the time, and the right answer was in the first three {top3} of the time. Phone photos of a snake in long grass will do worse.</p>}
           <p>It does not know every dangerous snake in southern Africa. Some rare ones are missing.</p>
           <p>Never use it to decide that a snake is safe to touch, or how to treat a bite.</p>

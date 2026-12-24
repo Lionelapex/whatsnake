@@ -180,3 +180,6 @@ details a { overflow-wrap: anywhere; }
 .admin td:last-child, .admin th:last-child { text-align: right; padding-right: 0; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+.ask { gap: 16px; padding-top: calc(32px + env(safe-area-inset-top)); }
+.ask ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; }

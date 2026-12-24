@@ -38,6 +38,42 @@ create function auth.uid() returns uuid language sql stable as $$
 $$;
 reset role;
 
+-- Storage, as far as the database part of it goes. The real service also moves the files.
+create role supabase_storage_admin nologin noinherit;
+create schema storage authorization supabase_storage_admin;
+grant usage on schema storage to anon, authenticated, service_role, migrator;
+grant supabase_storage_admin to migrator with inherit true; -- real projects let "postgres" add storage policies
+set role supabase_storage_admin;
+create table storage.buckets (
+  id text primary key,
+  name text not null unique,
+  public boolean default false,
+  file_size_limit bigint,
+  allowed_mime_types text[]
+);
+create table storage.objects (
+  id uuid primary key default gen_random_uuid(),
+  bucket_id text references storage.buckets (id),
+  name text,
+  owner uuid,
+  metadata jsonb,
+  unique (bucket_id, name)
+);
+alter table storage.buckets enable row level security;
+alter table storage.objects enable row level security;
+grant all on all tables in schema storage to anon, authenticated, service_role, migrator;
+-- Real projects refuse deletes by SQL, because the file would stay behind.
+create function storage.protect_delete() returns trigger language plpgsql as $$
+begin
+  if coalesce(current_setting('storage.allow_delete_query', true), 'false') <> 'true' then
+    raise exception 'Direct deletion from storage tables is not allowed. Use the Storage API instead.' using errcode = '42501';
+  end if;
+  return null;
+end $$;
+create trigger protect_objects_delete before delete on storage.objects
+  for each statement execute function storage.protect_delete();
+reset role;
+
 -- Signed up before the migration: must be picked up by it.
 insert into auth.users (id, email, raw_user_meta_data, created_at)
 values ('00000000-0000-4000-8000-0000000000ee', 'early@example.test', '{"name":"Early Bird"}', now() - interval '100 days');

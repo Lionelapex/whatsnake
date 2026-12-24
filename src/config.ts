@@ -1,5 +1,7 @@
 /** Change the app's name here, in index.html and in vite.config.ts. */
 export const APP_NAME = 'WhatSnake'
 export const FREE_CHECKS = 3
+/** Google sign-in, and with it the limit on checks, stays off until VITE_GOOGLE_SIGN_IN=on. */
+export const SIGN_IN_ON = import.meta.env.VITE_GOOGLE_SIGN_IN === 'on'
 /** Set VITE_REPO_URL at build time to show the "source code" link. */
 export const REPO_URL: string = import.meta.env.VITE_REPO_URL ?? ''
