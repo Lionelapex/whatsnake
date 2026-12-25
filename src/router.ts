@@ -14,6 +14,7 @@ export function useRoute(): string[] {
       window.scrollTo(0, 0)
     }
     addEventListener('popstate', f)
+    setRoute(read()) // the address may have changed between the first draw and this line
     return () => removeEventListener('popstate', f)
   }, [])
   return route
