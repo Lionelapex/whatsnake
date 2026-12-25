@@ -74,7 +74,7 @@ export function Result({ app, id }: { app: AppState; id: string }) {
           <h1>
             {warnIsTop && v.certainty === 'confident' ? 'This is very likely' : 'This could be'} {withArticle(nameOf(warn.id))}
           </h1>
-          <p>{!getSpecies(warn.id)?.venomType ? 'It has no venom, but a big one can badly hurt a person or a pet.' : warnDeadly ? 'Its bite can kill.' : 'A bite needs a hospital.'} Move everyone and all pets away now. Watch it from far off, and do not try to catch or kill it.</p>
+          <p><strong>Step back.</strong> {!getSpecies(warn.id)?.venomType ? 'It has no venom, but a big one can badly hurt a person or a pet.' : warnDeadly ? 'Its bite can kill.' : 'A bite needs a hospital.'} Move everyone and all pets away now. Watch it from far off, and do not try to catch or kill it.</p>
         </section>
       )}
 
