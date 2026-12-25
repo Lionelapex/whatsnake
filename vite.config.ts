@@ -28,11 +28,11 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // The project page is a page of its own. The app must not answer for it.
-        navigateFallbackDenylist: [/\/about(\/|$)/],
+        // The project page, the sitemap and Google's check file are not part of the app, so the app must not answer for them.
+        navigateFallbackDenylist: [/\/about(\/|$)/, /\/sitemap\.xml$/, /\/google[^/]*\.html$/],
         globPatterns: ['**/*.{js,mjs,css,html,woff2,svg,png,json}'],
         // Large files are fetched on first use, then kept for offline use.
-        globIgnores: ['about/**', '**/species/**', '**/*.onnx', '**/*.wasm'],
+        globIgnores: ['about/**', 'google*.html', '**/species/**', '**/*.onnx', '**/*.wasm'],
         maximumFileSizeToCacheInBytes: 5_000_000,
         runtimeCaching: [
           {
