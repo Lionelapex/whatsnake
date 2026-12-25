@@ -278,6 +278,8 @@ Everyone is welcome to suggest a change, also if it is your first one ever. You 
 
 **[CONTRIBUTING.md](CONTRIBUTING.md) takes you through every step, with all the commands.** GitHub tests each pull request automatically, and the owner reviews it before it can go into the app.
 
+Do you want the model to know another animal? [Teach the model a new animal](docs/ADD-ANIMALS.md) explains how to collect photos, train the model on them and send in the result.
+
 You can also help without writing code:
 
 - **Snake experts:** please review [data/species.json](data/species.json). It was collected from published sources, and no expert has reviewed it yet.
@@ -329,6 +331,7 @@ You do not need to know these to use or run the app.
 - [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md): what happens to a photo, step by step.
 - [CONTRIBUTING.md](CONTRIBUTING.md): how to send in a change, step by step.
 - [docs/TRAINING.md](docs/TRAINING.md): how the model learns, in plain words.
+- [docs/ADD-ANIMALS.md](docs/ADD-ANIMALS.md): how to train the model on a new animal and send it in.
 - [ml/README.md](ml/README.md): how to train it yourself.
 - [docs/SOURCES.md](docs/SOURCES.md): where the snake and safety facts come from, and what nobody has checked yet.
 - [docs/CONTRACT.md](docs/CONTRACT.md): the safety rules and the format of the data files.

@@ -1,0 +1,23 @@
+name: New animal
+description: You want to add an animal to the model, or more photos of one it knows.
+title: "New animal: "
+labels: [help wanted]
+body:
+  - type: input
+    id: animal
+    attributes:
+      label: Which animal?
+      description: The scientific name if you know it, and the common name.
+    validations: { required: true }
+  - type: textarea
+    id: photos
+    attributes:
+      label: Which photos do you have or know about?
+      description: About how many, by how many photographers, from which countries, and where they are. Do not write the exact place of a rare animal. This page is public.
+    validations: { required: true }
+  - type: dropdown
+    id: train
+    attributes:
+      label: What do you want to do?
+      options: [Collect the photos only, Collect the photos and train the model, I need help to start]
+    validations: { required: true }

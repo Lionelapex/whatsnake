@@ -150,13 +150,3 @@ addEventListener('resize', () => { if (innerWidth < 640 !== wasSmall) { wasSmall
 
 const copy = $('.copy')
 copy.onclick = () => navigator.clipboard.writeText($('.code code').textContent).then(() => { copy.textContent = 'Copied'; setTimeout(() => { copy.textContent = 'Copy' }, 2000) }).catch(() => { getSelection().selectAllChildren($('.code code')) })
-
-// The training weights are too large for the repository. Their row appears once they are in a GitHub release.
-fetch('https://api.github.com/repos/Lionelapex/whatsnake/releases').then((r) => (r.ok ? r.json() : [])).then((all) => {
-  const f = all.flatMap((r) => r.assets).find((a) => a.name.endsWith('.pt'))
-  if (!f) return
-  const row = $('.weights'), a = row.querySelector('a')
-  a.href = f.browser_download_url
-  a.textContent = `Download PyTorch, ${Math.round(f.size / 1e6)} MB`
-  row.hidden = false
-}).catch(() => {})

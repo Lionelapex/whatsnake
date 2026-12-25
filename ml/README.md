@@ -20,6 +20,7 @@ resumes from its last checkpoint (every 600 steps). To train again from the star
 - `--device auto` uses a GPU when PyTorch sees one, otherwise the CPU. Mixed precision is on for both.
 - Out of GPU memory: lower `--batch`.
 - `--init NAME` starts from an earlier result, `NAME.pt` in the work folder. `--extra LIST.csv PHOTOS.zip` adds your own photos.
+- To add a new animal, follow [Teach the model a new animal](../docs/ADD-ANIMALS.md).
 - `--refresh-data` picks new photos from the current iNaturalist tables. It streams 35 GB, needs bash, curl, zcat, awk and
   mawk, and can change `classes.json`. Photographers in `observer_splits.csv.gz` stay in the same split.
 
@@ -43,7 +44,8 @@ appears to PyTorch as `cuda`, so `--device auto` finds it. Check with
 On Windows, ROCm support in PyTorch for RX 6000 cards is not official. **None of this has been tested on any GPU**: the
 published model was trained on 3 CPU cores.
 
-After you publish a new model, also update the scores, the date and the file names on the project page (`public/about/index.html` and
+After you publish a new model, make a small copy of the PyTorch weights for the website with `19_share_weights.py`, put it in
+`public/about/files/`, and remove the old one. Also update the scores, the date and the file names on the project page (`public/about/index.html` and
 the rounds in `public/about/about.js`), and run `python3 scripts/build-about-pages.py` for the counts on the other pages.
 
 ## How it works
@@ -62,6 +64,7 @@ the rounds in `public/about/about.js`), and run `python3 scripts/build-about-pag
 | Export to ONNX, evaluate, write REPORT.md | `08_export.py`, `09_evaluate.py`, `metrics.py`, `16_report.py` |
 | Reference photos | `10_reference_candidates.py`, `11_reference_pick.py`, `reference_picks.json` |
 | BioCLIP 2 comparison | `12_bioclip_compare.py` |
+| Make the PyTorch weights small enough to share | `19_share_weights.py` |
 | Parity test in WASM | `13_fixtures.py`, `check_wasm.mjs`, `fixtures/` |
 
 - Splits are by photographer: nobody's photos are in more than one of train, validation and test. Validation and test photos

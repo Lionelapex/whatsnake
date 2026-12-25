@@ -53,6 +53,7 @@ if __name__=='__main__':
     if a.teacher: d=np.load(f'{W}/{a.teacher}'); ix={p:i for i,p in enumerate(d['photo'])}; T=torch.from_numpy(d['p'][[ix[p] for p in tr.photo]].astype('float32'))
     N=int(a.E*len(tr)//a.bs); step=0; ck=f'{W}/{a.out}.pt'
     if os.path.exists(ck): c=torch.load(ck,map_location=dev); net.load_state_dict(c['net']); ema.load_state_dict(c['ema']); o.load_state_dict(c['opt']); step=c['step']; print('resume',step)
+    if step>=N>0: print('DONE, this training had already finished'); raise SystemExit
     smp=torch.utils.data.WeightedRandomSampler(torch.tensor(w),(N-step)*a.bs,replacement=True,generator=torch.Generator().manual_seed(100+step))
     dl=torch.utils.data.DataLoader(Aug(tr.path,tr.y,a.S,a.smin),a.bs,sampler=smp,num_workers=a.workers,pin_memory=dev=='cuda',drop_last=True,prefetch_factor=6 if a.workers else None)
     t=time.time(); L=[]

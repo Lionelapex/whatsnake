@@ -128,7 +128,8 @@ npm ci
 
 ## Working on other parts
 
-- **The model:** the scripts are in `ml/`, and [ml/README.md](ml/README.md) explains them. They need Python and a lot of time and disk space. Please open an issue before you start.
+- **A new animal:** you can collect photos, train the model on them and send in the result. [Teach the model a new animal](docs/ADD-ANIMALS.md) explains every step.
+- **The training scripts:** they are in `ml/`, and [ml/README.md](ml/README.md) explains them. They need Python and a lot of time and disk space. Please open an issue before you start.
 - **Photo storage and sign-in:** see [docs/SETUP-SUPABASE.md](docs/SETUP-SUPABASE.md). The section "For developers" explains the tests.
 
 By sending in a change to the code, you agree that it is shared under the licence of this project, the [GNU AGPL, version 3](LICENSE), with the terms in [NOTICE](NOTICE).
