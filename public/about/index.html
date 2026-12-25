@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WhatSnake: a free AI model for Africa's snakes</title>
 <meta name="description" content="A free app and an open vision model that learns to recognise 199 African snakes from a photo. It runs on your phone, even without signal.">
+<meta name="author" content="Lionel">
 <meta name="theme-color" content="#1f5140">
 <meta property="og:type" content="website">
 <meta property="og:title" content="WhatSnake: a free AI model for Africa's snakes">
@@ -24,7 +25,7 @@
 <header class="hero">
   <div class="wrap bar">
     <a class="brand" href="./"><img src="../icons/icon.svg" alt="" width="40" height="40">WhatSnake</a>
-    <nav aria-label="Page"><a href="#model">The model</a><a href="https://github.com/Lionelapex/whatsnake">GitHub</a></nav>
+    <nav aria-label="Pages"><a href="story/">Why I built it</a><a href="learning/">How it learns</a><a href="plans/">Plans</a><a href="take-part/">Take part</a><a class="gh" href="https://github.com/Lionelapex/whatsnake">GitHub</a></nav>
   </div>
   <div class="wrap hero-grid">
     <div class="intro">
@@ -59,6 +60,8 @@
       <p>When a snake turns up in the yard, people need two answers fast: what could it be, and could it be dangerous? Without them, people get too close, or kill a snake that would have done no harm.</p>
       <p>The goal is simple. Anyone in Africa with a phone should be able to get those answers for free, even where there is no signal.</p>
       <p>So everything is open. The app is free, the code is public, and you can download the model and train it further yourself.</p>
+      <p><a class="more" href="story/">Read why I built it</a></p>
+      <p><a class="more" href="plans/">See the plans: more animals, one open database</a></p>
     </div>
   </section>
 
@@ -133,16 +136,20 @@ for i in p.argsort()[::-1][:3]:
     <h2>What it needs next</h2>
     <div class="prose">
       <p>Photos. Some of Africa's most dangerous snakes have fewer than 40 photos to learn from, and that holds the model back more than anything else.</p>
-      <p>Photos you check in the app are saved to help train the next round. The app explains this before you start, and nobody else is shown your photo or your exact spot. If you work with snakes and have photos, or you want to work on the code, start on GitHub.</p>
-      <div class="actions"><a class="btn yellow" href="../">Open the app</a><a class="btn clear" href="https://github.com/Lionelapex/whatsnake">Go to GitHub</a></div>
+      <p>Photos you check in the app are saved to help train the next round. The app explains this before you start, and nobody else is shown your photo or your exact spot. If you work with snakes and have photos, or you want to work on the code, you can help too. <a href="learning/">See what happens to your photo</a></p>
+      <div class="actions"><a class="btn yellow" href="../">Open the app</a><a class="btn clear" href="take-part/">See how to take part</a></div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p><strong>Has someone been bitten?</strong> Get to a hospital with an emergency unit now. <a href="../#/help">Open bite help</a></p>
-    <p>Photos on this page: <a href="https://www.inaturalist.org/photos/588181714">black mamba</a>, <a href="https://www.inaturalist.org/photos/194981949">puff adder</a> and <a href="https://www.inaturalist.org/photos/651592195">rhombic egg-eater</a>, from iNaturalist (CC0).</p>
+    <p class="bite"><strong>Has someone been bitten?</strong> Get to a hospital with an emergency unit now. <a href="../#/help">Open bite help</a></p>
+    <div class="foot-row">
+      <p class="dev">Developed by <a href="https://github.com/Lionelapex">Lionel</a></p>
+      <p class="foot-links"><a href="../">Open the app</a><a href="story/">Why I built it</a><a href="learning/">How it learns</a><a href="plans/">Plans</a><a href="take-part/">Take part</a><a href="https://github.com/Lionelapex/whatsnake">GitHub</a></p>
+    </div>
+    <p class="small">Photos on this page: <a href="https://www.inaturalist.org/photos/588181714">black mamba</a>, <a href="https://www.inaturalist.org/photos/194981949">puff adder</a> and <a href="https://www.inaturalist.org/photos/651592195">rhombic egg-eater</a>, from iNaturalist (CC0).</p>
   </div>
 </footer>
 <script src="about.js"></script>

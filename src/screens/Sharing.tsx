@@ -46,7 +46,7 @@ export function Terms() {
         </section>
         <section className="stack">
           <h2>What we save</h2>
-          <p>The square you framed, the date, the app's guess, when you agreed to these terms, and a random number for this phone. If you are signed in, the photo is linked to your account.</p>
+          <p>The square you framed, the date, the app's guess, your answer if you say whether it was right, when you agreed to these terms, and a random number for this phone. If you are signed in, the photo is linked to your account.</p>
           <p>Photos are kept in private online storage, which may be outside your country. Only the people who run {APP_NAME} and the experts who name the photos can see them.</p>
         </section>
         <section className="stack">

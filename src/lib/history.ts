@@ -7,7 +7,9 @@ export interface Check {
   thumb: string
   guesses: Guess[]
   scanId?: string
-  feedback?: 'right' | 'wrong'
+  feedback?: 'right' | 'wrong' | 'unsure'
+  /** What the person said it really was, when the answer was wrong. */
+  actual?: string
   /** Set when the person chose to share this photo. */
   shared?: 'sent' | 'queued'
 }

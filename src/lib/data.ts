@@ -14,6 +14,8 @@ const groupsById = new Map(groups.map((g) => [g.id, g]))
 
 export const getSpecies = (id: string) => speciesById.get(id)
 export const getGroup = (id: string) => groupsById.get(id)
+/** For "not a snake": every group except the unnamed snake. */
+export const otherAnimals = groups.filter((g) => g.id !== 'group:other-snake')
 export const isSnake = (id: string) => !id.startsWith('group:')
 
 export function nameOf(id: string): string {

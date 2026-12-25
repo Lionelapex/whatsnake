@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import type { AppState } from '../App'
 import { APP_NAME, STILL_LEARNING } from '../config'
-import * as backend from '../lib/backend'
 import { getLabels, type Labels } from '../lib/classifier'
 import { dangerOf, getGroup, getSpecies, isDangerous, isSnake, nameOf, photoOf } from '../lib/data'
 import { decide, percent, STRANGER } from '../lib/decide'
-import { listChecks, updateCheck } from '../lib/history'
+import { listChecks } from '../lib/history'
 import type { Species } from '../lib/types'
 import { Credit, SpeciesDetails, SpeciesHead } from './SpeciesDetails'
+import { WasItRight } from './WasItRight'
 import { BittenLink, GuessRow, Icon, Page, Scales, TopBar } from '../ui'
 
 const PROPER = /^(\S+'s|Africa|Albany|Algerian|Angola|Atlas|Cape|Calabar|Central African|Congo|Dahomey|East African|Egyptian|Ethiopian|Gaboon|Great Lakes|Kenya|Madagascar|Mahafaly|Malagasy|Mali|Mograbin|Moila|Montpellier|Moorish|Mount|Mozambique|Namaqua|Natal|North-east African|Nubian|Nyanga|Rungwe|Sahara|Schokari|Southern African|Sudan|Usambara|West African)/
@@ -18,9 +18,7 @@ const withArticle = (name: string) =>
 export function Result({ app, id }: { app: AppState; id: string }) {
   const [check] = useState(() => listChecks().find((c) => c.id === id))
   const [labels, setLabels] = useState<Labels | null>(null)
-  const [feedback, setFeedback] = useState(check?.feedback)
   const [shared, setShared] = useState('')
-  const [rateFailed, setRateFailed] = useState(false)
   const [picked, setPicked] = useState<string | null>(null)
   const details = useRef<HTMLElement>(null)
   useEffect(() => { getLabels().then(setLabels).catch(() => {}) }, [])
@@ -42,15 +40,6 @@ export function Result({ app, id }: { app: AppState; id: string }) {
   const shown = options.find((o) => o.id === picked) ?? options.find((o) => o.id === warn?.id) ?? options[0]
   const shownPhoto = shown && photoOf(shown.id)
 
-  const rate = async (f: 'right' | 'wrong') => {
-    // Read again: the server id arrives after this screen opens.
-    const scanId = listChecks().find((c) => c.id === id)?.scanId
-    const sent = !scanId || (await backend.setFeedback(scanId, f)).ok
-    setRateFailed(!sent)
-    if (!sent) return
-    setFeedback(f)
-    updateCheck(id, { feedback: f })
-  }
   const share = async () => {
     const lines = v.rows.map((r) => `${nameOf(r.id)}: ${percent(r.p)}`).join('\n')
     const text = `What snake is this? ${APP_NAME} thinks:\n${lines}\nThis is a guess from a photo. Can an expert confirm?`
@@ -68,10 +57,17 @@ export function Result({ app, id }: { app: AppState; id: string }) {
     }
   }
 
+  const helpButtons = (
+    <div className={warn ? 'pair urgent' : 'stack'}>
+      <BittenLink />
+      {(warn || (top && isSnake(top.id))) && <a className="btn dark" href="#/help/remover"><Icon name="phone" />Find a snake remover</a>}
+    </div>
+  )
+
   return (
     <Page at="identify">
       <TopBar title="Result" />
-      <img className="result-photo" src={picture} alt="The photo you checked" />
+      <img className={`result-photo ${warn ? 'short' : ''}`} src={picture} alt="The photo you checked" />
 
       {warn && (
         <section className="alarm" role="alert">
@@ -107,6 +103,10 @@ export function Result({ app, id }: { app: AppState; id: string }) {
           </div>
         )}
 
+        {warn && helpButtons}
+
+        {top && <WasItRight check={check} top={top} rows={v.rows} sure={v.certainty !== 'unsure'} />}
+
         {STILL_LEARNING && <p className="notice"><strong>Test version.</strong> {APP_NAME} is still learning and can be wrong, even about dangerous snakes.</p>}
 
         {(!top || v.certainty === 'unsure') && <a className="btn yellow" href="#/camera"><Icon name="camera" />Try another photo</a>}
@@ -119,8 +119,7 @@ export function Result({ app, id }: { app: AppState; id: string }) {
         )}
 
         {shown && <button type="button" className="btn outline" onClick={() => details.current?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })}><Icon name="down" />Compare and read more</button>}
-        {(warn || (top && isSnake(top.id))) && <a className="btn dark" href="#/help/remover"><Icon name="phone" />Find a snake remover</a>}
-        <BittenLink />
+        {!warn && helpButtons}
 
         {shown && (
           <section className="stack details" ref={details}>
@@ -151,19 +150,6 @@ export function Result({ app, id }: { app: AppState; id: string }) {
           <button type="button" className="btn outline" onClick={share}><Icon name="share" />Share photo and result</button>
           {shared && <p role="status">{shared}</p>}
         </section>
-
-        {top && (
-          <section className="stack">
-            <h2>Do you know if this is right?</h2>
-            {feedback ? <p role="status">Saved, thank you.</p> : (
-              <div className="pair">
-                <button type="button" className="btn outline" onClick={() => rate('right')}>It is right</button>
-                <button type="button" className="btn outline" onClick={() => rate('wrong')}>It is wrong</button>
-              </div>
-            )}
-            {rateFailed && <p role="status">Not saved. Check your signal and try again.</p>}
-          </section>
-        )}
       </div>
     </Page>
   )

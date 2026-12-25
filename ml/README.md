@@ -44,7 +44,7 @@ On Windows, ROCm support in PyTorch for RX 6000 cards is not official. **None of
 published model was trained on 3 CPU cores.
 
 After you publish a new model, also update the scores, the date and the file names on the project page (`public/about/index.html` and
-the rounds in `public/about/about.js`).
+the rounds in `public/about/about.js`), and run `python3 scripts/build-about-pages.py` for the counts on the other pages.
 
 ## How it works
 

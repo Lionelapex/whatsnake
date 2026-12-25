@@ -93,7 +93,7 @@ button { cursor: pointer; touch-action: manipulation; }
 .guess { display: flex; flex-direction: column; gap: 6px; padding: 12px 0; color: inherit; text-decoration: none; }
 .guess-line { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
 
-.result-photo { display: block; width: 100%; max-height: 42dvh; object-fit: cover; background: var(--line); }
+.result-photo { display: block; width: 100%; max-height: 34dvh; object-fit: cover; background: var(--line); }
 .alarm { padding: 20px 24px; display: flex; flex-direction: column; gap: 8px; background: var(--red); color: #fff; }
 .alarm p { font-size: 1.05rem; }
 .calm, .notice { padding: 14px 16px; border-radius: 12px; background: var(--mist); }
@@ -223,6 +223,7 @@ details a { overflow-wrap: anywhere; }
 .head-latin { font-style: italic; margin-top: 4px; }
 .head-guess { margin-top: 12px; font-weight: 700; }
 .details .head { border-radius: 14px; padding: 18px; }
+.result-photo.short { max-height: 26dvh; } /* so that the question fits on the first screen, under the warning */
 .result-photo.big { height: 44dvh; min-height: 220px; max-height: 420px; }
 .bite { padding: 14px 16px; border-radius: 12px; background: #fff; border-left: 8px solid var(--tone); }
 .bite p { font-size: 1.05rem; }
@@ -233,3 +234,21 @@ details a { overflow-wrap: anywhere; }
 .nophoto { color: var(--ink); }
 .page main > .credit { padding: 12px 24px 0; }
 .credit a { display: inline-block; padding: 4px 0; }
+
+.answer { display: flex; flex-direction: column; gap: 12px; padding: 16px; border: 2px solid var(--veld); border-radius: 14px; background: #fff; }
+.answer h2 { margin: 0; }
+.answer-buttons { display: grid; grid-template-columns: 1fr 1fr 1.35fr; gap: 8px; }
+.answer-buttons .btn { padding-inline: 6px; min-height: 52px; font-size: 1.05rem; }
+.answer.done { flex-direction: row; align-items: center; border-color: transparent; background: var(--mist); }
+.answer.done p { flex: 1; min-width: 0; }
+.answer.done .icon { color: var(--veld); }
+.answer.done .link { align-self: center; }
+.picks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.pick { position: relative; display: flex; flex-direction: column; padding: 0; border: 3px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; text-align: left; font-weight: 700; line-height: 1.15; }
+.pick img, .pick .nophoto { display: grid; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0; }
+.pick-name { padding: 8px 10px 10px; }
+.pick[aria-pressed='true'] { border-color: var(--veld); }
+.pick-tick { position: absolute; right: 6px; top: 6px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--veld); color: #fff; }
+.chips.wrap { flex-wrap: wrap; }
+.urgent { gap: 8px; }
+.urgent .btn { padding-inline: 10px; font-size: 1rem; }

@@ -13,7 +13,7 @@ WhatSnake is a free, open source web app for Africa. You take a photo of a snake
 
 <p align="center">
   <img src="docs/images/home.webp" width="230" alt="The start screen, with buttons to take or upload a photo">
-  <img src="docs/images/result.webp" width="230" alt="A result with a red warning that the snake could be a puff adder">
+  <img src="docs/images/result.webp" width="230" alt="A result with a red warning that this is very likely a puff adder">
   <img src="docs/images/snake.webp" width="230" alt="The puff adder page, marked as deadly">
 </p>
 
@@ -41,6 +41,7 @@ WhatSnake is a free, open source web app for Africa. You take a photo of a snake
 
 **Take part**
 
+- [What comes next](#what-comes-next)
 - [Change something and send it in](#change-something-and-send-it-in)
 - [Report a mistake](#report-a-mistake)
 
@@ -70,7 +71,7 @@ The person who runs a copy of the app can connect it to online storage. People a
 
 <p>
   <img src="docs/images/frame.webp" width="230" alt="The screen where you move and zoom the photo">
-  <img src="docs/images/options.webp" width="230" alt="Puff adder 53%, berg adder 18% and red adder 11%">
+  <img src="docs/images/options.webp" width="230" alt="Puff adder 86%, Moorish viper 3% and red adder 2%, with pictures to compare">
 </p>
 
 **3. Look up any snake.** Search by name, or show only the dangerous ones. Each page says what to look for, where the snake lives and what a bite can do.
@@ -254,9 +255,18 @@ Run these inside the `whatsnake` folder.
 
 Read the licence of the model below first. It does not allow commercial use.
 
+## What comes next
+
+These are plans, not promises. [The project page](https://lionelapex.github.io/whatsnake/about/plans/) says more about each one.
+
+1. **Better on snakes.** The right snake first 75% of the time, and in the top three 90% of the time, with more photos from East and West Africa.
+2. **More animals by name.** Scorpions and spiders first, then lizards, frogs and others.
+3. **One open database** with the names, facts, look-alikes and wide areas of many African animals.
+4. **An API,** so other apps can send a photo and get an answer. It will be free if that is possible. If not, a small fee will cover the cost of keeping it online. The model itself stays free to download.
+
 ## Change something and send it in
 
-Everyone is welcome to suggest a change, also if it is your first one ever. You work in your own copy, so you cannot break the real app. In short:
+Everyone is welcome to suggest a change, also if it is your first one ever. You work in your own copy, so you cannot break the real app. Code written with the help of AI tools is welcome too, as long as you have read and tested it yourself. In short:
 
 1. Make your own copy of the project on GitHub. This is called a **fork**.
 2. Start a **branch**, which is a separate line of work with its own name.
@@ -291,7 +301,7 @@ Issues are public. Leave out your address, phone number and exact location. Neve
 | `data/` | Snake names and facts, first aid steps, emergency numbers, picture credits and the map |
 | `public/` | The model, the snake pictures and the icons |
 | `tests/` | Tests. There are more next to the code in `src/lib/` |
-| `scripts/` | The script that makes the map data, `data/regions.json` |
+| `scripts/` | The scripts that make the map data, `data/regions.json`, and the numbers on the project page |
 | `ml/` | The scripts that train and test the model. You do not need them to work on the app |
 | `supabase/` | The optional online storage: its tables, access rules and tests |
 | `docs/` | Longer guides |

@@ -115,7 +115,7 @@ If the best match is "a snake not on our list", the app says that it cannot name
 
 | The warning | The options |
 |---|---|
-| <img src="images/result.webp" width="260" alt="A red warning that this could be a puff adder"> | <img src="images/options.webp" width="260" alt="Puff adder 53%, berg adder 18% and red adder 11%, with buttons for a snake remover and for a bite"> |
+| <img src="images/result.webp" width="260" alt="A red warning that this is very likely a puff adder"> | <img src="images/options.webp" width="260" alt="Puff adder 86%, Moorish viper 3% and red adder 2%, with pictures to compare"> |
 
 The result shows the best three matches. If a dangerous snake is lower down but still has 3% or more, it is added to the list. Below that you can:
 
@@ -124,7 +124,7 @@ The result shows the best three matches. If a dangerous snake is lower down but 
 - find a snake remover,
 - open the bite help,
 - share the result to ask an expert for a second opinion,
-- say if the answer was right or wrong.
+- say if the answer was right. If it was wrong, you can pick the right snake from pictures or search for it by name. Your answer is saved with the photo, so an expert can check it before the next training.
 
 *In the code: `src/screens/Result.tsx`.*
 

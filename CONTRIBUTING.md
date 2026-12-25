@@ -49,6 +49,7 @@ Please keep to these rules:
 - **Plain words.** Write short sentences that a child of 12 can follow. Do not use long dashes. Use full stops, commas or colons.
 - **Only your own photos,** or photos you may share. Write down who took them and under which licence.
 - **No secrets.** Never add passwords, secret keys, email addresses or other private details. Everything here is public, and it stays in the history even if you remove it later.
+- **AI-assisted code is welcome.** You may use a coding agent. You are still responsible for what you send in: read every line, run the tests, and be ready to explain it. Check every fact and link yourself, because these tools can make them up. It gets the same checks as any other change.
 - **One thing at a time.** Two small pull requests are easier to review than one big one.
 
 ## 4. Test it

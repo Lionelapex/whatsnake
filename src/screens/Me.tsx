@@ -97,6 +97,7 @@ export function Me({ app }: { app: AppState }) {
           <p>It does not know every dangerous snake in Africa. Some rare ones are missing.</p>
           <p>Never use it to decide that a snake is safe to touch, or how to treat a bite.</p>
           <p className="small">Built with photos shared by iNaturalist observers. Free and open source.{REPO_URL && <> <a href={REPO_URL}>See the source code</a></>}</p>
+          <p>Developed by <a href="https://github.com/Lionelapex">Lionel</a>. <a href="about/story/">Why I built it</a></p>
         </section>
       </div>
     </Page>
