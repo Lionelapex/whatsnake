@@ -51,7 +51,9 @@ On a good connection, the app starts to fetch the model in the background after 
 
 Tap **Take a photo** to use the camera, or **Upload a photo** to pick one that you already have. Stay at least 5 metres away from the snake. Zoom in instead of moving closer.
 
-*In the code: `src/screens/Camera.tsx`.*
+The camera takes a few pictures quickly and keeps the sharpest. If the photo looks blurry or too dark, the app tells you, and you choose **Take again** or **Use anyway**. On phones that allow it, you can tap the snake on the screen to focus, and change the focus and the brightness. **Use phone camera** opens your phone's own camera app instead.
+
+*In the code: `src/screens/Camera.tsx`, `src/lib/cameraControls.ts`, `src/lib/capture.ts` and `src/lib/photoQuality.ts`.*
 
 ## Step 3: You frame the snake
 
