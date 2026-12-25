@@ -111,20 +111,24 @@ flowchart TD
     E -- No --> G[Say it is not sure:<br/>treat it as dangerous]
 ```
 
-**The scores** on the 9,219 final exam photos. Both rounds took the same exam:
+**The scores** on the 9,219 final exam photos. All three rounds took the same exam:
 
-| Test | Round 1 | Round 2, in the app now |
-|---|---|---|
-| Right snake comes first | 62% | 66% |
-| Right snake is in the top three | 80% | 82% |
-| Dangerous snake gets a non-dangerous first answer | 16% | 14% |
-| Dangerous snake gets no red warning at all | 1.1% | 0.7% |
-| Other snakes that get a red warning anyway | 39% | 38% |
-| Photos without a snake that get a red warning anyway | 15% | 18% |
-| When the app says "very likely", it is right | 95% | 96% |
+| Test | Round 1 | Round 2 | Round 3, in the app now |
+|---|---|---|---|
+| Right snake comes first | 62% | 66% | 68% |
+| Right snake is in the top three | 80% | 82% | 83% |
+| Dangerous snake gets a non-dangerous first answer | 16% | 14% | 13% |
+| Dangerous snake gets no red warning at all | 1.1% | 0.7% | 0.7% |
+| Other snakes that get a red warning anyway | 39% | 38% | 36% |
+| Photos without a snake that get a red warning anyway | 15% | 18% | 18% |
+| When the app says "very likely", it is right | 95% | 96% | 95% |
 
 Round 2 did not start again from the beginning. It carried on from the round 1 model with about 20,000 more photos. After that
 we mixed the two: 60% of round 2 and 40% of round 1. That mix did slightly better on the practice photos than round 2 alone.
+
+Round 3 used the same photos as round 2, but it looked at them in more detail: 320 by 320 dots instead of 256 by 256. It carried
+on from round 2, and the result is again a mix: 60% of round 3 and 40% of round 2. The larger picture makes each check on the
+phone take about one and a half times as long.
 
 It is weakest in East, Central and West Africa, and on snakes with few photos. Five snakes were added in
 round 2 from very few photos. The app warned about all 26 photos of them, but it did not name any of them correctly.

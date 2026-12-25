@@ -105,18 +105,18 @@ flowchart LR
 
 ## How good it is right now
 
-These are the scores of the second training round, which is the model in the app now. They come from 9,219 test photos that were not used in training. The first round was tested on the same photos, so you can compare the two. The full report, with all the weak spots, is in [ml/REPORT.md](ml/REPORT.md).
+These are the scores of the third training round, which is the model in the app now. They come from 9,219 test photos that were not used in training. The earlier rounds were tested on the same photos, so you can compare them. The full report, with all the weak spots, is in [ml/REPORT.md](ml/REPORT.md).
 
-| What we measured | First round | Now |
-|---|---|---|
-| The right snake comes first | 62% | 66% |
-| The right snake is in the top three | 80% | 82% |
-| A dangerous snake gets a first answer that is not dangerous | 16% | 14% |
-| A dangerous snake gets no red warning at all | 1.1% | 0.7% |
-| Another snake gets a red warning anyway | 39% | 38% |
-| A photo without a snake gets a red warning anyway | 15% | 18% |
+| What we measured | First round | Second round | Now |
+|---|---|---|---|
+| The right snake comes first | 62% | 66% | 68% |
+| The right snake is in the top three | 80% | 82% | 83% |
+| A dangerous snake gets a first answer that is not dangerous | 16% | 14% | 13% |
+| A dangerous snake gets no red warning at all | 1.1% | 0.7% | 0.7% |
+| Another snake gets a red warning anyway | 39% | 38% | 36% |
+| A photo without a snake gets a red warning anyway | 15% | 18% | 18% |
 
-In plain words: about 1 in 3 snakes get the wrong name first. About 1 in 130 photos of a dangerous snake got no red warning. **So a result without a warning never means that a snake is safe.** Blurry, dark or distant phone photos will probably do worse than the test photos.
+In plain words: about 1 in 3 snakes get the wrong name first. About 1 in 140 photos of a dangerous snake got no red warning. **So a result without a warning never means that a snake is safe.** Blurry, dark or distant phone photos will probably do worse than the test photos.
 
 More training rounds will follow as more photos come in. [docs/TRAINING.md](docs/TRAINING.md) explains how the training works, with diagrams.
 

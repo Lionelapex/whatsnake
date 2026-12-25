@@ -6,8 +6,8 @@ Test results, thresholds and weak spots are in [REPORT.md](REPORT.md).
 
 ## Train it again
 
-`photos.csv.gz` is the list for round 2, the model in the app. It has 54,595 training photos, and round 1 used 34,544 of them. The
-validation and test photos are the same in both rounds, so the scores can be compared.
+`photos.csv.gz` is the list for rounds 2 and 3. Round 3 is the model in the app. The list has 54,595 training photos, and round 1 used
+34,544 of them. The validation and test photos are the same in all rounds, so the scores can be compared.
 
     python -m venv .venv && . .venv/bin/activate          # Windows: .venv\Scripts\activate
     pip install -r requirements.txt
@@ -26,7 +26,8 @@ resumes from its last checkpoint (every 600 steps). To train again from the star
 The published model has extra steps that `run_all.py` does not do. In round 1, `06_probe.py` made the starting last layer, and
 `15_interpolate.py` blended 80% of the fine-tuned weights with 20% of that starting model. Round 2 trained 3 more epochs from that
 result (`07_finetune.py` with `--init`, `--lr 8e-5` and `--freeze 4`), and `15_interpolate.py` then blended 60% of round 2 with 40% of
-round 1. `run_all.py` also does not rewrite REPORT.md; `16_report.py` does.
+round 1. Round 3 did the same again from the round 2 model with a photo size of 320, and blended 60% of round 3 with 40% of round 2.
+Its evaluation was run with a highest warning threshold of 0.05 (`09_evaluate.py`, last argument). `run_all.py` also does not rewrite REPORT.md; `16_report.py` does.
 
 ### On a graphics card
 
@@ -77,7 +78,7 @@ published model was trained on 3 CPU cores.
 - **Starting weights:** [birder-project/hieradet_d_small_dino-v2-inat21](https://huggingface.co/birder-project/hieradet_d_small_dino-v2-inat21),
   Apache-2.0, trained by its authors on iNaturalist 2021.
 - **Photos:** iNaturalist open data and Open Images V7. Every photo with its licence, photographer id and page is listed in
-  `photos.csv.gz`; counts are in `photo_licences.csv`. Round 2 trained on 47,087 CC BY-NC, 6,308 CC BY and 1,200 CC0 photos
+  `photos.csv.gz`; counts are in `photo_licences.csv`. Rounds 2 and 3 trained on 47,087 CC BY-NC, 6,308 CC BY and 1,200 CC0 photos
   from it.
-  In this list, no-derivatives and share-alike photos are used for testing only. Round 2 also trained on 130 photos from
+  In this list, no-derivatives and share-alike photos are used for testing only. They also trained on 130 photos from
   other sources, some with other or unstated licences. They are not in this repository and are not shown in the app.

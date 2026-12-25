@@ -66,7 +66,7 @@ Drag and zoom until the snake fills most of the square. This matters a lot. The 
 
 ## Step 4: The phone prepares the photo
 
-The model always looks at a small square of 256 by 256 dots. The app shrinks your square to that size in several small steps, so that the pattern of the scales stays as clear as possible. Then it turns the colour of every dot into numbers, because a model can only work with numbers.
+The model always looks at a small square of 320 by 320 dots. The app shrinks your square to that size in several small steps, so that the pattern of the scales stays as clear as possible. Then it turns the colour of every dot into numbers, because a model can only work with numbers.
 
 *In the code: `src/lib/classifier.ts`.*
 
@@ -97,15 +97,15 @@ Here is an example with made-up numbers:
 
 The harmless snake is far ahead. But the cobra and the mamba add up to 8%, so the app shows the red warning, and it names the cobra.
 
-This gives many false alarms. In our test, 38% of the other snakes got a red warning too, and so did 18% of the photos without a snake. We accept that, because missing a dangerous snake is worse. Even so, 0.7% of the dangerous snakes in the test got no red warning.
+This gives many false alarms. In our test, 36% of the other snakes got a red warning too, and so did 18% of the photos without a snake. We accept that, because missing a dangerous snake is worse. Even so, 0.7% of the dangerous snakes in the test got no red warning.
 
 When there is no red warning, the highest percentage decides the words:
 
 | Highest percentage | What the app says |
 |---|---|
-| 84% or more | Very likely |
-| 49% up to 84% | Probably |
-| Below 49% | Not sure about this one. Treat it as dangerous |
+| 83% or more | Very likely |
+| 50% up to 83% | Probably |
+| Below 50% | Not sure about this one. Treat it as dangerous |
 
 If the best match is "a snake not on our list", the app says that it cannot name the snake, however high the percentage is.
 

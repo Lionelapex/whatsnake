@@ -1,8 +1,8 @@
 """Evaluate an ONNX model. Temperature and thresholds are chosen on val, everything is reported on test.
-Usage: 09_evaluate.py WORKDIR MODEL.onnx SIZE VERSION NAME   -> labels.json next to the model, ml/REPORT.md, WORKDIR/pred_NAME.npz"""
+Usage: 09_evaluate.py WORKDIR MODEL.onnx SIZE VERSION NAME [MAX_WARNING]   -> labels.json next to the model, ml/REPORT.md, WORKDIR/pred_NAME.npz"""
 import sys,json,os,datetime,collections,onnxruntime as ort
 from common import *; from metrics import *
-W,M,S,VER,NAME=sys.argv[1],sys.argv[2],int(sys.argv[3]),sys.argv[4],sys.argv[5]; f=table(W); pf=f'{W}/pred_{NAME}.npz'
+W,M,S,VER,NAME=sys.argv[1],sys.argv[2],int(sys.argv[3]),sys.argv[4],sys.argv[5]; CAP=float(sys.argv[6]) if len(sys.argv)>6 else .3; f=table(W); pf=f'{W}/pred_{NAME}.npz'
 def run(g):
     o=ort.SessionOptions(); o.intra_op_num_threads=3; s=ort.InferenceSession(M,o,providers=['CPUExecutionProvider']); Z=[]
     for x in torch.utils.data.DataLoader(Eval(g.path,S),1,num_workers=1,prefetch_factor=32): Z.append(s.run(None,{'input':x.numpy()})[0])
@@ -18,7 +18,7 @@ if __name__=='__main__':
     conf=next((t for t in grid if (c[va]>=t).any() and ok[va][c[va]>=t].mean()>=.95),.95)
     lik=next((t for t in grid if t<conf and ok[va][(c[va]>=t)&(c[va]<conf)].mean()>=.65),.5)
     def miss(m,t): return (~DANGER[top]&(ds<t))[m&dg].mean()
-    dan=max([t for t in grid if t<=.3 and miss(va,t)<=.01] or [.01])
+    dan=max([t for t in grid if t<=CAP and miss(va,t)<=.01] or [.01])
     def rep(m):
         b=basic(Z[m]/T,y[m]); d=m&dg; q=dict(photos=int(m.sum()),top1=b['top1'],top3=b['top3'],snakeTop1=b['snake_top1'],snakeTop3=b['snake_top3'],macroTop1=b['macro'],macroSnakeTop1=b['macro_snake'],
           ece=ece(P[m],y[m]),accuracyWhenTopAtLeast80=ok[m&(c>=.8)].mean(),shareTopAtLeast80=(c[m]>=.8).mean(),
