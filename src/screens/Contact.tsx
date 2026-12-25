@@ -27,11 +27,12 @@ export function Contact() {
         </section>
         <section className="stack">
           <p>Or write to <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></p>
+          {CONTACT.phone && <p>Call or send a WhatsApp to <span className="num">{CONTACT.phone.replace(/^(\+27)(\d\d)(\d{3})(\d{4})$/, '$1 $2 $3 $4')}</span></p>}
           {CONTACT.phone && <div className="pair">
             <a className="btn outline" href={`tel:${CONTACT.phone}`}><Icon name="phone" />Call me</a>
             <a className="btn outline" href={`https://wa.me/${CONTACT.phone.slice(1)}`} target="_blank" rel="noreferrer">WhatsApp</a>
           </div>}
-          <p className="small">I cannot help with a bite or a snake in your house by email. Use Bite help for that.</p>
+          <p className="small">I cannot help with a bite or a snake in your house. Use Bite help for that.</p>
         </section>
       </div>
     </Page>

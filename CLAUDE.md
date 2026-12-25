@@ -4,5 +4,5 @@
 - Never use em dashes or en dashes. Use full stops, commas or colons.
 - Write plain, short sentences. Many readers are new to programming.
 - Take extra care with safety and bite wording. Never suggest that a snake is safe to touch. The safety rules are in `docs/CONTRACT.md`.
-- The repository is public. Never add email addresses, private details or secret keys. The one exception is the contact address that the owner chose to publish, in `src/config.ts` and `public/about/contact/`.
+- The repository is public. Never add email addresses, private details or secret keys. The one exception is the email address and phone number that the owner chose to publish, in `src/config.ts` and `public/about/contact/`.
 - Before you push, run `npm run typecheck`, `npm test` and `npm run build`.
