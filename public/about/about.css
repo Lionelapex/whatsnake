@@ -230,3 +230,15 @@ footer { position: relative; }
 .moves .btn { transition: transform .15s ease-out, background .15s, border-color .15s; }
 .moves .btn:active { transform: scale(.97); }
 @media (max-width: 700px) { .bar nav { justify-content: flex-start; column-gap: 22px !important; } }
+.js .glide { height: clamp(150px, 19vw, 250px); }
+.glide svg { position: absolute; left: 0; pointer-events: none; }
+.intro, .demo { position: relative; }
+.js .glide { position: relative; }
+.count { font-variant-numeric: tabular-nums; }
+.sum { background: var(--cobra); padding-block: clamp(36px, 5vw, 60px); }
+.totals { display: flex; flex-wrap: wrap; gap: 24px clamp(32px, 7vw, 104px); }
+.totals div { display: flex; flex-direction: column-reverse; justify-content: flex-end; max-width: 17em; }
+.totals dd { font-size: clamp(2.8rem, 6.4vw, 5rem); font-weight: 800; line-height: 1; letter-spacing: -.03em; }
+.totals dt { text-wrap: balance; margin-top: 8px; font-weight: 600; line-height: 1.35; }
+.how .totals { margin: 20px 0 24px; }
+.read > .totals { max-width: none; }
