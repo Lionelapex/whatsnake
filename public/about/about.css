@@ -196,3 +196,14 @@ tbody th { font-weight: 600; color: var(--muted); }
 .devs h3 { margin-top: 10px; }
 @media (max-width: 860px) { .api, .devs { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 700px) { .bar .gh { display: none; } }
+
+.plain { padding-block: clamp(56px, 9vw, 112px); }
+.how > .read, .how > .maker { padding-block: 0; }
+.moment { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); column-gap: clamp(24px, 6vw, 88px); }
+.moment > h2 { grid-row: 1 / span 3; }
+.moment > p { grid-column: 2; }
+@media (max-width: 860px) { .moment { grid-template-columns: minmax(0, 1fr); } .moment > p { grid-column: 1; } .moment > h2 { grid-row: auto; } }
+.care a { color: inherit; }
+.choices + .care, .choices + p { margin-top: 32px; }
+nav a { white-space: nowrap; }
+@media (max-width: 600px) { nav { flex-wrap: wrap; gap: 0 20px !important; } }

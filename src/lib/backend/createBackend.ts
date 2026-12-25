@@ -1,4 +1,5 @@
 import type { Session, SupabaseClient } from '@supabase/supabase-js'
+import { createHelpers } from './helpers'
 import { createPhotoSharing, PHOTO_BUCKET } from './photos'
 import type { PhotoStore } from './photoStore'
 import { createQueue, type QueuedScan } from './queue'
@@ -281,13 +282,15 @@ export function createBackend(deps: BackendDeps) {
   }
 
   /** One plain request, so supabase-js is not downloaded for people who are signed out. */
-  async function callSignedOut(name: string, args: object): Promise<Result<unknown>> {
+  const callSignedOut = (name: string, args: object) => post(`rest/v1/rpc/${name}`, args)
+
+  async function post(path: string, args?: object): Promise<Result<unknown>> {
     if (!deps.isOnline()) return fail('offline')
     try {
-      const response = await timedFetch(`${url}/rest/v1/rpc/${name}`, {
-        method: 'POST',
+      const response = await timedFetch(`${url}/${path}`, {
+        method: args ? 'POST' : 'GET',
         headers: { apikey: anonKey, 'Content-Type': 'application/json' },
-        body: JSON.stringify(args),
+        body: args && JSON.stringify(args),
       })
       const body: unknown = await response.json().catch(() => null)
       return response.ok ? ok(body) : toFailure((body as ApiError | null) ?? {}, response.status)
@@ -600,5 +603,6 @@ export function createBackend(deps: BackendDeps) {
     speciesNear,
     isAdmin,
     admin,
+    helpers: createHelpers({ isConfigured, store, rpc: callSignedOut, fn: (name, body?) => post(`functions/v1/${name}`, body) }),
   }
 }

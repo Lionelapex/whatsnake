@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { APP_NAME, FREE_CHECKS, STILL_LEARNING } from '../config'
 import type { AppState } from '../App'
 import { getLabels, NoModelError } from '../lib/classifier'
+import { isConfigured } from '../lib/backend'
 import { go } from '../router'
 import { Icon, Page } from '../ui'
 import { LearnLink } from './Learn'
@@ -46,6 +47,7 @@ export function Home({ app }: { app: AppState }) {
               : 'Sign in, free, to keep checking photos.'}
         </p>
         {!noModel && STILL_LEARNING && <p className="notice"><strong>Test version.</strong> {APP_NAME} is still learning and can be wrong, even about dangerous snakes. Never use it to decide if a snake is safe.</p>}
+        {isConfigured && <a className="btn outline" href="#/photos"><Icon name="eye" />Photos from the app</a>}
         <LearnLink />
       </div>
     </Page>

@@ -1,10 +1,12 @@
 # WhatSnake
 
-WhatSnake is a free, open source web app for Africa. You take a photo of a snake, and it suggests which snake it most likely is, with percentages, look-alikes and what to do next. It is made for phones, and you can add it to your home screen like any other app.
+WhatSnake is a free, open source web app for Africa. You take a photo of a snake, and it suggests which snake it most likely is, with percentages, look-alikes and what to do next. It helps people stay calm, step back and call somebody who can remove the snake.
 
-**Open the app: <https://lionelapex.github.io/whatsnake/>**
+**Visit the website: <https://lionelapex.github.io/whatsnake/about/>**
 
-**About the project, and the model to download: <https://lionelapex.github.io/whatsnake/about/>**
+Start there. You can read why it was built and how it learns, download the model, and open the app from every page.
+
+It is a progressive web app (PWA), so it works in the browser of any modern phone. You can also install it: open the app, then choose **Add to Home Screen** on an iPhone, or **Install app** in the browser menu on Android. After the first photo check, it also works without signal.
 
 > [!WARNING]
 > **This is a test version and it is often wrong.** It only makes a guess from a photo. Never use it to decide that a snake is safe, or how to treat a bite. Keep at least 5 metres away from every snake.
@@ -330,6 +332,7 @@ You do not need to know these to use or run the app.
 - [ml/README.md](ml/README.md): how to train it yourself.
 - [docs/SOURCES.md](docs/SOURCES.md): where the snake and safety facts come from, and what nobody has checked yet.
 - [docs/CONTRACT.md](docs/CONTRACT.md): the safety rules and the format of the data files.
+- [docs/SNAKE-PEOPLE.md](docs/SNAKE-PEOPLE.md): how snake removers, experts and helpers sign up, and how the owner approves them.
 - [docs/SETUP-SUPABASE.md](docs/SETUP-SUPABASE.md): how to connect photo storage, sign-in and the admin page. This is optional.
 - [docs/GITHUB-RULES.md](docs/GITHUB-RULES.md): how the owner protects the app on GitHub.
 

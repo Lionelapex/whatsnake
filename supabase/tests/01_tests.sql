@@ -63,8 +63,8 @@ select t.is((select char_length(display_name) from public.profiles where id::tex
 select t.is((select display_name from public.profiles where id::text like '%dd'), null::text, 'sign-up works without a name');
 select t.ok(not exists (select 1 from public.profiles where is_admin), 'nobody is admin by default, whatever the sign-up data says');
 select t.ok(not exists (select 1 from information_schema.columns where table_schema = 'public'
-  and (table_name, column_name) not in (('photo_contributions', 'lat'), ('photo_contributions', 'lon'))
-  and column_name ~ 'email|image|^lat|^lon|location|address'), 'no column for email or address; a place only on shared photos');
+  and (table_name, column_name) not in (('photo_contributions', 'lat'), ('photo_contributions', 'lon'), ('helpers', 'lat'), ('helpers', 'lon'))
+  and column_name ~ 'email|image|^lat|^lon|location|address'), 'no column for email or address; a place only on shared photos and sign-ups of snake people');
 
 -- The documented first-admin statement (docs/SETUP-SUPABASE.md).
 set role migrator;
@@ -568,13 +568,85 @@ select t.is((select count(*) from auth.users) || ' ' || (select count(*) from pu
   (select count(*) from private.rate_limits where bucket like '%aa/%'), '5 5 0 0 0', 'delete_my_account removes login, profile, scans and counters');
 select t.is((select count(*) from public.scans), 5::bigint, 'everyone else''s scans are still there');
 
+-- ---- snake removers and experts ------------------------------------------------------------------
+truncate private.rate_limits;
+create function t.join_as(k text, removes boolean, names boolean, phone text default '+27821234567') returns text language sql as $$
+  select public.register_helper(repeat(k, 64), 'Test ' || k, phone, 'ZA', 'Durban', null, removes, names, false, 'free', k = 'a', case when k = 'a' then 'https://facebook.com/test' end, null, -29.858, 31.021, 'phone', 'h1') $$;
+grant usage on schema t to service_role;
+insert into public.photo_contributions (id, anon_device_id, storage_path, upload_expires_at, results, source, model_version, consent_version, consented_at, lat, lon, place_from)
+  select ('eeeeeeee-0000-4000-8000-00000000000' || n)::uuid, gen_random_uuid(), 'eeeeffff-0000-4000-8000-00000000000' || n || '.jpg', now(),
+         '[{"id":"10","p":0.9}]', 'camera', 'v1', case when n = 3 then '2026-12-24' else '2026-12-25' end, now(), -29.86, 31.02, 'phone' from generate_series(1, 3) n;
+insert into storage.objects (bucket_id, name, metadata)
+  select 'photo-contributions', 'eeeeffff-0000-4000-8000-00000000000' || n || '.jpg', '{"size":1}'::jsonb from generate_series(1, 3) n;
+select t.visitor();
+select t.is(t.join_as('a', true, true), 'waiting', 'helpers: a sign-up waits for approval');
+select t.is(t.join_as('b', false, true), 'waiting', 'helpers: an expert who does not remove snakes can sign up');
+select t.join_as('c', false, true);
+select t.is((select count(*) from public.snake_removers()), 0::bigint, 'helpers: nobody is listed before approval');
+select t.throws($$select public.name_photo(repeat('a', 64), 'eeeeffff-0000-4000-8000-000000000001', '10')$$, '42501', 'helpers: no photo work before approval');
+select t.throws($$select public.photos_to_name(repeat('a', 64))$$, '42501', 'helpers: the photo list is only for the server function');
+select t.throws($$select t.join_as('d', false, false)$$, '23514', 'helpers: must do at least one of the two');
+select t.throws($$select t.join_as('d', true, false, '0821234567')$$, '23514', 'helpers: a number needs its country code');
+select t.throws($$select public.my_helper('short')$$, '22023', 'helpers: a bad key is refused');
+select t.is(public.my_helper(repeat('d', 64)), null, 'helpers: an unknown key finds nothing');
+select t.throws($$select * from public.helpers$$, '42501', 'helpers: the table itself is closed');
+reset role;
+update public.helpers set status = 'approved';
+select t.visitor();
+select t.is((select string_agg(name || ' ' || phone || ' ' || lat || ' ' || lon, ',') from public.snake_removers()), 'Test a +27821234567 -29.9 31.0', 'helpers: only approved removers are listed, with a rough place');
+reset role;
+set role service_role;
+select t.is((public.photos_to_name(repeat('b', 64)) -> 'photos' -> 0 ->> 'lat')::numeric, -30::numeric, 'helpers: experts only see a very rough place');
+select t.ok(position('eeeeeeee' in public.photos_to_name(repeat('b', 64))::text) = 0, 'helpers: the secret id of a photo is not given out');
+select t.is(public.photos_to_show(), '{"named": [], "waiting": []}'::jsonb, 'show: nothing before an expert has looked');
+select t.throws($$select public.photos_to_name(repeat('d', 64))$$, '42501', 'helpers: no photos for an unknown key');
+reset role;
+select t.visitor();
+select t.is(public.name_photo(repeat('a', 64), 'eeeeffff-0000-4000-8000-000000000001', '10'), 'saved', 'names: one expert is not enough');
+select t.is(public.name_photo(repeat('a', 64), 'eeeeffff-0000-4000-8000-000000000001', '10'), 'saved', 'names: saying it twice is not enough either');
+reset role;
+select t.is(public.photos_to_show() -> 'waiting', '[{"path": "eeeeffff-0000-4000-8000-000000000001.jpg", "guess": "10"}]'::jsonb, 'show: a photo appears after the first expert');
+select t.visitor();
+select t.throws($$select public.photos_to_show()$$, '42501', 'show: visitors cannot ask the database directly');
+select t.is(public.name_photo(repeat('b', 64), 'eeeeffff-0000-4000-8000-000000000001', '11'), 'saved', 'names: two experts who disagree decide nothing');
+select t.is(public.name_photo(repeat('c', 64), 'eeeeffff-0000-4000-8000-000000000001', '10'), 'agreed', 'names: two against one confirms it');
+select t.is(public.name_photo(repeat('b', 64), 'eeeeffff-0000-4000-8000-000000000001', '10'), 'closed', 'names: a decided photo is closed');
+select public.name_photo(repeat('a', 64), 'eeeeffff-0000-4000-8000-000000000002', 'group:other');
+select t.is(public.name_photo(repeat('b', 64), 'eeeeffff-0000-4000-8000-000000000002', 'group:other'), 'agreed', 'names: both say there is nothing to see');
+select public.name_photo(repeat('a', 64), 'eeeeffff-0000-4000-8000-000000000003', null);
+select t.is(public.name_photo(repeat('b', 64), 'eeeeffff-0000-4000-8000-000000000003', null), 'saved', 'names: two who cannot tell decide nothing');
+select t.is(public.name_photo(repeat('b', 64), 'eeeeffff-0000-4000-8000-000000000003', '10'), 'saved', 'names: (an expert names the photo with older terms)');
+select t.is((select string_agg(name || link || named, ',') from public.people_to_thank()), 'Test ahttps://facebook.com/test2', 'thanks: only people who asked for it');
+reset role;
+select t.is(public.photos_to_show(), '{"named": [{"path": "eeeeffff-0000-4000-8000-000000000001.jpg", "class_id": "10"}], "waiting": []}'::jsonb, 'show: a confirmed photo, and never one sent under older terms');
+select t.is((select string_agg(status || coalesce(confirmed_class_id, ''), ',' order by id) from public.photo_contributions where id::text like 'eeeeeeee%'), 'confirmed10,rejected,pending', 'names: the photos end up right');
+select t.visitor();
+select t.is(t.join_as('a', true, true, '+27829999999'), 'waiting', 'helpers: a changed number must be approved again');
+select t.is((select count(*) from public.snake_removers()), 0::bigint, 'helpers: and is not listed until then');
+reset role;
+update public.helpers set status = 'refused' where name = 'Test a';
+select t.visitor();
+select t.is(t.join_as('a', true, true), 'refused', 'helpers: refused stays refused');
+select t.throws($$select public.owner_sign_ups(repeat('c', 64))$$, '42501', 'owner: an approved expert is not the owner');
+select t.throws($$select public.owner_decide(repeat('c', 64), gen_random_uuid(), true)$$, '42501', 'owner: and cannot approve anyone');
+reset role;
+update public.helpers set is_owner = true where name = 'Test c';
+select t.visitor();
+select t.is((select string_agg(e ->> 'name', ',' order by e ->> 'name') from jsonb_array_elements(public.owner_sign_ups(repeat('c', 64))) e), 'Test a,Test b', 'owner: sees who signed up');
+select t.is(public.owner_decide(repeat('c', 64), (select (e ->> 'id')::uuid from jsonb_array_elements(public.owner_sign_ups(repeat('c', 64))) e where e ->> 'name' = 'Test a'), true), true, 'owner: can approve');
+select t.is((select count(*) from public.snake_removers()), 1::bigint, 'owner: and then the remover is listed');
+select t.is(t.join_as('c', false, true), 'approved', 'owner: own changes need no approval');
+select t.is(public.name_photo(repeat('c', 64), 'eeeeffff-0000-4000-8000-000000000003', 'group:private'), 'agreed', 'names: one expert can take away a photo of a person');
+select t.is(public.delete_helper(repeat('b', 64)), true, 'helpers: anyone can remove their own sign-up');
+select t.is(public.my_helper(repeat('b', 64)), null, 'helpers: and then it is gone');
+reset role;
 -- ---- catalogue checks: catch mistakes in later migrations too ----------------------------------
 select t.is((select string_agg(c.relname, ',') from pg_class c where c.relnamespace in ('public'::regnamespace, 'private'::regnamespace)
   and c.relkind in ('r', 'p') and not c.relrowsecurity), null, 'row level security is on for every table');
 select t.is((select string_agg(p.proname, ',') from pg_proc p where p.pronamespace in ('public'::regnamespace, 'private'::regnamespace)
   and not coalesce(p.proconfig @> array['search_path=""'], false)), null, 'every function has an empty search_path');
 select t.is((select string_agg(p.proname, ',' order by p.proname) from pg_proc p where p.pronamespace in ('public'::regnamespace, 'private'::regnamespace)
-  and has_function_privilege('anon', p.oid, 'execute')), 'photo_is_withdrawn,photo_upload_allowed,ping,record_scan,set_anon_feedback,species_near,start_photo_upload,withdraw_photos', 'visitors can call these functions and nothing else');
+  and has_function_privilege('anon', p.oid, 'execute')), 'delete_helper,my_helper,name_photo,owner_decide,owner_sign_ups,people_to_thank,photo_is_withdrawn,photo_upload_allowed,ping,record_scan,register_helper,set_anon_feedback,snake_removers,species_near,start_photo_upload,withdraw_photos', 'visitors can call these functions and nothing else');
 select t.is((select string_agg(p.proname, ',' order by p.proname) from pg_proc p where p.pronamespace = 'private'::regnamespace
   and has_function_privilege('authenticated', p.oid, 'execute')), 'photo_admin_can_read', 'signed-in users cannot call private functions, except inside a policy');
 select t.ok(not has_schema_privilege('anon', 'private', 'usage') and not has_schema_privilege('authenticated', 'private', 'usage'), 'the private schema is closed');

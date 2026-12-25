@@ -46,7 +46,9 @@ export const {
   speciesNear,
   isAdmin,
   admin,
+  helpers,
 } = backend
 
 export { FREE_SCANS, countFreeScan, freeScansUsed, scanAllowance, type ScanAllowance } from './scanLimit'
 export type * from './types'
+export type * from './helpers'

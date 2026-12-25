@@ -37,7 +37,9 @@ Below it is called **your app address**.
 4. You should see **Success. No rows returned**.
 5. Open **Storage** in the left menu. There should be a bucket called `photo-contributions`, and it must not say **Public**.
 
-Run it once only. "Already exists" the second time means it was already done; nothing is damaged.
+Then do the same with [`supabase/migrations/20261225000000_helpers.sql`](../supabase/migrations/20261225000000_helpers.sql), which adds sign-ups for snake removers and experts.
+
+Run each file once only. "Already exists" the second time means it was already done; nothing is damaged.
 
 ## 3. Copy the URL and key
 
@@ -184,11 +186,12 @@ To make room, export the photos first and keep the export safe. There is no scri
 |---|---|
 | In our tables | Display name, date joined, last seen; per scan the possible species with percentages, date, camera or upload, and feedback |
 | By Supabase's sign-in | What Google sends: email address, name and profile picture link. Supabase needs it to recognise people |
+| Sign-ups of snake people | What they filled in: name, number, area, place rounded to about 11 km, and, if they want to be thanked, a link and a small picture. See [SNAKE-PEOPLE.md](SNAKE-PEOPLE.md) |
 | Shared photos | The photo, the app's guess, the date, which terms were agreed to and when, and the place rounded to about 1 km if there is one. Linked to the account, or to the phone's random number when signed out |
 | Never | Photos that were not shared, exact locations |
 | Signed-out scans | Linked to a random number made on the phone, never to a name, also not after signing in |
 
-**Places** are only visible to admins. Everybody else can ask which species were confirmed in an area, and gets counts
+**Places** are only visible to admins. Approved experts see a rough area of about 55 km. Everybody else can ask which species were confirmed in an area, and gets counts
 without a position. Sightings are first moved to the middle of a square of up to 28 km, and a species only shows once 3 different
 devices or accounts reported it there.
 

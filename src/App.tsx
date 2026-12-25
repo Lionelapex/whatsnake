@@ -9,6 +9,7 @@ import { addCheck, updateCheck } from './lib/history'
 import { askForPlace, phonePlace, placeInJpeg, type Place } from './lib/place'
 import { go, useRoute } from './router'
 import { Camera } from './screens/Camera'
+import { Contact } from './screens/Contact'
 import { Help } from './screens/Help'
 import { Learn } from './screens/Learn'
 import { Home } from './screens/Home'
@@ -21,6 +22,11 @@ import { Snakes, SpeciesPage } from './screens/Snakes'
 
 const Map = lazy(() => import('./screens/Map'))
 const Admin = lazy(() => import('./screens/Admin'))
+const Join = lazy(() => import('./screens/Join'))
+const Photos = lazy(() => import('./screens/Photos'))
+const Thanks = lazy(() => import('./screens/Thanks'))
+const Owner = lazy(() => import('./screens/Owner'))
+const NamePhotos = lazy(() => import('./screens/NamePhotos'))
 
 type Source = 'camera' | 'upload'
 export interface AppState {
@@ -168,7 +174,7 @@ export function App() {
     [photo, lastPhoto, signedIn, isAdmin, checksLeft, review, check],
   )
 
-  const open = ['help', 'snakes', 'map', 'terms', 'learn'].includes(page)
+  const open = ['help', 'snakes', 'map', 'terms', 'learn', 'join', 'name', 'photos', 'thanks', 'contact', 'owner'].includes(page)
   if (!agreed && !open) return <Welcome onAgree={() => { agree(); setAgreed(true); askForPlace() }} />
 
   const screen = () => {
@@ -182,6 +188,12 @@ export function App() {
       case 'me': return <Me app={app} />
       case 'learn': return <Learn />
       case 'terms': return <Terms />
+      case 'join': return <Suspense fallback={null}><Join arg={arg} /></Suspense>
+      case 'name': return <Suspense fallback={null}><NamePhotos /></Suspense>
+      case 'photos': return <Suspense fallback={null}><Photos /></Suspense>
+      case 'thanks': return <Suspense fallback={null}><Thanks /></Suspense>
+      case 'owner': return <Suspense fallback={null}><Owner /></Suspense>
+      case 'contact': return <Contact />
       case 'signin': return <SignIn limit={arg === 'limit'} />
       case 'admin': return <Suspense fallback={null}><Admin allowed={isAdmin} /></Suspense>
       default: return <Home app={app} />

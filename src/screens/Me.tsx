@@ -71,6 +71,16 @@ export function Me({ app }: { app: AppState }) {
           </section>
         )}
 
+        {backend.isConfigured && (
+          <section className="stack">
+            <h2>Join in</h2>
+            <p>Snake removers can add their number for free. Experts can help name photos. Everyone who helps can be thanked by name.</p>
+            <a className="btn outline" href="#/join">{backend.helpers.helperKey() ? 'See my sign-up' : 'Sign up'}</a>
+            <a className="link" href="#/photos">See photos from the app</a>
+            <a className="link" href="#/thanks">People who help</a>
+          </section>
+        )}
+
         {app.canSignIn && <section className="stack">
           <h2>Account</h2>
           {!app.signedIn && <a className="btn dark" href="#/signin">Sign in</a>}
@@ -98,6 +108,7 @@ export function Me({ app }: { app: AppState }) {
           <p>Never use it to decide that a snake is safe to touch, or how to treat a bite.</p>
           <p className="small">Built with photos shared by iNaturalist observers. Free and open source.{REPO_URL && <> <a href={REPO_URL}>See the source code</a></>}</p>
           <p>Developed by <a href="https://github.com/Lionelapex">Lionel</a>. <a href="about/story/">Why I built it</a></p>
+          <a className="link" href="#/contact">Get in touch</a>
         </section>
       </div>
     </Page>

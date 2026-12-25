@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Why I built WhatSnake</title>
-<meta name="description" content="I grew up in Zimbabwe, and I could not find a free AI model that knows Africa's snakes. This is why I am building one.">
+<meta name="description" content="I was born and raised in Africa, and I grew up terrified of snakes. This is why I am building a free app that helps people stay calm.">
 <meta name="author" content="Lionel">
 <meta name="theme-color" content="#1f5140">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Why I built WhatSnake">
-<meta property="og:description" content="I grew up in Zimbabwe, and I could not find a free AI model that knows Africa's snakes. This is why I am building one.">
+<meta property="og:description" content="I was born and raised in Africa, and I grew up terrified of snakes. This is why I am building a free app that helps people stay calm.">
 <meta property="og:url" content="https://lionelapex.github.io/whatsnake/about/story/">
 <meta property="og:image" content="https://lionelapex.github.io/whatsnake/about/share.png">
 <meta property="og:image:width" content="1200">
@@ -25,13 +25,13 @@
 <header class="hero sub">
   <div class="wrap bar">
     <a class="brand" href="../"><img src="../../icons/icon.svg" alt="" width="40" height="40">WhatSnake</a>
-    <nav aria-label="Pages"><a href="../story/" aria-current="page">Why I built it</a><a href="../learning/">How it learns</a><a href="../plans/">Plans</a><a href="../take-part/">Take part</a><a class="gh" href="https://github.com/Lionelapex/whatsnake">GitHub</a></nav>
+    <nav aria-label="Pages"><a href="../story/" aria-current="page">Why I built it</a><a href="../learning/">How it learns</a><a href="../plans/">Plans</a><a href="../take-part/">Take part</a><a href="../contact/">Contact</a><a class="gh" href="https://github.com/Lionelapex/whatsnake">GitHub</a></nav>
   </div>
   <div class="wrap map-grid">
     <div class="intro">
       <h1>Why I built WhatSnake</h1>
-      <p>I grew up in Zimbabwe. When I looked for a free AI model that could recognise Africa's snakes, I could not find one. So I started building it myself.</p>
-      <p>The map shows why it is hard. Half of all the snake sightings I could find for Africa come from one country: South Africa.</p>
+      <p>I was born and raised in Africa, and I grew up terrified of snakes.</p>
+      <p>Fear makes people run, or reach for something to kill the snake with. I want people to have a third choice: step back, find out what it could be, and call someone who knows what to do.</p>
     </div>
     <figure class="map">
       <svg viewBox="-480 -960 1960 1880" role="img" aria-label="Map of Africa. South Africa has about 56,000 reported snake sightings, half of the total. Most other countries have far fewer.">
@@ -100,11 +100,18 @@
 </header>
 
 <main id="main">
-  <section class="wrap read">
+  <section class="wrap read moment">
+    <h2>The snake in my friend's house</h2>
+    <p>One day there was a snake inside a friend's house. People were terrified, and they wanted to kill it. I did not know what it was either.</p>
+    <p>It was a brown house snake. It has no venom, and it lives on mice and rats. Nobody in that house knew that, and there was no quick way to find out.</p>
+    <p>That is the moment this app is for. Stay calm and take a good few steps back, at least 5 metres. Zoom in and take a photo. See what it most likely is, and call a snake remover from the app.</p>
+  </section>
+
+  <section class="how"><div class="wrap read">
     <h2>A model can only learn what it is shown</h2>
-    <p>AI models learn from photos that people share. In South Africa, many people photograph snakes and put them online. In most of Africa, very few do. All of Zimbabwe has 1,741 reported sightings. Burundi has 47.</p>
-    <p>So a model trained on whatever is easy to find knows some snakes very well and has hardly met others. You can see it in my own test scores. In southern Africa the right snake comes first 71% of the time. In East and West Africa it is under half.</p>
-    <p>That gap is what I want to close.</p>
+    <p>AI models learn from photos that people share. In South Africa, many people photograph snakes and put them online. In most of Africa, very few do. So half of all the sightings I could find come from that one country, as the map shows. All of Nigeria has 562. Burundi has 47.</p>
+    <p>A model trained on whatever is easy to find knows some snakes very well and has hardly met others. You can see it in my own test scores. In southern Africa the right snake comes first 71% of the time. In East and West Africa it is under half.</p>
+    <p>When I looked for a free AI model that knows all of Africa's snakes, I could not find one. So I am building it, for the whole continent.</p>
     <details><summary>See the number for every country</summary><ul class="counts">
 <!-- BUILD TABLE -->
 <li><span>South Africa</span><b>55,835</b></li>
@@ -164,9 +171,9 @@
 <li><span>São Tomé and Príncipe</span><b>4</b></li>
 <!-- END TABLE -->
     </ul><p class="small">Sightings shared on iNaturalist, counted in December 2026. More sightings mean more people with cameras. They do not mean more snakes.</p></details>
-  </section>
+  </div></section>
 
-  <section class="how">
+  <section class="plain">
     <div class="wrap">
       <h2>What I decided, and why</h2>
       <dl class="choices">
@@ -179,14 +186,14 @@
     </div>
   </section>
 
-  <section class="wrap maker">
+  <section class="how"><div class="wrap maker">
     <div>
       <h2>Who is behind it</h2>
       <p>My name is Lionel. I am a single developer, and this is a passion project. I build the app and train the model on my own time.</p>
       <p>The app does not replace a snake expert or a hospital, so it points people to both. If you know snakes, I would like your help to check it.</p>
       <div class="actions"><a class="btn yellow" href="https://github.com/Lionelapex">See my GitHub profile</a><a class="btn clear" href="../take-part/">Take part</a></div>
     </div>
-  </section>
+  </div></section>
 </main>
 
 <footer>
@@ -194,7 +201,7 @@
     <p class="bite"><strong>Has someone been bitten?</strong> Get to a hospital with an emergency unit now. <a href="../../#/help">Open bite help</a></p>
     <div class="foot-row">
       <p class="dev">Developed by <a href="https://github.com/Lionelapex">Lionel</a></p>
-      <p class="foot-links"><a href="../../">Open the app</a><a href="../story/">Why I built it</a><a href="../learning/">How it learns</a><a href="../plans/">Plans</a><a href="../take-part/">Take part</a><a href="https://github.com/Lionelapex/whatsnake">GitHub</a></p>
+      <p class="foot-links"><a href="../../">Open the app</a><a href="../story/">Why I built it</a><a href="../learning/">How it learns</a><a href="../plans/">Plans</a><a href="../take-part/">Take part</a><a href="../contact/">Contact</a><a href="../../#/thanks">Thank you</a><a href="https://github.com/Lionelapex/whatsnake">GitHub</a></p>
     </div>
   </div>
 </footer>

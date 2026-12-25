@@ -7,3 +7,6 @@ export const FREE_CHECKS = 3
 export const SIGN_IN_ON = import.meta.env.VITE_GOOGLE_SIGN_IN === 'on'
 /** Set VITE_REPO_URL at build time to show the "source code" link. */
 export const REPO_URL: string = import.meta.env.VITE_REPO_URL ?? ''
+
+/** How people reach the developer. `phone` needs the country code, such as +27821234567. Null hides the call and WhatsApp buttons. */
+export const CONTACT: { email: string; phone: string | null } = { email: 'lionelapex@gmail.com', phone: null }

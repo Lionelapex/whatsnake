@@ -3,6 +3,8 @@ import safetyJson from '../../data/safety.json'
 import { COUNTRIES, guessCountry } from '../lib/countries'
 import { Icon, Page } from '../ui'
 import { LearnLink } from './Learn'
+import { Removers } from './Removers'
+import { isConfigured } from '../lib/backend'
 
 interface Contact { name: string; phone: string | null; url?: string | null; country: string; kind: 'poison' | 'ambulance' | 'remover'; note?: string | null; source: string; checked: string }
 const safety = safetyJson as unknown as {
@@ -69,8 +71,10 @@ export function Help({ section }: { section?: string }) {
         <section><h2>Venom in the eyes</h2><List items={safety.spitInEyes} ordered /></section>
         <section ref={remover}><h2>There is a snake, nobody is bitten</h2><List items={safety.seenSnake} ordered /></section>
         <section className="stack"><h2>Find a snake remover</h2>
+          <Removers country={country} />
           {removers.map((c) => <ContactLine key={c.name + c.phone} c={c} />)}
           {country && !removers.length && <p>We have no checked remover number for this country yet. Ask in a local snake group.</p>}
+          {isConfigured && <a className="link" href="#/join">Do you remove snakes? Add your number for free</a>}
         </section>
         <section className="stack"><h2>Before it happens</h2><p>A first aid course teaches you what to do if someone is bitten.</p><LearnLink /></section>
         <details><summary>Where this advice comes from</summary>

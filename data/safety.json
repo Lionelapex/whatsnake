@@ -65,6 +65,15 @@
    "url": "https://www.africansnakebiteinstitute.com/snake-removals/"
   },
   {
+   "kind": "remover",
+   "country": "ZA",
+   "checked": "2026-12-25",
+   "name": "City of Cape Town, snake removal",
+   "phone": "+27825325033",
+   "note": "Cape Town only. The contact on the City website. If it is not answered, call 021 945 4701.",
+   "source": "https://www.capetown.gov.za/explore-and-enjoy/visitor-safety/general-safety-awareness/care-with-snakes-and-scorpions/"
+  },
+  {
    "kind": "ambulance",
    "country": "NA",
    "name": "Emergency from a cellphone",
@@ -99,6 +108,24 @@
    "note": "Ask for an ambulance.",
    "source": "https://gov.uk/foreign-travel-advice/botswana/health",
    "checked": "2026-12-24"
+  },
+  {
+   "kind": "remover",
+   "country": "BW",
+   "checked": "2026-12-25",
+   "name": "Botswana Defence Force, snake handlers",
+   "phone": "+2673662060",
+   "note": "Gaborone and close by, 24 hours a day.",
+   "source": "https://www.gov.bw/public-safety/snake-capture-services"
+  },
+  {
+   "kind": "remover",
+   "country": "BW",
+   "checked": "2026-12-25",
+   "name": "Botswana Defence Force, snake handlers (cellphone)",
+   "phone": "+26775669120",
+   "note": "Gaborone and close by, 24 hours a day.",
+   "source": "https://www.gov.bw/public-safety/snake-capture-services"
   },
   {
    "kind": "ambulance",
@@ -351,6 +378,15 @@
    "note": "Ask for an ambulance. Going straight to the nearest hospital may be faster.",
    "source": "https://www.gov.uk/foreign-travel-advice/malawi/health",
    "checked": "2026-12-24"
+  },
+  {
+   "kind": "remover",
+   "country": "MW",
+   "checked": "2026-12-25",
+   "name": "Lilongwe Wildlife Trust, wildlife rescue hotline",
+   "phone": "+265884488999",
+   "note": "Call or WhatsApp. This is a line for all wildlife, so ask if they can help with a snake.",
+   "source": "https://lilongwewildlife.org/about/contact-us"
   },
   {
    "kind": "ambulance",

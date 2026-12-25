@@ -5,7 +5,7 @@ export interface Agreement {
 }
 
 /** Change this whenever the meaning of the terms changes. Everyone is then asked again. */
-export const TERMS_VERSION = '2026-12-24'
+export const TERMS_VERSION = '2026-12-25'
 const KEY = 'agreement.v1'
 let memory: Agreement | null = null // used when the browser blocks storage
 
