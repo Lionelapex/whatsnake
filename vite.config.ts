@@ -28,9 +28,11 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // The project page is a page of its own. The app must not answer for it.
+        navigateFallbackDenylist: [/\/about(\/|$)/],
         globPatterns: ['**/*.{js,mjs,css,html,woff2,svg,png,json}'],
         // Large files are fetched on first use, then kept for offline use.
-        globIgnores: ['**/species/**', '**/*.onnx', '**/*.wasm'],
+        globIgnores: ['about/**', '**/species/**', '**/*.onnx', '**/*.wasm'],
         maximumFileSizeToCacheInBytes: 5_000_000,
         runtimeCaching: [
           {

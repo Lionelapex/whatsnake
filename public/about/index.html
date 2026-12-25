@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatSnake: a free AI model for Africa's snakes</title>
+<meta name="description" content="A free app and an open vision model that learns to recognise 199 African snakes from a photo. It runs on your phone, even without signal.">
+<meta name="theme-color" content="#1f5140">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WhatSnake: a free AI model for Africa's snakes">
+<meta property="og:description" content="Take a photo, see the most likely snake, and get a red warning if it could be dangerous. Free, open, and works without signal.">
+<meta property="og:url" content="https://lionelapex.github.io/whatsnake/about/">
+<meta property="og:image" content="https://lionelapex.github.io/whatsnake/about/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lionelapex.github.io/whatsnake/about/">
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="about.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="hero">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="../icons/icon.svg" alt="" width="40" height="40">WhatSnake</a>
+    <nav aria-label="Page"><a href="#model">The model</a><a href="https://github.com/Lionelapex/whatsnake">GitHub</a></nav>
+  </div>
+  <div class="wrap hero-grid">
+    <div class="intro">
+      <h1>What snake is that?</h1>
+      <p>WhatSnake is a free app with its own AI model, trained to recognise Africa's snakes from a photo. It runs on your phone, even without signal.</p>
+      <div class="actions">
+        <a class="btn yellow" href="../">Open the app</a>
+        <a class="btn clear" href="#model">Download the model</a>
+      </div>
+    </div>
+
+    <section class="demo" aria-label="How the model reads a photo">
+      <div class="stage">
+        <canvas aria-hidden="true"></canvas>
+        <p class="step" aria-hidden="true"></p>
+        <dl class="guesses"></dl>
+      </div>
+      <p class="verdict" aria-live="off"></p>
+      <div class="picker">
+        <div class="thumbs" role="group" aria-label="Choose a photo"></div>
+        <button type="button" class="pause">Pause</button>
+      </div>
+      <p class="note">Real results from the model. It never saw these photos in training. The dots are drawn larger than the model sees them.</p>
+    </section>
+  </div>
+</header>
+
+<main id="main">
+  <section class="why wrap">
+    <h2>I could not find a free model that knows Africa's snakes. So I am building one.</h2>
+    <div class="prose">
+      <p>When a snake turns up in the yard, people need two answers fast: what could it be, and could it be dangerous? Without them, people get too close, or kill a snake that would have done no harm.</p>
+      <p>The goal is simple. Anyone in Africa with a phone should be able to get those answers for free, even where there is no signal.</p>
+      <p>So everything is open. The app is free, the code is public, and you can download the model and train it further yourself.</p>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="wrap how-grid">
+      <figure class="phone">
+        <video src="app.mp4" poster="app-poster.webp" width="540" height="1080" muted loop playsinline preload="none" aria-label="Screen recording: a photo of a black mamba is checked, and the app shows a red warning"></video>
+        <button type="button" class="vid" hidden>Play the video</button>
+      </figure>
+      <div>
+        <h2>From photo to answer, on the phone itself</h2>
+        <ol class="steps">
+          <li><strong>Take or upload a photo.</strong> Stay at least 5 metres back, and zoom in instead of moving closer.</li>
+          <li><strong>The model compares it.</strong> It knows 199 African snakes, and groups such as lizards, frogs and spiders. Your phone does the work, so it needs no signal after the first use.</li>
+          <li><strong>Danger comes first.</strong> The app adds up the chances of every dangerous snake. If they reach 5%, you see the red warning, even when a harmless snake is ahead.</li>
+          <li><strong>You compare.</strong> See the other options, look at pictures, and find a snake remover or bite help.</li>
+        </ol>
+        <p class="care">The app can be wrong. A result without a warning never means that a snake is safe. Never touch or catch it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="scores wrap">
+    <h2>It gets better with every round of training</h2>
+    <p class="lead">How often the right snake comes first, on the same 9,219 test photos each time.</p>
+    <div class="rounds" role="img" aria-label="Round 1: 62 percent. Round 2: 66 percent. Round 3, now: 68 percent. Target: 75 percent."></div>
+    <div class="facts">
+      <p><strong>83%</strong> of the time, the right snake is in the top three. The target is 90%.</p>
+      <p><strong>13%</strong> of dangerous snakes still get a first answer that is not dangerous. The target is 5% or less. The red warning catches most of these: 16 of 2,288 dangerous snakes got no warning.</p>
+      <p><strong>Still weak</strong> on rare snakes, and in East and West Africa, where there are fewer photos to learn from.</p>
+    </div>
+    <p><a href="https://github.com/Lionelapex/whatsnake/blob/main/ml/REPORT.md">Read the full test report</a></p>
+  </section>
+
+  <section class="model" id="model">
+    <div class="wrap">
+      <h2>Take the model and build with it</h2>
+      <p class="lead">It is a computer vision model: it looks at a photo and gives a percentage to each of 217 kinds. It started from an open model that already knew about 10,000 animals and plants. Then it was fine-tuned on about 55,000 photos.</p>
+      <ul class="files">
+        <li><div><strong>The model</strong><span>Round 3, 25 December 2026. Runs in a browser, on a phone or in Python.</span></div><a class="btn yellow" href="../model/model.onnx" download="whatsnake-round-3.onnx">Download ONNX, 35 MB</a></li>
+        <li><div><strong>Names and settings</strong><span>The 217 names, how to prepare a photo, and the warning rule. You need this with the model.</span></div><a class="btn clear" href="../model/labels.json" download="whatsnake-labels.json">Download JSON, 74 KB</a></li>
+        <li class="weights" hidden><div><strong>Training weights</strong><span>PyTorch weights, to carry on training from round 3.</span></div><a class="btn clear" href="#">Download PyTorch</a></li>
+        <li><div><strong>Training photos and scripts</strong><span>The list of photos with their sources, and every step to train it yourself.</span></div><a class="btn clear" href="https://github.com/Lionelapex/whatsnake/tree/main/ml">See them on GitHub</a></li>
+      </ul>
+      <h3>Try it in Python</h3>
+      <div class="code"><button type="button" class="copy">Copy</button>
+<pre tabindex="0"><code># pip install onnxruntime pillow numpy
+import json, numpy as np, onnxruntime as ort
+from PIL import Image, ImageOps
+
+info = json.load(open("whatsnake-labels.json", encoding="utf-8"))
+size = info["input"]["size"]
+photo = ImageOps.exif_transpose(Image.open("snake.jpg")).convert("RGB")
+photo = ImageOps.fit(photo, (size, size), Image.BILINEAR)
+
+x = np.asarray(photo, np.float32) / 255
+x = (x - info["input"]["mean"]) / info["input"]["std"]
+x = x.transpose(2, 0, 1)[None].astype(np.float32)
+
+model = ort.InferenceSession("whatsnake-round-3.onnx")
+z = model.run(None, {"input": x})[0][0] / info["temperature"]
+p = np.exp(z - z.max()); p /= p.sum()
+
+for i in p.argsort()[::-1][:3]:
+    kind = info["classes"][i]
+    print(kind.get("scientificName") or kind["name"], f"{p[i]:.0%}")</code></pre></div>
+      <p class="terms">The code is open source (MIT). The model is free for non-commercial use (CC BY-NC 4.0).</p>
+    </div>
+  </section>
+
+  <section class="next wrap">
+    <h2>What it needs next</h2>
+    <div class="prose">
+      <p>Photos. Some of Africa's most dangerous snakes have fewer than 40 photos to learn from, and that holds the model back more than anything else.</p>
+      <p>Photos you check in the app are saved to help train the next round. The app explains this before you start, and nobody else is shown your photo or your exact spot. If you work with snakes and have photos, or you want to work on the code, start on GitHub.</p>
+      <div class="actions"><a class="btn yellow" href="../">Open the app</a><a class="btn clear" href="https://github.com/Lionelapex/whatsnake">Go to GitHub</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Has someone been bitten?</strong> Get to a hospital with an emergency unit now. <a href="../#/help">Open bite help</a></p>
+    <p>Photos on this page: <a href="https://www.inaturalist.org/photos/588181714">black mamba</a>, <a href="https://www.inaturalist.org/photos/194981949">puff adder</a> and <a href="https://www.inaturalist.org/photos/651592195">rhombic egg-eater</a>, from iNaturalist (CC0).</p>
+  </div>
+</footer>
+<script src="about.js"></script>
+</body>
+</html>

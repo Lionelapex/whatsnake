@@ -43,6 +43,9 @@ appears to PyTorch as `cuda`, so `--device auto` finds it. Check with
 On Windows, ROCm support in PyTorch for RX 6000 cards is not official. **None of this has been tested on any GPU**: the
 published model was trained on 3 CPU cores.
 
+After you publish a new model, also update the scores, the date and the file names on the project page (`public/about/index.html` and
+the rounds in `public/about/about.js`).
+
 ## How it works
 
 | Step | Script |

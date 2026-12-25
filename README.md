@@ -4,6 +4,8 @@ WhatSnake is a free, open source web app for Africa. You take a photo of a snake
 
 **Open the app: <https://lionelapex.github.io/whatsnake/>**
 
+**About the project, and the model to download: <https://lionelapex.github.io/whatsnake/about/>**
+
 > [!WARNING]
 > **This is a test version and it is often wrong.** It only makes a guess from a photo. Never use it to decide that a snake is safe, or how to treat a bite. Keep at least 5 metres away from every snake.
 >
