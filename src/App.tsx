@@ -19,6 +19,7 @@ import { SignIn } from './screens/SignIn'
 import { Terms, Welcome } from './screens/Sharing'
 import { Snakes, SpeciesPage } from './screens/Snakes'
 
+const Map = lazy(() => import('./screens/Map'))
 const Admin = lazy(() => import('./screens/Admin'))
 
 type Source = 'camera' | 'upload'
@@ -167,7 +168,7 @@ export function App() {
     [photo, lastPhoto, signedIn, isAdmin, checksLeft, review, check],
   )
 
-  const open = ['help', 'snakes', 'terms', 'learn'].includes(page)
+  const open = ['help', 'snakes', 'map', 'terms', 'learn'].includes(page)
   if (!agreed && !open) return <Welcome onAgree={() => { agree(); setAgreed(true); askForPlace() }} />
 
   const screen = () => {
@@ -176,6 +177,7 @@ export function App() {
       case 'review': return <Review app={app} />
       case 'result': return <Result key={arg} app={app} id={arg} />
       case 'snakes': return arg ? <SpeciesPage id={arg} /> : <Snakes />
+      case 'map': return <Suspense fallback={null}><Map id={arg} /></Suspense>
       case 'help': return <Help section={arg} />
       case 'me': return <Me app={app} />
       case 'learn': return <Learn />

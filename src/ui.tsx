@@ -84,7 +84,7 @@ export function BittenLink() {
   return <a className="btn red" href="#/help"><Icon name="phone" />Someone was bitten</a>
 }
 
-export function Nav({ at }: { at: 'identify' | 'snakes' | 'help' | '' }) {
+export function Nav({ at }: { at: 'identify' | 'map' | 'snakes' | 'help' | '' }) {
   const item = (key: string, href: string, icon: keyof typeof PATHS, label: string) => (
     <a href={href} className={`${key} ${at === key ? 'on' : ''}`} aria-current={at === key ? 'page' : undefined}>
       <Icon name={icon} />{label}
@@ -93,6 +93,7 @@ export function Nav({ at }: { at: 'identify' | 'snakes' | 'help' | '' }) {
   return (
     <nav className="nav" aria-label="Main">
       {item('identify', '#/', 'camera', 'Identify')}
+      {item('map', '#/map', 'pin', 'Map')}
       {item('snakes', '#/snakes', 'book', 'Snakes')}
       {item('help', '#/help', 'aid', 'Bite help')}
     </nav>

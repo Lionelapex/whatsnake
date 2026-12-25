@@ -152,6 +152,14 @@ button { cursor: pointer; touch-action: manipulation; }
 .tile-photo { position: relative; aspect-ratio: 4 / 3; margin-bottom: 8px; border-radius: 12px; overflow: hidden; background: var(--line); }
 .tile-photo img, .tile-photo .nophoto { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
 .tile i { font-size: 0.85rem; color: var(--muted); }
+.tile-note { font-size: 0.85rem; }
+.region-map { position: relative; background: var(--mist); }
+.region-map svg { display: block; width: 100%; height: min(100vw, 46dvh); min-height: 240px; }
+.region-map path { fill: var(--veld); stroke: var(--ground); stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; cursor: pointer; }
+.region-map .on { fill: var(--cobra); stroke: var(--ink); stroke-width: 2; }
+.region-map circle { fill: #fff; stroke: var(--ink); stroke-width: 4; vector-effect: non-scaling-stroke; pointer-events: none; }
+.region-map-all { position: absolute; right: 12px; top: calc(12px + env(safe-area-inset-top)); min-height: 44px; padding: 0 16px; border: 0; border-radius: 22px; background: var(--ink); color: #fff; font-weight: 700; }
+details .grid { padding-top: 12px; }
 .credit { font-size: 0.8rem; color: var(--muted); }
 .details { scroll-margin-top: 8px; padding-top: 24px; border-top: 1px solid var(--line); }
 .picker { display: flex; gap: 8px; margin: 0 -24px; padding: 4px 24px; overflow-x: auto; }

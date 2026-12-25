@@ -50,7 +50,8 @@ function fromTiff(d: DataView, base: number): Place | undefined {
   return roughPlace(degrees(1, 2, 'S'), degrees(3, 4, 'W'), 'photo')
 }
 
-const ask = () =>
+/** Where the phone is now. The phone asks the person first, unless they already chose. */
+export const askPlace = () =>
   new Promise<Place | undefined>((done) => {
     if (!navigator.geolocation) return done(undefined)
     navigator.geolocation.getCurrentPosition(
@@ -61,13 +62,13 @@ const ask = () =>
   })
 
 /** Shows the phone's own location question once, right after the person agrees to the terms. */
-export const askForPlace = () => void ask()
+export const askForPlace = () => void askPlace()
 
 /** Where the phone is now, only if already allowed. It never opens a question over a result. */
 export async function phonePlace(): Promise<Place | undefined> {
   try {
     const s = await navigator.permissions.query({ name: 'geolocation' })
-    return s.state === 'granted' ? await ask() : undefined
+    return s.state === 'granted' ? await askPlace() : undefined
   } catch {
     return undefined
   }

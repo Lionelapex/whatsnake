@@ -71,6 +71,13 @@ The source for each number is in `data/safety.json`. Points to confirm:
 - Cape sand snake: iNaturalist now includes the fork-marked and Namib sand snakes.
 - Black spitting cobra: a subspecies of the zebra cobra on iNaturalist. Photos may be labelled as either, so both entries exist.
 
+## Map
+
+- Reports: GBIF.org, downloaded on 25 December 2026 through its search service. Fossils, captive animals and places with an error above 50 km are left out.
+- Reports are not checked one by one. Some are wrong names or escaped pets. Busy areas have many more reports than quiet ones, so the counts do not show how common a snake is.
+- Four snakes have another name in GBIF. Three were placed by hand from the range in `data/species.json`: the Nyanga rinkhals, the dagger-toothed vine snake and Field's horned viper. The speckled sand racer and Boyle's beaked blind snake are not on the map.
+- Outlines: Natural Earth. Western Sahara is drawn as on United Nations maps. Somaliland is part of Somalia here, as in the rest of the app. The map takes no side in border disputes.
+
 ## Groups that are not snakes
 
 Notes in `data/groups.json` are general safety advice. Those with a source:

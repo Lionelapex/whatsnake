@@ -16,6 +16,7 @@ This page follows one photo through the app, from the first tap to the answer. Y
 - [Step 6: The app decides if it must warn you](#step-6-the-app-decides-if-it-must-warn-you)
 - [Step 7: You see the result](#step-7-you-see-the-result)
 - [Step 8: The app remembers the check](#step-8-the-app-remembers-the-check)
+- [The map](#the-map)
 - [What happens without signal](#what-happens-without-signal)
 - [What happens to your photo](#what-happens-to-your-photo)
 - [What it cannot do](#what-it-cannot-do)
@@ -134,6 +135,14 @@ The result shows the best three matches. If a dangerous snake is lower down but 
 Your last 20 checks are kept on your phone, under **My checks**. Tap the person at the top of the start screen to see them. You can remove them there.
 
 *In the code: `src/lib/history.ts` and `src/screens/Me.tsx`.*
+
+## The map
+
+The **Map** page shows which snakes people have reported in a region. Tap **Use my location**, tap the map, or choose a region from the list. Your phone works out the region by itself, so this page does not send your location to anyone. Dangerous snakes come first.
+
+The list is made from about 110,000 reports, mostly from nature lovers and museums. Some regions have very few reports. **A snake that is not listed can still be there.** The map does not change the result of a photo check.
+
+*In the code: `src/screens/Map.tsx`, `src/lib/regions.ts` and `scripts/build-map-data.py`.*
 
 ## What happens without signal
 

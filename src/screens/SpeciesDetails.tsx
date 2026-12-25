@@ -37,7 +37,7 @@ export function DangerTag({ s }: { s: Species }) {
   return <span className={`tag ${s.danger}`}>{DANGER_LABEL[s.danger]}</span>
 }
 
-export function SpeciesTile({ s }: { s: Species }) {
+export function SpeciesTile({ s, note }: { s: Species; note?: string }) {
   const photo = photoOf(s.id)
   return (
     <a className="tile" href={`#/snakes/${s.id}`}>
@@ -47,6 +47,7 @@ export function SpeciesTile({ s }: { s: Species }) {
       </span>
       <strong>{s.commonName}</strong>
       <i>{s.scientificName}</i>
+      {note && <span className="tile-note">{note}</span>}
     </a>
   )
 }

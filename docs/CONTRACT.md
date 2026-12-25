@@ -70,6 +70,15 @@ A list with `id`, `name`, `description`, `danger` and `note` for each group that
 
 One entry for each picture, under the id of the snake, with `file`, `credit`, `license`, `sourceUrl` and `changes` (what was done to the picture). Only CC0 and CC BY pictures are allowed, and the credit is required.
 
+### `data/regions.json`
+
+Made by `scripts/build-map-data.py`. Do not edit it by hand.
+
+- `checked`: the date on which the reports were downloaded.
+- `regions`: one entry for each province or country, with `id`, `name`, `country`, `rings` (the outline) and `snakes` (the number of reports for each snake id, where 0 means known from books only).
+
+Only totals for wide regions are allowed here. Never add the place of a single snake: it can lead collectors to rare snakes. The page must always say that a snake that is not listed can still be there.
+
 ### `public/model/`
 
 - `model.onnx` is the model. It takes a colour photo as numbers and gives one raw score for each class, in the order of `classes` in `labels.json`.

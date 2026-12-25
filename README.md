@@ -286,9 +286,10 @@ Issues are public. Leave out your address, phone number and exact location. Neve
 | Folder or file | What is in it |
 |---|---|
 | `src/` | The app. The pages are in `src/screens/`. The rule for the red warning is in `src/lib/decide.ts` |
-| `data/` | Snake names and facts, first aid steps, emergency numbers and picture credits |
+| `data/` | Snake names and facts, first aid steps, emergency numbers, picture credits and the map |
 | `public/` | The model, the snake pictures and the icons |
 | `tests/` | Tests. There are more next to the code in `src/lib/` |
+| `scripts/` | The script that makes the map data, `data/regions.json` |
 | `ml/` | The scripts that train and test the model. You do not need them to work on the app |
 | `supabase/` | The optional online storage: its tables, access rules and tests |
 | `docs/` | Longer guides |
@@ -341,6 +342,7 @@ You do not need to know these to use or run the app.
 - **Code:** [MIT](LICENSE).
 - **Model (`public/model/model.onnx`):** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), so not for commercial use. Most of the photos it learned from only allow non-commercial use.
 - **Snake pictures:** CC BY 4.0 or CC0 1.0. Each photographer is credited in the app and in [data/reference-photos.json](data/reference-photos.json), with a link to the original.
+- **Map (`data/regions.json`):** counts of snake reports from [GBIF.org](https://www.gbif.org/), 25 December 2026. Most of the reports only allow non-commercial use. The outlines come from [Natural Earth](https://www.naturalearthdata.com/) and are in the public domain.
 - **Training photos and starting model:** iNaturalist, Open Images and the Birder project. The details are in [ml/README.md](ml/README.md#licences).
 
 **Photos in the pictures on this page.** All are cropped, and come from iNaturalist.
