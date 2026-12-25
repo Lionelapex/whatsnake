@@ -259,7 +259,7 @@ dangerous snake got a top answer that is not dangerous more often than in round 
   that do not show a snake.
 - East, central and west Africa are much weaker than southern and north Africa, and their test sets are small.
 - In Madagascar, 7 of 16 dangerous snakes got a top answer that is not a dangerous species. The warning caught 5 of those 7.
-- The five snakes added in round 2 have very few photos. The model got none of 26 photos of them right first, although the warning
+- The five snakes added in round 2 have very few photos. The model got 4 of 26 photos of them right first, although the warning
   showed for all 26. Do not rely on it to name them.
 - Many species have fewer than 20 test photos, so their own numbers are unreliable.
 - "A snake not on our list" is a mixed bag and is often mistaken for a listed species.

@@ -131,7 +131,7 @@ on from round 2, and the result is again a mix: 60% of round 3 and 40% of round 
 phone take about one and a half times as long.
 
 It is weakest in East, Central and West Africa, and on snakes with few photos. Five snakes were added in
-round 2 from very few photos. The app warned about all 26 photos of them, but it did not name any of them correctly.
+round 2 from very few photos. The app warned about all 26 photos of them, but it named only 4 of them correctly.
 
 ## Step 6: Into the app
 
