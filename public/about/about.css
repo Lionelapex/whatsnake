@@ -23,7 +23,7 @@ a { color: var(--veld); text-underline-offset: .18em; }
 .btn.yellow:hover { background: #ffc832; border-color: #ffc832; }
 .btn.clear:hover { background: #17251f14; }
 
-.hero { background: var(--veld); color: #fff; padding-bottom: clamp(48px, 7vw, 88px); }
+.hero { overflow-x: clip; background: var(--veld); color: #fff; padding-bottom: clamp(48px, 7vw, 88px); }
 .hero a:not(.yellow), .hero button { color: #fff; }
 .hero :focus-visible { outline-color: var(--cobra); }
 .hero .btn.clear:hover { background: #ffffff1f; }

@@ -87,7 +87,7 @@ addEventListener('DOMContentLoaded', () => {
       if (!isIntersecting) return
       io.unobserve(el)
       const real = el.textContent, goal = Number(real.replace(/\D/g, '')), from = performance.now(), time = goal < 100 ? 900 : 1800
-      el.style.minWidth = `${el.getBoundingClientRect().width}px`
+      if (el.matches('dd')) el.style.minWidth = `min(100%, ${el.getBoundingClientRect().width}px)`
       requestAnimationFrame(function step(now) {
         const t = Math.min(1, Math.max(0, (now - from) / time))
         el.textContent = t < 1 ? real.replace(/[\d,]+/, Math.round(goal * (1 - (1 - t) ** 3)).toLocaleString('en-US')) : real
