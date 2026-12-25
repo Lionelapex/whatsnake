@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import type { AppState } from '../App'
+import { openCamera, releaseCamera } from '../lib/cameraStream'
 import { go } from '../router'
 import { Icon } from '../ui'
 
@@ -15,29 +16,33 @@ export function Camera({ app }: { app: AppState }) {
   const [caps, setCaps] = useState<Caps>({})
   const [zoom, setZoom] = useState(1)
   const [torch, setTorch] = useState(false)
+  const torchOn = useRef(false)
+  torchOn.current = torch
 
   useEffect(() => {
-    let stream: MediaStream | undefined
     let gone = false
     if (!navigator.mediaDevices?.getUserMedia) {
       setState('blocked')
       return
     }
-    navigator.mediaDevices
-      .getUserMedia({ audio: false, video: { facingMode: { ideal: 'environment' }, width: { ideal: 2560 }, height: { ideal: 1440 } } })
+    openCamera()
       .then(async (s) => {
-        if (gone) return s.getTracks().forEach((t) => t.stop())
-        stream = s
-        track.current = s.getVideoTracks()[0]
-        setCaps((track.current.getCapabilities?.() ?? {}) as Caps)
+        if (gone) return
+        const t = s.getVideoTracks()[0]
+        const can = (t.getCapabilities?.() ?? {}) as Caps
+        track.current = t
+        setCaps(can)
+        // The camera may still have the zoom of the last photo.
+        if (can.zoom) t.applyConstraints({ advanced: [{ zoom: Math.max(can.zoom.min, 1) } as MediaTrackConstraintSet] }).catch(() => {})
         video.current!.srcObject = s
         await video.current!.play().catch(() => {})
-        setState('ready')
+        if (!gone) setState('ready')
       })
       .catch(() => !gone && setState('blocked'))
     return () => {
       gone = true
-      stream?.getTracks().forEach((t) => t.stop())
+      if (torchOn.current) track.current?.applyConstraints({ advanced: [{ torch: false } as MediaTrackConstraintSet] }).catch(() => {})
+      void releaseCamera()
     }
   }, [])
 
