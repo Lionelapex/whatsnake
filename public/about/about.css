@@ -207,3 +207,4 @@ tbody th { font-weight: 600; color: var(--muted); }
 .choices + .care, .choices + p { margin-top: 32px; }
 nav a { white-space: nowrap; }
 @media (max-width: 600px) { nav { flex-wrap: wrap; gap: 0 20px !important; } }
+.choices + .actions { margin-top: 32px; }
