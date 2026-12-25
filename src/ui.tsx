@@ -44,7 +44,7 @@ export function Scales({ p, danger, tall }: { p: number; danger: Danger | 'plain
   return (
     <svg className={`scales ${tall ? 'tall' : ''}`} aria-hidden="true" viewBox={`0 0 ${SCUTES * 12 + 3} 20`} preserveAspectRatio="none">
       {Array.from({ length: SCUTES }, (_, i) => (
-        <path key={i} d={`M${i * 12} 1h9q5 9 0 18h-9q5-9 0-18z`} className={i < filled ? `on ${danger}` : ''} />
+        <path key={i} d={`M${i * 12} 1h9q5 9 0 18h-9q5-9 0-18z`} className={i < filled ? `on ${danger}` : ''} style={i < filled ? { animationDelay: `${i * 25}ms` } : undefined} />
       ))}
     </svg>
   )

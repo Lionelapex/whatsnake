@@ -284,3 +284,12 @@ legend { padding: 0 0 10px; font-weight: 800; font-size: 1.1rem; }
 .face-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .face-row .btn { cursor: pointer; }
 .signup { display: flex; flex-direction: column; gap: 12px; padding: 8px 0 20px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+
+/* Small movements, each of them once. The rule for less motion further up switches all of them off. */
+.hero-snake .bands, .hero-snake .spine { animation: crawl 3.2s cubic-bezier(0.15, 0.6, 0.2, 1); }
+@keyframes crawl { from { stroke-dashoffset: 558; } }
+.scales .on { animation: scute 0.2s ease-out backwards; }
+@keyframes scute { from { fill: var(--line); } }
+.pick-tick { animation: tick 0.18s ease-out; }
+@keyframes tick { from { transform: scale(0.6); opacity: 0; } }
+.btn { transition: transform 0.12s ease-out; }
