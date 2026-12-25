@@ -255,7 +255,7 @@ Run these inside the `whatsnake` folder.
 3. Open the **Actions** tab and allow workflows if GitHub asks.
 4. Choose **Test and publish**, then **Run workflow**. When it is done, the address of your copy is on the **Pages** screen.
 
-Read the licence of the model below first. It does not allow commercial use.
+Read [Credits and licences](#credits-and-licences) first. A public copy must share its code, credit WhatSnake with a link, and use its own name and logo. The model may not be used commercially.
 
 ## What comes next
 
@@ -354,7 +354,7 @@ You do not need to know these to use or run the app.
 
 ## Credits and licences
 
-- **Code:** [MIT](LICENSE).
+- **Code:** [GNU AGPL, version 3](LICENSE), with the additional terms in [NOTICE](NOTICE). You may use, change and share it. If you put your own version online or give it to others, you must share its code under the same licence, credit WhatSnake with a link, and use your own name and logo. Versions from before 25 December 2026 stay under the MIT licence.
 - **Model (`public/model/model.onnx`):** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), so not for commercial use. Most of the photos it learned from only allow non-commercial use.
 - **Snake pictures:** CC BY 4.0 or CC0 1.0. Each photographer is credited in the app and in [data/reference-photos.json](data/reference-photos.json), with a link to the original.
 - **Map (`data/regions.json`):** counts of snake reports from [GBIF.org](https://www.gbif.org/), 25 December 2026. Most of the reports only allow non-commercial use. The outlines come from [Natural Earth](https://www.naturalearthdata.com/) and are in the public domain.

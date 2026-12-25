@@ -1,0 +1,48 @@
+WhatSnake
+Copyright (C) 2026 Lionel (https://github.com/Lionelapex) and the WhatSnake contributors
+https://github.com/Lionelapex/whatsnake
+
+The code is free software under the GNU Affero General Public License, version 3 only. The full text is in LICENSE.
+It comes without any warranty.
+
+ADDITIONAL TERMS, under section 7 of that licence
+
+1. Credit. Keep this notice. An app or website made from this code must show, where its users can find it, that it is
+   based on WhatSnake by Lionel, with a link to https://github.com/Lionelapex/whatsnake. (Section 7b)
+2. Origin. Say clearly that your version was changed, and do not present it as the original WhatSnake. (Section 7c)
+3. Name and logo. This licence gives no right to use the name WhatSnake or its logo as the name or logo of another app,
+   except to say what your version is based on. (Section 7e)
+
+NOT COVERED BY THAT LICENCE
+
+The trained model (public/model/) is under CC BY-NC 4.0, so not for commercial use. Snake pictures, map data and other
+material keep their own licences. They are listed in README.md under "Credits and licences".
+
+EARLIER VERSIONS
+
+Code published before 25 December 2026 was shared under the MIT licence below. Those versions stay available under it,
+and this notice is kept for the parts that are still in use.
+
+----------------------------------------------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 WhatSnake contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

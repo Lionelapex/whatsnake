@@ -75,7 +75,7 @@ the rounds in `public/about/about.js`), and run `python3 scripts/build-about-pag
 
 ## Licences
 
-- **Code in this folder:** MIT, like the rest of the repository.
+- **Code in this folder:** GNU AGPL, version 3, with the terms in [NOTICE](../NOTICE), like the rest of the repository.
 - **Trained weights (`public/model/model.onnx`): CC BY-NC 4.0.** Most training photos are licensed for non-commercial use, so
   the weights are too. A commercial version needs a model trained without the CC BY-NC photos.
 - **Starting weights:** [birder-project/hieradet_d_small_dino-v2-inat21](https://huggingface.co/birder-project/hieradet_d_small_dino-v2-inat21),
