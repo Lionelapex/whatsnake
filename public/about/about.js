@@ -1,8 +1,8 @@
 // The demo: a photo turns into dots, and the dots become the model's percentages. The numbers are real results.
 const DEMOS = [
-  { img: 'mamba.webp', name: 'Black mamba', p: [['Black mamba', 0.981, 1], ['Boomslang', 0.007, 1], ['Madagascar cat-eyed snake', 0.004, 0]], text: 'Red warning. Dangerous snakes add up to 99%. A black mamba bite can kill.' },
-  { img: 'puff-adder.webp', name: 'Puff adder', p: [['Puff adder', 0.863, 1], ['Moorish viper', 0.023, 1], ['Red adder', 0.016, 1]], text: 'Red warning. Dangerous snakes add up to 96%. A puff adder bite can kill.' },
-  { img: 'egg-eater.webp', name: 'Rhombic egg-eater', p: [['Rhombic egg-eater', 0.83, 0], ['Spotted skaapsteker', 0.012, 0], ['Berg adder', 0.011, 1]], text: 'Red warning anyway. The best match is harmless, but dangerous snakes still add up to 7%. The app warns from 5%.' },
+  { img: 'mamba.webp', name: 'Black mamba', p: [['Black mamba', 0.978, 1], ['Boomslang', 0.006, 1], ['Madagascar cat-eyed snake', 0.003, 0]], text: 'Red warning. Dangerous snakes add up to 99%. A black mamba bite can kill.' },
+  { img: 'puff-adder.webp', name: 'Puff adder', p: [['Puff adder', 0.905, 1], ['Moorish viper', 0.013, 1], ['Red adder', 0.007, 1]], text: 'Red warning. Dangerous snakes add up to 97%. A puff adder bite can kill.' },
+  { img: 'egg-eater.webp', name: 'Rhombic egg-eater', p: [['Rhombic egg-eater', 0.921, 0], ['Albany adder', 0.006, 1], ['A snake not on our list', 0.006, 0]], calm: true, text: 'No red warning here. Dangerous snakes add up to 3%, and the app warns from 3.5%. It still tells you to leave the snake alone.' },
 ]
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
 const $ = (s) => document.querySelector(s)
@@ -59,7 +59,7 @@ function setStage(s) {
   stage = s
   stepEl.textContent = { photo: 'Your photo', dots: 'Turned into dots', fly: 'Compared with 217 kinds', done: 'The answer' }[s]
   verdict.textContent = s === 'done' ? DEMOS[at].text : 'Reading the photo'
-  verdict.classList.toggle('warn', s === 'done')
+  verdict.classList.toggle('warn', s === 'done' && !DEMOS[at].calm)
 }
 
 function draw() {
@@ -133,12 +133,12 @@ new IntersectionObserver(([e]) => { if (!e.isIntersecting) video.pause(); else i
 // The scores, drawn as the snake from the app icon: longer means better.
 function snakes() {
   const small = innerWidth < 640, w = small ? 360 : 1120, x0 = small ? 0 : 190, full = w - x0 - (small ? 0 : 20), rowH = small ? 92 : 96
-  const to = (p) => x0 + (full * p) / 100, s = small ? 22 : 34, top = small ? 64 : 48, goal = to(75), rows = [['Round 1', 62], ['Round 2', 66], ['Round 3, now', 68]]
+  const to = (p) => x0 + (full * p) / 100, s = small ? 22 : 34, top = small ? 64 : 48, goal = to(75), rows = [['Round 1', 62], ['Round 2', 66], ['Round 3', 68], ['Round 4, now', 69]]
   const wave = (y, len) => { const step = small ? 30 : 46, a = small ? 5 : 8; let d = `M${x0 + s / 2} ${y}`, x = x0 + s / 2, up = 1; while (x + step < len) { d += ` q${step / 2} ${-a * 2 * up} ${step} 0`; x += step; up = -up } return `${d} L${len} ${y}` }
-  $('.rounds').innerHTML = `<svg viewBox="0 0 ${w} ${top + rowH * 3}" aria-hidden="true" font-family="inherit" font-weight="800" fill="#17251f">
-    <path d="M${goal} ${top - 14}V${top + rowH * 3 - 24}" stroke="#1f5140" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round"/>
+  $('.rounds').innerHTML = `<svg viewBox="0 0 ${w} ${top + rowH * rows.length}" aria-hidden="true" font-family="inherit" font-weight="800" fill="#17251f">
+    <path d="M${goal} ${top - 14}V${top + rowH * rows.length - 24}" stroke="#1f5140" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round"/>
     <text x="${goal}" y="${top - 26}" text-anchor="middle" font-size="${small ? 17 : 20}" fill="#1f5140">Target 75%</text>
-    ${rows.map(([n, p], i) => { const y = top + rowH * i + (small ? 48 : 34), e = to(p) - s / 2, b = wave(y, e), now = i === 2, c = now ? '#f4b619' : '#b9c9bf'
+    ${rows.map(([n, p], i) => { const y = top + rowH * i + (small ? 48 : 34), e = to(p) - s / 2, b = wave(y, e), now = i === rows.length - 1, c = now ? '#f4b619' : '#b9c9bf'
       return `<text x="0" y="${small ? y - 26 : y + 8}" font-size="${small ? 17 : 22}">${n}${small ? `, ${p}%` : ''}</text>
       <g fill="none"><path d="${b}" stroke="${c}" stroke-width="${s}" stroke-linecap="round" stroke-linejoin="round"/><path d="${b}" stroke="#17251f" stroke-opacity="${now ? 1 : 0.35}" stroke-width="${s}" stroke-dasharray="${s * 0.34} ${s * 1.1}" stroke-dashoffset="${-s * 0.5}"/><path d="M${e - s * 0.5} ${y}H${e}" stroke="${c}" stroke-width="${s}" stroke-linecap="round"/></g>
       <circle cx="${e + s * 0.1}" cy="${y - s * 0.16}" r="${s * 0.1}"/>${small ? '' : `<text x="${w - 4}" y="${y + 9}" text-anchor="end" font-size="28">${p}%</text>`}` }).join('')}

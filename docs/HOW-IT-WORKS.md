@@ -29,9 +29,9 @@ flowchart TD
     A[You take or upload a photo] --> B[You frame the snake<br/>in a square]
     B --> C[The phone makes<br/>the square small]
     C --> D[The model gives a percentage<br/>to 217 kinds of animals]
-    D --> E{Do the dangerous snakes<br/>add up to 5% or more?}
+    D --> E{Do the dangerous snakes<br/>add up to 3.5% or more?}
     E -- Yes --> F[Red warning first]
-    E -- No --> G{Is the best match<br/>at least 49%?}
+    E -- No --> G{Is the best match<br/>at least 48%?}
     G -- Yes --> H[Shows the best match<br/>and the other options]
     G -- No --> I[Says it is not sure:<br/>treat it as dangerous]
 ```
@@ -84,7 +84,7 @@ All the percentages together make 100%. The model runs in a separate part of the
 
 ## Step 6: The app decides if it must warn you
 
-The app does not simply show the highest percentage. First it adds up the percentages of **all** the snakes that are marked deadly or dangerous. If they come to **5% or more**, the red warning comes first, even when a harmless snake has a higher percentage.
+The app does not simply show the highest percentage. First it adds up the percentages of **all** the snakes that are marked deadly or dangerous. If they come to **3.5% or more**, the red warning comes first, even when a harmless snake has a higher percentage.
 
 Here is an example with made-up numbers:
 
@@ -97,15 +97,15 @@ Here is an example with made-up numbers:
 
 The harmless snake is far ahead. But the cobra and the mamba add up to 8%, so the app shows the red warning, and it names the cobra.
 
-This gives many false alarms. In our test, 36% of the other snakes got a red warning too, and so did 18% of the photos without a snake. We accept that, because missing a dangerous snake is worse. Even so, 0.7% of the dangerous snakes in the test got no red warning.
+This gives many false alarms. In our test, 41% of the other snakes got a red warning too, and so did 23% of the photos without a snake. We accept that, because missing a dangerous snake is worse. Even so, 0.5% of the dangerous snakes in the test got no red warning.
 
 When there is no red warning, the highest percentage decides the words:
 
 | Highest percentage | What the app says |
 |---|---|
-| 83% or more | Very likely |
-| 50% up to 83% | Probably |
-| Below 50% | Not sure about this one. Treat it as dangerous |
+| 84% or more | Very likely |
+| 48% up to 84% | Probably |
+| Below 48% | Not sure about this one. Treat it as dangerous |
 
 If the best match is "a snake not on our list", the app says that it cannot name the snake, however high the percentage is.
 

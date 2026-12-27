@@ -68,7 +68,7 @@
   </section>
 
   <section class="sum" aria-label="WhatSnake in numbers">
-    <div class="wrap"><dl class="totals"><div><dt>photos taught the model that is live now</dt><dd class="count">54,725</dd></div><div><dt>African snakes it can name</dt><dd class="count">199</dd></div><div><dt>other photos were kept apart to test it</dt><dd class="count">9,219</dd></div></dl></div>
+    <div class="wrap"><dl class="totals"><div><dt>photos taught the model that is live now</dt><dd class="count">55,996</dd></div><div><dt>African snakes it can name</dt><dd class="count">199</dd></div><div><dt>other photos were kept apart to test it</dt><dd class="count">9,219</dd></div></dl></div>
   </section>
 
   <section class="how">
@@ -82,7 +82,7 @@
         <ol class="steps">
           <li><strong>Take or upload a photo.</strong> Stay at least 5 metres back, and zoom in instead of moving closer.</li>
           <li><strong>The model compares it.</strong> It knows 199 African snakes, and groups such as lizards, frogs and spiders. Your phone does the work, so it needs no signal after the first use.</li>
-          <li><strong>Danger comes first.</strong> The app adds up the chances of every dangerous snake. If they reach 5%, you see the red warning, even when a harmless snake is ahead.</li>
+          <li><strong>Danger comes first.</strong> The app adds up the chances of every dangerous snake. If they reach 3.5%, you see the red warning, even when a harmless snake is ahead.</li>
           <li><strong>You compare.</strong> See the other options, look at pictures, and find a snake remover or bite help.</li>
         </ol>
         <p class="care">The app can be wrong. A result without a warning never means that a snake is safe. Never touch or catch it.</p>
@@ -93,10 +93,11 @@
   <section class="scores wrap">
     <h2>It gets better with every round of training</h2>
     <p class="lead">How often the right snake comes first, on the same 9,219 test photos each time.</p>
-    <div class="rounds" role="img" aria-label="Round 1: 62 percent. Round 2: 66 percent. Round 3, now: 68 percent. Target: 75 percent."></div>
+    <div class="rounds" role="img" aria-label="Round 1: 62 percent. Round 2: 66 percent. Round 3: 68 percent. Round 4, now: 69 percent. Target: 75 percent."></div>
     <div class="facts">
-      <p><strong class="count">83%</strong> of the time, the right snake is in the top three. The target is 90%.</p>
-      <p><strong class="count">13%</strong> of dangerous snakes still get a first answer that is not dangerous. The target is 5% or less. The red warning catches most of these: 16 of 2,288 dangerous snakes got no warning.</p>
+      <p><strong class="count">84%</strong> of the time, the right snake is in the top three. The target is 90%.</p>
+      <p><strong class="count">12%</strong> of dangerous snakes still get a first answer that is not dangerous. The target is 5% or less. The red warning catches most of these: 11 of 2,288 dangerous snakes got no warning.</p>
+      <p><strong class="count">41%</strong> of the other snakes get a red warning too. The app warns early, because missing a dangerous snake is worse.</p>
       <p><strong>Still weak</strong> on rare snakes, and in East and West Africa, where there are fewer photos to learn from.</p>
     </div>
     <p><a href="https://github.com/Lionelapex/whatsnake/blob/main/ml/REPORT.md">Read the full test report</a></p>
@@ -105,11 +106,11 @@
   <section class="model" id="model">
     <div class="wrap">
       <h2>Take the model and build with it</h2>
-      <p class="lead">It is a computer vision model: it looks at a photo and gives a percentage to each of 217 kinds. It started from an open model that already knew about 10,000 animals and plants. Then it was fine-tuned on about 55,000 photos.</p>
+      <p class="lead">It is a computer vision model: it looks at a photo and gives a percentage to each of 217 kinds. It started from an open model that already knew about 10,000 animals and plants. Then it was fine-tuned on about 56,000 photos.</p>
       <ul class="files">
-        <li><div><strong>The model</strong><span>Round 3, 25 December 2026. Runs in a browser, on a phone or in Python.</span></div><a class="btn yellow" href="../model/model.onnx" download="whatsnake-round-3.onnx">Download ONNX, 35 MB</a></li>
+        <li><div><strong>The model</strong><span>Round 4, 27 December 2026. Runs in a browser, on a phone or in Python.</span></div><a class="btn yellow" href="../model/model.onnx" download="whatsnake-round-4.onnx">Download ONNX, 35 MB</a></li>
         <li><div><strong>Names and settings</strong><span>The 217 names, how to prepare a photo, and the warning rule. You need this with the model.</span></div><a class="btn clear" href="../model/labels.json" download="whatsnake-labels.json">Download JSON, 74 KB</a></li>
-        <li><div><strong>Training weights</strong><span>PyTorch weights in half precision, to carry on training from round 3. <a href="https://github.com/Lionelapex/whatsnake/blob/main/docs/ADD-ANIMALS.md">Teach it a new animal</a></span></div><a class="btn clear" href="files/whatsnake-round-3.pt" download>Download PyTorch, 68 MB</a></li>
+        <li><div><strong>Training weights</strong><span>PyTorch weights in half precision, to carry on training from round 4. <a href="https://github.com/Lionelapex/whatsnake/blob/main/docs/ADD-ANIMALS.md">Teach it a new animal</a></span></div><a class="btn clear" href="files/whatsnake-round-4.pt" download>Download PyTorch, 68 MB</a></li>
         <li><div><strong>Training photos and scripts</strong><span>The list of photos with their sources, and every step to train it yourself.</span></div><a class="btn clear" href="https://github.com/Lionelapex/whatsnake/tree/main/ml">See them on GitHub</a></li>
       </ul>
       <h3>Try it in Python</h3>
@@ -127,7 +128,7 @@ x = np.asarray(photo, np.float32) / 255
 x = (x - info["input"]["mean"]) / info["input"]["std"]
 x = x.transpose(2, 0, 1)[None].astype(np.float32)
 
-model = ort.InferenceSession("whatsnake-round-3.onnx")
+model = ort.InferenceSession("whatsnake-round-4.onnx")
 z = model.run(None, {"input": x})[0][0] / info["temperature"]
 p = np.exp(z - z.max()); p /= p.sum()
 

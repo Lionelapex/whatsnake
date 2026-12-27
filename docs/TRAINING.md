@@ -3,7 +3,7 @@
 WhatSnake looks at a photo and says which African snake it most likely is. This page shows how it learns, first in
 plain words and then in technical detail.
 
-**Where things stand on 24 December 2026:** two rounds of training are finished, and the second one is running in
+**Where things stand on 27 December 2026:** four rounds of training are finished, and the fourth one is running in
 the app as a test version. It is not good enough to rely on yet. All scores are in [ml/REPORT.md](../ml/REPORT.md).
 
 ## The whole picture
@@ -49,11 +49,11 @@ The model also learns what is *not* a snake, such as lizards, worms, spiders, fr
 ```mermaid
 flowchart TD
     A[Photos downloaded] --> B[Remove broken files<br/>and near copies]
-    B --> C[70,094 photos kept]
-    C --> D[54,725 for learning]
+    B --> C[71,351 photos kept]
+    C --> D[55,996 for learning]
     C --> E[5,958 for practice tests]
     C --> F[9,219 for the final exam]
-    C --> G[192 of rare snakes<br/>it was never taught]
+    C --> G[178 of rare snakes<br/>it was never taught]
 ```
 
 - **Learning:** the model sees these again and again.
@@ -111,17 +111,17 @@ flowchart TD
     E -- No --> G[Say it is not sure:<br/>treat it as dangerous]
 ```
 
-**The scores** on the 9,219 final exam photos. All three rounds took the same exam:
+**The scores** on the 9,219 final exam photos. All four rounds took the same exam:
 
-| Test | Round 1 | Round 2 | Round 3, in the app now |
-|---|---|---|---|
-| Right snake comes first | 62% | 66% | 68% |
-| Right snake is in the top three | 80% | 82% | 83% |
-| Dangerous snake gets a non-dangerous first answer | 16% | 14% | 13% |
-| Dangerous snake gets no red warning at all | 1.1% | 0.7% | 0.7% |
-| Other snakes that get a red warning anyway | 39% | 38% | 36% |
-| Photos without a snake that get a red warning anyway | 15% | 18% | 18% |
-| When the app says "very likely", it is right | 95% | 96% | 95% |
+| Test | Round 1 | Round 2 | Round 3 | Round 4, in the app now |
+|---|---|---|---|---|
+| Right snake comes first | 62% | 66% | 68% | 69% |
+| Right snake is in the top three | 80% | 82% | 83% | 84% |
+| Dangerous snake gets a non-dangerous first answer | 16% | 14% | 13% | 12% |
+| Dangerous snake gets no red warning at all | 1.1% | 0.7% | 0.7% | 0.5% |
+| Other snakes that get a red warning anyway | 39% | 38% | 36% | 41% |
+| Photos without a snake that get a red warning anyway | 15% | 18% | 18% | 23% |
+| When the app says "very likely", it is right | 95% | 96% | 95% | 95% |
 
 Round 2 did not start again from the beginning. It carried on from the round 1 model with about 20,000 more photos. After that
 we mixed the two: 60% of round 2 and 40% of round 1. That mix did slightly better on the practice photos than round 2 alone.
@@ -130,8 +130,13 @@ Round 3 used the same photos as round 2, but it looked at them in more detail: 3
 on from round 2, and the result is again a mix: 60% of round 3 and 40% of round 2. The larger picture makes each check on the
 phone take about one and a half times as long.
 
-It is weakest in East, Central and West Africa, and on snakes with few photos. Five snakes were added in
-round 2 from very few photos. The app warned about all 26 photos of them, but it named only 4 of them correctly.
+Round 4 carried on from round 3 with 1,271 more photos, most of them of snakes that had few. The result is again a mix: 60% of
+round 4 and 40% of round 3. With the old warning level of 5%, it missed 25 dangerous snakes, more than the 16 of round 3. So the
+app now warns from 3.5%. That level was chosen on the practice photos. In the final exam it then missed 11. The price is more
+false alarms, as the table shows.
+
+It is weakest in East, Central and West Africa, and on snakes with few photos. We also tried it on 22 extra photos of five rare,
+dangerous snakes. The app warned about all 22. It named 10 of them correctly, and round 3 named 5.
 
 ## Step 6: Into the app
 

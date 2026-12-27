@@ -35,7 +35,7 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 mkdir -p ~/whatsnake-ml
-curl -L -o ~/whatsnake-ml/whatsnake-round-3.pt https://lionelapex.github.io/whatsnake/about/files/whatsnake-round-3.pt
+curl -L -o ~/whatsnake-ml/whatsnake-round-4.pt https://lionelapex.github.io/whatsnake/about/files/whatsnake-round-4.pt
 ```
 
 The last line downloads the weights of the live model, about 68 MB. You start from there, so the model keeps what it already knows. On Windows, use Git Bash and write `source .venv/Scripts/activate` in the third line.
@@ -77,7 +77,7 @@ python -c "import pandas as pd; r=lambda f: pd.read_csv(f,dtype=str,keep_default
 Choose a short name for your model. This example uses `my-model`.
 
 ```bash
-python run_all.py --workdir ~/whatsnake-ml --init whatsnake-round-3 --size 320 --epochs 3 --lr 8e-5 --freeze 4 --name my-model --out models/my-model
+python run_all.py --workdir ~/whatsnake-ml --init whatsnake-round-4 --size 320 --epochs 3 --lr 8e-5 --freeze 4 --name my-model --out models/my-model
 ```
 
 The first run downloads about 7 GB of photos. On a normal computer without a graphics card, training can take more than a day. If it stops, run the same command again, and it carries on. If the graphics card runs out of memory, add `--batch 16`.

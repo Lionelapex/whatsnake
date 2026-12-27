@@ -18,7 +18,7 @@ if __name__=='__main__':
     conf=next((t for t in grid if (c[va]>=t).any() and ok[va][c[va]>=t].mean()>=.95),.95)
     lik=next((t for t in grid if t<conf and ok[va][(c[va]>=t)&(c[va]<conf)].mean()>=.65),.5)
     def miss(m,t): return (~DANGER[top]&(ds<t))[m&dg].mean()
-    dan=max([t for t in grid if t<=CAP and miss(va,t)<=.01] or [.01])
+    dan=max([t for t in np.round(np.arange(.01,.995,.005),3) if t<=CAP and miss(va,t)<=.01] or [.01])
     def rep(m):
         b=basic(Z[m]/T,y[m]); d=m&dg; q=dict(photos=int(m.sum()),top1=b['top1'],top3=b['top3'],snakeTop1=b['snake_top1'],snakeTop3=b['snake_top3'],macroTop1=b['macro'],macroSnakeTop1=b['macro_snake'],
           ece=ece(P[m],y[m]),accuracyWhenTopAtLeast80=ok[m&(c>=.8)].mean(),shareTopAtLeast80=(c[m]>=.8).mean(),
@@ -57,7 +57,7 @@ if __name__=='__main__':
       metrics=dict(headline='testAfter2021',note='Held-out African photos, no photographer shared with training. testAfter2021 = observed 2022 or later (or Open Images objects), so those photos cannot have been in the iNat2021 pretraining set.',**R,snakeTop1WeightedByLocalFrequency=nat,byRegion=RG,perClass=rec),
       licence='weights CC BY-NC 4.0; see ml/README.md')
     json.dump(lab,open(os.path.join(os.path.dirname(M) or '.','labels.json' if NAME=='final' or NAME.startswith('ship') else f'labels_{NAME}.json'),'w'),indent=1,ensure_ascii=False)
-    TR=[(t,round(float(miss(va,t)),4),round(float((DANGER[top]|(ds>=t))[va&hs].mean()),3)) for t in (.02,.05,.08,.1,.15,.2,.25,.3)]
+    TR=[(t,round(float(miss(va,t)),4),round(float((DANGER[top]|(ds>=t))[va&hs].mean()),3)) for t in (.02,.035,.05,.08,.1,.15,.2,.25,.3)]
     json.dump(dict(rec=rec,U=U,conf=conf_pairs.most_common(30),bad=bad.most_common(40),R=R,thr=thr,T=T,nat=nat,RG=RG,tradeoff=TR),open(f'{W}/eval_{NAME}.json','w'),default=str)
     print(json.dumps(dict(thr=thr,T=T,nat=nat,**R),indent=0)); print('unseen',U); print(bad.most_common(15)); print(conf_pairs.most_common(15))
     print('regions',json.dumps(RG)); print('unknown danger level:',{SP_['name']:SP_ for k,SP_ in rec.items() if SP_['danger']=='unknown'}); print('val danger trade-off',TR)

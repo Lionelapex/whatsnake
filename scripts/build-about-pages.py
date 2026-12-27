@@ -17,8 +17,9 @@ ROOT = Path(__file__).resolve().parent.parent
 load = lambda p: json.loads((ROOT / p).read_text(encoding='utf-8'))
 FEW = 40
 PUFF_ADDER = '30851'
-# Round 3 also learned from some photos that are not on the public list. How many, for each dangerous snake.
-EXTRA = {'116502': 3, '94806': 3, '95800': 6, '73701': 17, '31007': 19, '116499': 23, '30662': 2, '30861': 29, '30477': 28}
+# Round 4 also learned from some photos that are not on the public list. How many, for each dangerous snake.
+EXTRA = {'95800': 32, '30861': 29, '30477': 28, '116499': 23, '31007': 19, '73701': 17, '116502': 16, '94806': 12, '30456': 11, '31037': 7,
+         '797722': 6, '30820': 6, '30405': 6, '30810': 6, '31085': 4, '30857': 3, '30662': 2, '30652': 2, '32152': 1, '30488': 1, '30486': 1}
 BINS = [(50_000, 5), (5_000, 4), (1_000, 3), (100, 2), (0, 1)]
 
 

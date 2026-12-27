@@ -72,7 +72,7 @@ nav a:hover { text-decoration: underline; }
 .lead { margin-top: 16px; font-size: 1.1rem; max-width: 40em; color: var(--muted); }
 .rounds { margin: 40px 0 48px; }
 .rounds svg { display: block; width: 100%; height: auto; overflow: visible; }
-.facts { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 24px 40px; margin-bottom: 24px; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 40px; margin-bottom: 24px; }
 .facts strong { display: block; font-size: 1.7rem; line-height: 1.2; letter-spacing: -.02em; }
 
 .model { background: #fff; padding-block: clamp(64px, 8vw, 104px); scroll-margin-top: 0; }

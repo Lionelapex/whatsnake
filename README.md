@@ -103,25 +103,25 @@ flowchart LR
 
 1. You take or upload a photo, and frame the snake in a square.
 2. The model on your phone compares it with 217 kinds: 199 snakes, "a snake not on our list" and 17 other groups.
-3. The app adds up the percentages of all the dangerous snakes. If they come to 5% or more, it shows the red warning first.
+3. The app adds up the percentages of all the dangerous snakes. If they come to 3.5% or more, it shows the red warning first.
 4. You see the best matches, and you can compare them with your photo.
 
 **[docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) explains every step in plain words, with pictures and an example.**
 
 ## How good it is right now
 
-These are the scores of the third training round, which is the model in the app now. They come from 9,219 test photos that were not used in training. The earlier rounds were tested on the same photos, so you can compare them. The full report, with all the weak spots, is in [ml/REPORT.md](ml/REPORT.md).
+These are the scores of the fourth training round, which is the model in the app now. They come from 9,219 test photos that were not used in training. The earlier rounds were tested on the same photos, so you can compare them. The full report, with all the weak spots, is in [ml/REPORT.md](ml/REPORT.md).
 
-| What we measured | First round | Second round | Now |
-|---|---|---|---|
-| The right snake comes first | 62% | 66% | 68% |
-| The right snake is in the top three | 80% | 82% | 83% |
-| A dangerous snake gets a first answer that is not dangerous | 16% | 14% | 13% |
-| A dangerous snake gets no red warning at all | 1.1% | 0.7% | 0.7% |
-| Another snake gets a red warning anyway | 39% | 38% | 36% |
-| A photo without a snake gets a red warning anyway | 15% | 18% | 18% |
+| What we measured | First round | Second round | Third round | Now |
+|---|---|---|---|---|
+| The right snake comes first | 62% | 66% | 68% | 69% |
+| The right snake is in the top three | 80% | 82% | 83% | 84% |
+| A dangerous snake gets a first answer that is not dangerous | 16% | 14% | 13% | 12% |
+| A dangerous snake gets no red warning at all | 1.1% | 0.7% | 0.7% | 0.5% |
+| Another snake gets a red warning anyway | 39% | 38% | 36% | 41% |
+| A photo without a snake gets a red warning anyway | 15% | 18% | 18% | 23% |
 
-In plain words: about 1 in 3 snakes get the wrong name first. About 1 in 140 photos of a dangerous snake got no red warning. **So a result without a warning never means that a snake is safe.** Blurry, dark or distant phone photos will probably do worse than the test photos.
+In plain words: about 1 in 3 snakes get the wrong name first. About 1 in 200 photos of a dangerous snake got no red warning. The fourth round warns a little earlier than the third, so it misses fewer dangerous snakes, but more harmless ones turn red. **So a result without a warning never means that a snake is safe.** Blurry, dark or distant phone photos will probably do worse than the test photos.
 
 More training rounds will follow as more photos come in. [docs/TRAINING.md](docs/TRAINING.md) explains how the training works, with diagrams.
 
