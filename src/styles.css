@@ -138,6 +138,8 @@ button { cursor: pointer; touch-action: manipulation; }
   .controls { width: min(320px, 45%); justify-content: center; overflow-y: auto; }
 }
 .review .frame { touch-action: none; cursor: grab; background: var(--ink); }
+.review .frame:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
+.review .frame:focus-visible canvas { outline: 3px solid #fff; outline-offset: -6px; }
 .review canvas { display: block; width: 100%; aspect-ratio: 1; max-height: 56dvh; object-fit: contain; }
 
 .field { display: flex; flex-direction: column; gap: 6px; font-weight: 700; font-size: 0.9rem; }
