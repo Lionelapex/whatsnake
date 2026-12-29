@@ -38,19 +38,38 @@ export function Review({ app }: { app: AppState }) {
     const fit = (n: number, len: number) => Math.min(1 - half / len, Math.max(half / len, n))
     return { z, x: fit(v.x, w), y: fit(v.y, h) }
   }
+  // Move the photo by a fraction of the visible square, at the current zoom.
+  const pan = (dx: number, dy: number) => {
+    setView((v) => {
+      const side = Math.min(w, h) / v.z
+      return clamp({ ...v, x: v.x - dx * side / w, y: v.y - dy * side / h })
+    })
+  }
+  const onKeyDown = (e: React.KeyboardEvent) => {
+    if (busy || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
+    const step = 0.05
+    switch (e.key) {
+      case 'ArrowLeft': pan(-step, 0); break
+      case 'ArrowRight': pan(step, 0); break
+      case 'ArrowUp': pan(0, -step); break
+      case 'ArrowDown': pan(0, step); break
+      default: return
+    }
+    e.preventDefault()
+  }
   const move = (e: React.PointerEvent) => {
     const old = pointers.current.get(e.pointerId)
     if (!old || busy) return
     const now = { x: e.clientX, y: e.clientY }
     const others = [...pointers.current].filter(([id]) => id !== e.pointerId).map(([, p]) => p)
     pointers.current.set(e.pointerId, now)
-    const perPx = Math.min(w, h) / view.z / box.current!.clientWidth
     if (others.length) {
       const o = others[0]
       const ratio = Math.hypot(now.x - o.x, now.y - o.y) / Math.max(1, Math.hypot(old.x - o.x, old.y - o.y))
       setView((v) => clamp({ ...v, z: v.z * ratio }))
     } else {
-      setView((v) => clamp({ ...v, x: v.x - ((now.x - old.x) * perPx) / w, y: v.y - ((now.y - old.y) * perPx) / h }))
+      const size = box.current!.clientWidth
+      pan((now.x - old.x) / size, (now.y - old.y) / size)
     }
   }
 
@@ -77,7 +96,9 @@ export function Review({ app }: { app: AppState }) {
     <div className="page plain">
       <TopBar title="Frame the animal" />
       <main className="review">
-        <div ref={box} className="frame"
+        <div ref={box} className="frame" role="application" aria-label="Photo position"
+          aria-describedby="frame-help" tabIndex={busy ? -1 : 0} aria-disabled={busy}
+          onKeyDown={onKeyDown}
           onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY }) }}
           onPointerMove={move}
           onPointerUp={(e) => pointers.current.delete(e.pointerId)}
@@ -89,7 +110,7 @@ export function Review({ app }: { app: AppState }) {
             <input type="range" min={1} max={MAX} step={0.1} value={view.z} disabled={busy} onChange={(e) => setView(clamp({ ...view, z: +e.target.value }))} />
             <span className="num">{view.z.toFixed(1)}x</span>
           </label>
-          <p>Drag and zoom until the snake fills most of the square.</p>
+          <p id="frame-help">Drag the photo or use the arrow keys to move it. Zoom in until the snake fills most of the square.</p>
           {error && <p className="notice" role="alert">{error}</p>}
           <button type="button" className="btn yellow big" disabled={busy} onClick={check}>
             {busy ? (progress !== null && progress < 1 ? `Getting the checker ready ${Math.round(progress * 100)}%` : 'Checking') : 'Check this photo'}
